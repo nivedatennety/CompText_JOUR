@@ -1,0 +1,521 @@
+---
+title: "JOUR689R Final Project"
+author: "Niveda Tennety"
+date: "2026-12-05"
+output: html_document
+---
+
+::: {style="text-align: center;"}
+# Long COVID in the News
+:::
+
+The COVID-19 pandemic caused 15 million excess deaths globally and resulted in 400 million cases of long-COVID, which include over 200 symptoms a person might experience long after recovering from acute COVID-19 infection (Msemburi, 2023; Al-Aly, 2024; Szabo, 2026). Despite successes of long COVID activists in gaining social and medical recognition of the condition, people with long COVID face stigma in social and medical environments, and debates over the legitimacy of their condition (O’Mahoney et al., 2023; Roth & Gadebusch-Bondio, 2022; Byrne, 2022; van Daalen et al., 2021). Some studies illustrate the relationship between media coverage and stigmatization of COVID-19, and research on media framing of health and illness demonstrates that media framing can reinforce negative attitudes about complex health conditions among media consumers (Wang & Zhang, 2025; Ogbodo et al.; Teschendorft, 2024 2020; Sieff, 2003). However, there is little literature on media framing of long COVID, based on a search for articles using keywords like "long covid & media framing," "news media framing long covid" "news long covid" and "media long covid" in databases such as Google Scholar, Scopus, Web of Science, and PubMed.
+
+This study examines media of framing of long COVID through a computational content analysis, combining dictionary-based analysis, keyword-in-context (KWIC) analysis, and sentiment analysis. Dictionary-based analysis will be used to identify the prevalence of different media frames and forms of expertise across the corpus. KWIC analysis will examine how people with long COVID are described and represented in news coverage. Finally, sentiment analysis will examine the sentiment associated with sentences mentioning different forms of expertise, providing an additional perspective on how these sources and actors are discussed.
+
+My key **research questions** are:
+
+1.  How is long COVID framed in mainstream U.S. newspaper coverage from 2020 to present day?
+
+2.  How are people with long COVID represented in this coverage?
+
+3.  Whose perspective and forms of expertise are represented in coverage of long COVID?
+
+**Data**: ###TO COMPLETE
+
+```{r message=FALSE, warning=FALSE, include=FALSE, paged.print=FALSE}
+library(stringi)
+library(lubridate)
+library(wordcloud)
+library(RColorBrewer)
+library(tidyverse)
+library(rio)
+library(readtext)
+library(janitor)             
+#topic modeling
+library(quanteda)
+library(tm)
+library(topicmodels)
+library(lda)
+library(ldatuning)
+library(glue)
+# from tutorial packages
+library(DT)
+library(knitr) 
+library(kableExtra) 
+library(ggplot2)
+library(pals)
+library(SnowballC)
+library(flextable)
+library(tidytext)
+library(dplyr)
+library(reshape2)
+
+```
+
+::: {style="text-align: center; background-color:#D6EAF8;"}
+## Information about Dataset
+:::
+
+TO POPULATE TO DO ggplot showing data distribution over time gg plot showing top 20 bigrams sentiment analysis by bigram. determine how sentiment has changed over time. visualize the sentiment analysis.
+
+::: {style="text-align: center; background-color:#D6EAF8;"}
+## RQ1: How is long COVID framed in mainstream U.S newspaper coverage from 2020 to present day?
+:::
+
+::: {style="text-align: center; background-color:#E8E8E8;"}
+**PROCESS**
+:::
+
+Semetko & Valkenberg’s (2000) framework on media frames was used to guide analysis. This framework was chosen because it provides an established framework for systematically examining how news coverage may emphasize different dimensions of an issue.
+
+The authors identify five frames: Conflict Frame, Economic Consequences Frame, Human Interest Frame, Attribution of Responsibility Frame, Morality Frame
+
+**Definitions**:
+
+1.  **Conflict Frame:** This frame emphasizes disagreement, opposition, or dispute between individuals, organizations, publics, or institutions.
+
+2.  **Economic Consequences Frame:** This frame reports an event, problem, or issue in terms of the financial or economic impact it will have on individuals, groups, regions, or countries.
+
+3.  **Human Interest Frame:** This frame presents a human story, emotional angle, or personal experience to the presentation of an event, issue, or problem.
+
+4.  **Responsibility Frame:** This frame attributes responsibility for causing or solving a problem to a specific organization or entity, such as a government, an institution, a group, or an individual.
+
+5.  **Morality Frame:** This frame places an issue or event within the context of religious tenets, ethical prescriptions, or moral values.
+
+::: {style="text-align: center;"}
+**The computational approach used to address this research question is a dictionary-based framing analysis.**
+:::
+
+**Codebook: Media Frames (Semetko & Valkenburg, 2000) and Corresponding Dictionary Terms**
+
+**1. Conflict Frame**
+
+Dispute, disagreement, criticize, controversy
+
+**2. Economic Consequences Frame**
+
+Cost, spending, employment, productivity, financial, gain, loss
+
+**3. Human Interest Frame**
+
+Family, suffering, experience, struggle, personal
+
+*Additional terms from preliminary bigram analysis:* mental health, pregnant women
+
+**4. Responsibility Frame**
+
+Responsible, government, policy, accountability, negligence
+
+*Additional terms from preliminary bigram analysis:* federal government, health administration, authoritative content, Kennedy Jr., regulation policy, President Trump, drug administration, Secretary Robert, vaccine policy, disease control
+
+**5. Morality Frame**
+
+Ethical, obligation, fairness, duty, justice
+
+::: {style="text-align: center; background-color:#E8E8E8;"}
+**RESULT**
+:::
+
+```{r, include=FALSE}
+#create dictionary
+frame_dictionary <- tribble(
+  ~frame, ~term,
+  "Conflict", "dispute",
+  "Conflict", "disagreement",
+  "Conflict", "criticize",
+  "Conflict", "controversy",
+
+  "Economic Consequences", "cost",
+  "Economic Consequences", "spending",
+  "Economic Consequences", "employment",
+  "Economic Consequences", "productivity",
+  "Economic Consequences", "financial",
+  "Economic Consequences", "gain",
+  "Economic Consequences", "loss",
+
+  "Human Interest", "family",
+  "Human Interest", "suffering",
+  "Human Interest", "experience",
+  "Human Interest", "struggle",
+  "Human Interest", "personal",
+  "Human Interest", "mental health",
+  "Human Interest", "pregnant women",
+
+  "Responsibility", "responsible",
+  "Responsibility", "government",
+  "Responsibility", "policy",
+  "Responsibility", "accountability",
+  "Responsibility", "negligence",
+  "Responsibility", "federal government",
+  "Responsibility", "health administration",
+  "Responsibility", "authoritative content",
+  "Responsibility", "kennedy jr",
+  "Responsibility", "regulation policy",
+  "Responsibility", "president trump",
+  "Responsibility", "drug administration",
+  "Responsibility", "secretary robert",
+  "Responsibility", "vaccine policy",
+  "Responsibility", "disease control",
+
+  "Morality", "ethical",
+  "Morality", "obligation",
+  "Morality", "fairness",
+  "Morality", "duty",
+  "Morality", "justice"
+)
+```
+
+```{r, include=FALSE}
+#import dataset
+articles_df <- import("articles_df.xlsx")
+
+#tokenize into unigrams
+frame_unigrams <- articles_df %>%
+  unnest_tokens(term, sentence, token = "words") %>%
+  filter(!is.na(term))
+
+#tokenize into bigrams
+frame_bigrams <- articles_df %>%
+  unnest_tokens(term, sentence, token = "ngrams", n = 2) %>%
+  filter(!is.na(term))
+
+#combine unigrams and bigrams
+frame_tokens <- bind_rows(
+  frame_unigrams,
+  frame_bigrams
+)
+
+#inspect combined dataframe
+head(frame_tokens)
+```
+
+```{r, include=FALSE}
+#match unigrams and bigrams against previously created dictionary
+frame_matches <- frame_tokens %>%
+  inner_join(frame_dictionary, by = "term")
+
+head(frame_matches)
+```
+
+```{r, include=FALSE}
+#visualize dataframes
+head(articles_df)
+head(frame_unigrams)
+head(frame_bigrams)
+head(frame_tokens)
+```
+
+```{r, include=FALSE}
+#Calculate individual dictionary term frequencies
+dictionary_frequencies <- frame_matches %>%
+  count(frame, term) %>%
+  arrange(frame, desc(n))
+
+dictionary_frequencies
+```
+
+::: {style="text-align: center;"}
+**Frequencies of Frames by Codebook Term**
+:::
+
+```{r}
+knitr::kable(dictionary_frequencies)
+```
+
+::: {style="text-align: center;"}
+**Aggregate Frame Frequencies**
+:::
+
+```{r, include=FALSE}
+#aggregate frame frequencies
+frame_frequencies <- dictionary_frequencies %>%
+  group_by(frame) %>%
+  summarize(n = sum(n)) %>%
+  arrange(desc(n))
+
+frame_frequencies
+```
+
+```{r, include=FALSE}
+#calculate percentages
+frame_frequencies <- frame_frequencies %>%
+  mutate(percentage = round(n / sum(n) * 100, 2))
+```
+
+```{r}
+knitr::kable(frame_frequencies)
+```
+
+::: {style="text-align: center;"}
+**Visualize Frame Frequencies**
+:::
+
+```{r}
+ggplot(frame_frequencies,
+       aes(x = reorder(frame, n), y = n)) +
+  geom_col(fill = "steelblue") +
+  coord_flip() +
+  labs(
+    title = "Frequency of Media Frame Dictionary Matches",
+    x = "Media Frame",
+    y = "Frequency"
+  ) +
+  theme_minimal()
+```
+
+::: {style="text-align: center; background-color:#E8E8E8;"}
+**SUMMARY**
+:::
+
+TO POPULATE TO DO
+
+::: {style="text-align: center; background-color:#D6EAF8;"}
+## RQ2: How are people with long COVID represented in this coverage?
+:::
+
+::: {style="text-align: center; background-color:#E8E8E8;"}
+**PROCESS**
+:::
+
+To address this question, I examined representations of patients through word associations. In order to do this, I investigated pre-selected keywords representing potentially different ways of addressing a person with long COVID through a keyword-in-context analysis (KWIC).
+
+My search terms for the KWIC analysis included: patient, survivor, disabled, sufferer, advocate, activist, worker, and long-hauler.
+
+::: {style="text-align: center; background-color:#E8E8E8;"}
+**RESULT**
+:::
+
+```{r, include=FALSE}
+#Create a corpus using the 'sentence' column as the text field
+my_corpus <- corpus(articles_df, text_field = "sentence") # build a new corpus from the texts
+head(my_corpus)
+```
+
+```{r, include=FALSE}
+#kwic on dataset
+
+#tokenize the corpus
+my_tokens <-tokens(my_corpus)
+long_covid_representation_results <- kwic(my_tokens, phrase(c("patient", "survivor", "disabled", "sufferer", "advocate", "activist", "worker", "long hauler", "long-hauler")), window = 20) %>% as.data.frame() 
+
+#view results
+head(long_covid_representation_results, 20)
+
+#export results
+write.csv(long_covid_representation_results, "long_covid_representation.kwic.csv")
+```
+
+```{r, include=FALSE}
+#get a clean, readable, table
+long_covid_representation_df <- as.data.frame(long_covid_representation_results)
+names(long_covid_representation_df)
+```
+
+```{r, include=FALSE}
+view(long_covid_representation_df)
+```
+
+```{r, echo=FALSE}
+long_covid_representation_df %>%
+  select(pre, keyword, post) %>%
+  DT::datatable(
+    rownames = FALSE,
+    colnames = c("Preceding Context", "Keyword", "Following Context"),
+    options = list(
+      pageLength = 10,
+      autoWidth = TRUE
+    )
+  )
+```
+
+A brief note that I used AI to learn how to make an interactive table rather than just a static table to display the results of my KWIC analysis. I wanted myself and the readers to be able to click through all entries and visualize the preceding and following context for keyword matches in the data.
+
+::: {style="text-align: center; background-color:#E8E8E8;"}
+**SUMMARY**
+:::
+
+::: {style="text-align: center; background-color:#D6EAF8;"}
+## RQ3: Whose perspective and forms of expertise are represented in coverage of long COVID?
+:::
+
+::: {style="text-align: center; background-color:#E8E8E8;"}
+**PROCESS**
+:::
+
+I used a dictionary-based framing analysis to answer this question. I created dictionaries for different types of expertise, and then assessed the frequencies of dictionary terms across the corpus.
+
+[Selected Expertise Types:]{.underline}
+
+1.  **Experiential**
+
+2.  **Clinical**
+
+3.  **Scientific**
+
+4.  **Institutional (public health)**
+
+5.  **Advocacy**
+
+[Included Search Terms:]{.underline}
+
+1.  **Experiential:** Patient, lived experience, personal experience, survivor, patient perspective, long-hauler
+
+2.  **Clinical:** Physician, doctor, clinician, specialist
+
+3.  **Scientific:** Researcher, scientist, study, evidence, clinical trial
+
+4.  **Institutional (public health):** CDC, NIH, WHO, public health agency, FDA; From Bigrams: health administration, kennedy jr, president trump, drug administration, secretary robert, federal government
+
+5.  **Advocacy:** Advocate, activist, patient organization, campaign
+
+::: {style="text-align: center; background-color:#E8E8E8;"}
+**RESULT**
+:::
+
+```{r, include=FALSE}
+#create dictionary
+expertise_dictionary <- tribble(
+  ~expertise, ~term,
+  "Experiential", "patient",
+  "Experiential", "lived experience",
+  "Experiential", "personal experience",
+  "Experiential", "survivor",
+  "Experiential", "patient perspective",
+  "Experiential", "long-hauler",
+
+  "Clinical", "physician",
+  "Clinical", "doctor",
+  "Clinical", "clinician",
+  "Clinical", "specialist",
+
+  "Scientific", "researcher",
+  "Scientific", "scientist",
+  "Scientific", "study",
+  "Scientific", "evidence",
+  "Scientific", "clinical trial",
+
+  "Institutional", "cdc",
+  "Institutional", "nih",
+  "Institutional", "who",
+  "Institutional", "public health agency",
+  "Institutional", "fda",
+  "Institutional", "health administration",
+  "Institutional", "kennedy jr",
+  "Institutional", "president trump",
+  "Institutional", "drug administration",
+  "Institutional", "secretary robert",
+  "Institutional", "federal government",
+
+  "Advocacy", "advocate",
+  "Advocacy", "activist",
+  "Advocacy", "patient organization",
+  "Advocacy", "campaign"
+)
+```
+
+```{r, include=FALSE}
+#import dataset
+articles_df <- import("articles_df.xlsx")
+
+#tokenize into unigrams
+expertise_unigrams <- articles_df %>%
+  unnest_tokens(term, sentence, token = "words", drop = FALSE) %>%
+  filter(!is.na(term))
+
+#tokenize into bigrams
+expertise_bigrams <- articles_df %>%
+  unnest_tokens(term, sentence, token = "ngrams", n = 2, drop = FALSE) %>%
+  filter(!is.na(term))
+
+#tokenize into trigrams
+expertise_trigrams <- articles_df %>%
+  unnest_tokens(term, sentence, token = "ngrams", n = 3, drop = FALSE) %>%
+  filter(!is.na(term))
+
+#combine unigrams, bigrams, and trigrams
+expertise_tokens <- bind_rows(
+  expertise_unigrams,
+  expertise_bigrams,
+  expertise_trigrams
+)
+
+#inspect combined dataframe
+head(expertise_tokens)
+```
+
+```{r, include=FALSE}
+#match tokens against previously created dictionary
+expertise_matches <- expertise_tokens %>%
+  inner_join(expertise_dictionary, by = "term")
+
+head(expertise_matches)
+```
+
+```{r, include=FALSE}
+#visualize dataframes
+head(articles_df)
+head(expertise_unigrams)
+head(expertise_bigrams)
+head(expertise_trigrams)
+head(expertise_tokens)
+```
+
+```{r, include=FALSE}
+#calculate individual dictionary term frequencies
+expertise_dictionary_frequencies <- expertise_matches %>%
+  count(expertise, term) %>%
+  arrange(expertise, desc(n))
+
+expertise_dictionary_frequencies
+```
+
+::: {style="text-align: center;"}
+**Frequencies of Expertise Types by Codebook Term**
+:::
+
+```{r, echo=FALSE}
+knitr::kable(expertise_dictionary_frequencies)
+```
+
+
+::: {style="text-align: center;"}
+**Aggregate Frequencies of Expertise Types**
+:::
+
+```{r, include=FALSE}
+#calculate aggregate frequencies by expertise type
+expertise_frequencies <- expertise_dictionary_frequencies %>%
+  group_by(expertise) %>%
+  summarize(n = sum(n)) %>%
+  arrange(desc(n))
+
+#calculate percentages
+expertise_frequencies <- expertise_frequencies %>%
+  mutate(percentage = round(n / sum(n) * 100, 2))
+```
+
+
+```{r, echo=FALSE}
+knitr::kable(expertise_frequencies)
+```
+
+::: {style="text-align: center;"}
+**Visualize Expertise Type Frequencies**
+:::
+
+```{r, echo=FALSE}
+ggplot(expertise_frequencies,
+       aes(x = reorder(expertise, n), y = n)) +
+  geom_col(fill = "steelblue") +
+  coord_flip() +
+  labs(
+    title = "Frequency of Dictionary Matches by Expertise Type",
+    x = "Expertise Type",
+    y = "Frequency"
+  ) +
+  theme_minimal()
+```
+::: {style="text-align: center; background-color:#E8E8E8;"}
+**SUMMARY**
+:::
