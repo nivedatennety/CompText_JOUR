@@ -136,9 +136,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <li><p>How are people with long COVID represented in this coverage?</p></li>
 <li><p>Whose perspective and forms of expertise are represented in coverage of long COVID?</p></li>
 </ol>
-<p><strong>Data</strong>: I searched for data using the search terms, “long COVID”, “long-COVID”, “COVID long-haulers”, “post-COVID symptoms” in Nexus Uni from January 2020 to December 2026 (through the date of data collection). My search filters included english-language articles, U.S-based news publications, and general-interest news media.</p>
-<p>Based on my search terms and filters, I received 292 results from 2020, 1936 results from 2021, 3785 results from 2022, 1689 results from 2023, 1277 results from 2024, 1139 results from 2025, and 656 results from 2026 (10,774 total articles).</p>
-<p>I conducted stratified random sampling, and randomly selected 100 eligible articles per year, resulting in a target corpus of <strong>700 articles</strong>. I chose this sampling method because I didn’t want to disproportionately weigh years with greater volumes of coverage, to be able to capture trends across all years of the pandemic, and do a year-by-year analysis of the data.</p>
+<p><strong>Data</strong>: ###TO COMPLETE</p>
 <section id="information-about-dataset" class="level2" style="text-align: center; background-color:#D6EAF8;">
 <h2 class="anchored" data-anchor-id="information-about-dataset">Information about Dataset</h2>
 </section>
@@ -426,98 +424,6 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <div style="text-align: center; background-color:#E8E8E8;">
 <p><strong>SUMMARY</strong></p>
 </div>
-<div style="text-align: center;">
-<p><strong>Aggregate Frame Frequencies by Year</strong></p>
-</div>
-<div class="cell">
-<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb4"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb4-1"><a href="#cb4-1" aria-hidden="true" tabindex="-1"></a>knitr<span class="sc">::</span><span class="fu">kable</span>(frame_frequencies_year)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
-<div class="cell-output-display">
-<table class="caption-top table table-sm table-striped small">
-<thead>
-<tr class="header">
-<th style="text-align: right;">year</th>
-<th style="text-align: left;">frame</th>
-<th style="text-align: right;">n</th>
-</tr>
-</thead>
-<tbody>
-<tr class="odd">
-<td style="text-align: right;">2025</td>
-<td style="text-align: left;">Responsibility</td>
-<td style="text-align: right;">345</td>
-</tr>
-<tr class="even">
-<td style="text-align: right;">2025</td>
-<td style="text-align: left;">Human Interest</td>
-<td style="text-align: right;">151</td>
-</tr>
-<tr class="odd">
-<td style="text-align: right;">2025</td>
-<td style="text-align: left;">Economic Consequences</td>
-<td style="text-align: right;">31</td>
-</tr>
-<tr class="even">
-<td style="text-align: right;">2025</td>
-<td style="text-align: left;">Morality</td>
-<td style="text-align: right;">11</td>
-</tr>
-<tr class="odd">
-<td style="text-align: right;">2025</td>
-<td style="text-align: left;">Conflict</td>
-<td style="text-align: right;">7</td>
-</tr>
-<tr class="even">
-<td style="text-align: right;">2026</td>
-<td style="text-align: left;">Responsibility</td>
-<td style="text-align: right;">262</td>
-</tr>
-<tr class="odd">
-<td style="text-align: right;">2026</td>
-<td style="text-align: left;">Human Interest</td>
-<td style="text-align: right;">138</td>
-</tr>
-<tr class="even">
-<td style="text-align: right;">2026</td>
-<td style="text-align: left;">Economic Consequences</td>
-<td style="text-align: right;">62</td>
-</tr>
-<tr class="odd">
-<td style="text-align: right;">2026</td>
-<td style="text-align: left;">Morality</td>
-<td style="text-align: right;">3</td>
-</tr>
-<tr class="even">
-<td style="text-align: right;">2026</td>
-<td style="text-align: left;">Conflict</td>
-<td style="text-align: right;">2</td>
-</tr>
-</tbody>
-</table>
-</div>
-</div>
-<div style="text-align: center;">
-<p><strong>Visualize Aggregate Frame Frequencies over Time</strong></p>
-</div>
-<div class="cell">
-<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb5"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb5-1"><a href="#cb5-1" aria-hidden="true" tabindex="-1"></a><span class="fu">ggplot</span>(frame_frequencies_year,</span>
-<span id="cb5-2"><a href="#cb5-2" aria-hidden="true" tabindex="-1"></a>       <span class="fu">aes</span>(<span class="at">x =</span> year, <span class="at">y =</span> n, <span class="at">color =</span> frame, <span class="at">group =</span> frame)) <span class="sc">+</span></span>
-<span id="cb5-3"><a href="#cb5-3" aria-hidden="true" tabindex="-1"></a>  <span class="fu">geom_line</span>() <span class="sc">+</span></span>
-<span id="cb5-4"><a href="#cb5-4" aria-hidden="true" tabindex="-1"></a>  <span class="fu">geom_point</span>() <span class="sc">+</span></span>
-<span id="cb5-5"><a href="#cb5-5" aria-hidden="true" tabindex="-1"></a>  <span class="fu">labs</span>(</span>
-<span id="cb5-6"><a href="#cb5-6" aria-hidden="true" tabindex="-1"></a>    <span class="at">title =</span> <span class="st">"Frequency of Media Frame Dictionary Matches by Year"</span>,</span>
-<span id="cb5-7"><a href="#cb5-7" aria-hidden="true" tabindex="-1"></a>    <span class="at">x =</span> <span class="st">"Year"</span>,</span>
-<span id="cb5-8"><a href="#cb5-8" aria-hidden="true" tabindex="-1"></a>    <span class="at">y =</span> <span class="st">"Frequency"</span>,</span>
-<span id="cb5-9"><a href="#cb5-9" aria-hidden="true" tabindex="-1"></a>    <span class="at">color =</span> <span class="st">"Media Frame"</span></span>
-<span id="cb5-10"><a href="#cb5-10" aria-hidden="true" tabindex="-1"></a>  ) <span class="sc">+</span></span>
-<span id="cb5-11"><a href="#cb5-11" aria-hidden="true" tabindex="-1"></a>  <span class="fu">theme_minimal</span>()</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
-<div class="cell-output-display">
-<div>
-<figure class="figure">
-<p><img src="NT_final_project_files/figure-html/unnamed-chunk-15-1.png" class="img-fluid figure-img" width="672"></p>
-</figure>
-</div>
-</div>
-</div>
 <p>TO POPULATE TO DO</p>
 <section id="rq2-how-are-people-with-long-covid-represented-in-this-coverage" class="level2" style="text-align: center; background-color:#D6EAF8;">
 <h2 class="anchored" data-anchor-id="rq2-how-are-people-with-long-covid-represented-in-this-coverage">RQ2: How are people with long COVID represented in this coverage?</h2>
@@ -532,8 +438,8 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 </div>
 <div class="cell">
 <div class="cell-output-display">
-<div class="datatables html-widget html-fill-item" id="htmlwidget-663d18ffe6a3cabc3f20" style="width:100%;height:auto;"></div>
-<script type="application/json" data-for="htmlwidget-663d18ffe6a3cabc3f20">{"x":{"filter":"none","vertical":false,"data":[["expert , Dr . Robbins was often willing to take controversial stands . In 1974 , he hired an antiwar","role she chooses to take on . They come with labels of responsibility , such as mother , daughter ,","that the same biological process happens in humans , DeGregori said . But the fact that a review of real-life","that the same biological process happens in humans , DeGregori said . But the fact that a review of real-life","Dr . Helen Ouyang recognized , as a","to teach such skills . In a retreat with residents , I asked what their reactions would be to a","Dr . Helen Ouyang recognized , as a","to teach such skills . In a retreat with residents , I asked what their reactions would be to a","quite good and directionally helpful , but it's also led to instances where he's ordered extra workups largely to assuage",", early-stage queries , getting it wrong most of the time . When the chatbots had all of the pertinent","people just assume that it's right , \" Tiller says . Whereas a doctor or fitness coach would question a","anything but approved uses . And even among the insured , gaining coverage for weight loss remains challenging . One","Dr . Seeley imagined a hypothetical","A dozen years earlier , Beth and I met in an online","M.E . Beth , quieter but further reaching , co-founded the advocacy organization #MEAction , transforming an angry , chaotic","A dozen years earlier , Beth and I met in an online","M.E . Beth , quieter but further reaching , co-founded the advocacy organization #MEAction , transforming an angry , chaotic","That includes \" actually trying to not get ourselves and others sick , to including vulnerable and","89 % ) ; CAMPAIGNS &amp; ELECTIONS ( 89 % ) ; VACCINATION &amp; IMMUNIZATION ( 89 % ) ;","( 89 % ) ; COVID-19 CORONAVIRUS ( 91 % ) ; VOTERS &amp; VOTING ( 76 % ) ;","; SIC2834 PHARMACEUTICAL PREPARATIONS ( 90 % ) ; SIC2833 MEDICINAL CHEMICALS &amp; BOTANICAL PRODUCTS ( 90 % ) ;","former senior health editor at U.S . News , where she wrote and edited consumer-focused content on topics related to","content on topics related to patient advice , health and wellness . She also managed the U.S . News '","According to the , approximately 43 million Americans have had symptoms , some of which include people who are permanently","and edits wellness content and oversees the medical review process . Her writing is ranges broadly across health topics from","The experts advised women to","overcome resistance to vaccination , Gure reviews \" at length the overwhelming benefits of getting the influenza vaccine for the","It’s not just vaccine policy changes I’m worried about . In my professional life , I’m an","If people receive pushback from pharmacists , experts say it's important for patients to speak up and",". Hospital complications were more prevalent in the newonset hypertension group compared to those with preexisting hypertension . Only one","and not based on pseudoscientific ideology ” . He says that he still witnesses many people die or become permanently","pull the Covid vaccines off the market during a deadly phase of the pandemic when he worked as an anti-vaccine","both the issues plaguing the male workforce and where men are making strides ; it also illustrates where policymakers and","at a rate below the federal minimum , could make an impact - although a Biden-era proposed rule to bring","( 73 % ) ; LABOR SECTOR PERFORMANCE ( 90 % ) ; UNEMPLOYED PERSONS ( 90 % ) ;","( 89 % ) ; VOCATIONAL &amp; TECHNICAL TRAINING ( 93 % ) ; TRENDS ( 90 % ) ;","Due to the COVID restrictions in place at the time , visitors were allowed in hospital rooms only if the","to describe what it was that modern civilization was despoiling - - and several decades since the environmental writer and","\" There is a real tendency in America to blame the","” to describe what it was that modern civilization was despoiling — and several decades since the environmental writer and","I'd recently because I became","I didn't have \" become","FITNESS ( 91 % ) ; LONG COVID ( 70 % ) ; COVID CORONAVIRUS ( 70 % ) ;"],["activist","worker","patient","patient","patient","patient","patient","patient","patient","patient","patient","patient","patient","patient","patient","patient","patient","disabled","PATIENT","PATIENT","PATIENT","patient","patient","disabled","patient","advocate","patient","advocate","advocate","patient","disabled","activist","worker","disabled","DISABLED","DISABLED","patient","activist","patient","activist","disabled","disabled","DISABLED"],["who had been a defendant in the infamous Chicago Seven trial to be the state’s director of occupational health .",", wife , and partner .","data showed a high correlation between COVID infection and cancer recurrence makes him think they are on to something .","data showed a high correlation between COVID infection and cancer recurrence makes him think they are on to something .",", that ChatGPT was more helpful than her doctor had been . American health care emphasizes good communication in principle","who started crying at the start of a visit . A brave resident answered with a curse ( and others",", that ChatGPT was more helpful than her doctor had been . American health care emphasizes good communication in principle","who started crying at the start of a visit . A brave resident answered with a curse ( and others","anxieties . \" I was reassured the AI was perhaps wrong , but we spent some resources in doing that","readings and insights , they generally got diagnoses right - but often , when someone is , they're not bringing","or be honest when they're not sure about an answer , AI is sycophantic , and it won't say when","I spoke to had been using compounded GLP-1s to manage her lupus symptoms because of cost issues and was increasing","with obesity who is diagnosed with breast cancer . Obesity increases the risk of cancer recurrence , so GLP-1s could","group that felt like part laboratory group , part refugee camp . We were both sick with myalgic encephalomyelitis /","community into a coordinated force for change . She organized protests , lobbied Congress , urged Google to rewrite its","group that felt like part laboratory group , part refugee camp . We were both sick with myalgic encephalomyelitis /","community into a coordinated force for change . She organized protests , lobbied Congress , urged Google to rewrite its","people in everyday life . \"","CONSENT ( 78 % ) ; CANCER ( 78 % ) ; ELECTIONS ( 77 % ) ; PUBLIC OFFICIALS","CONSENT ( 78 % ) ; CONSPIRACY ( 75 % ) ; CANCER ( 78 % ) ; HEADS OF","CONSENT ( 78 % ) ; VACCINATION &amp; IMMUNIZATION ( 89 % ) ; PODCASTING ( 50 % ) ;","advice , health and wellness . She also managed the U.S . News ' patient advice blog , and oversaw","advice blog , and oversaw the .","due to the virus .","advice and senior living to wellness , nutrition and fitness .","assertively for themselves and to seek second opinions .","and their loved ones . \"","for sensible environmental protections that keep children and communities safe from air pollution and climate change , not least because","for themselves if they want the vaccine .","developed diabetes after long Covid . Researchers noted that the new onset of hypertension did not appear to affect inflammation","from Covid , and he’s afraid that those numbers are about to soar .",". The health secretary also has espoused a discredited theory that the Covid vaccines were the deadliest ever made .","organizations can step in .","workers up to the minimum wage .","WORKERS ( 90 % ) ; POPULATION CHARACTERISTICS ( 78 % ) ; AGING TRENDS ( 78 % ) ;","PERSONS ( 90 % ) ; SECONDARY SCHOOLS ( 54 % ) ; Economy ( % ) ; labor-market (","was likely to die . Nurses told Tracey that her husband would remain in hospital for two weeks and that","Bill McKibben warned of the end of nature - - there is no longer really such a thing , or","for their illness and women are just ignored , \" he said , adding women were often passed off as","Bill McKibben warned of the end of nature — there is no longer really such a thing , or such","with long COVID . I wasn't able to take care of myself in the same ways or exercise at the",", move home with my parents , join a water aerobics class frequented by retirees , and make new friends","PERSONS ( 70 % ) ; SPORTS INSTRUCTION ( 90 % ) ; Health ( % ) ; health ("]],"container":"<table class=\"display\">\n  <thead>\n    <tr>\n      <th>Preceding Context<\/th>\n      <th>Keyword<\/th>\n      <th>Following Context<\/th>\n    <\/tr>\n  <\/thead>\n<\/table>","options":{"pageLength":10,"autoWidth":true,"columnDefs":[{"name":"pre","targets":0},{"name":"keyword","targets":1},{"name":"post","targets":2}],"order":[],"orderClasses":false}},"evals":[],"jsHooks":[]}</script>
+<div class="datatables html-widget html-fill-item" id="htmlwidget-9aee0875ff5b62e22f24" style="width:100%;height:auto;"></div>
+<script type="application/json" data-for="htmlwidget-9aee0875ff5b62e22f24">{"x":{"filter":"none","vertical":false,"data":[["expert , Dr . Robbins was often willing to take controversial stands . In 1974 , he hired an antiwar","role she chooses to take on . They come with labels of responsibility , such as mother , daughter ,","that the same biological process happens in humans , DeGregori said . But the fact that a review of real-life","that the same biological process happens in humans , DeGregori said . But the fact that a review of real-life","Dr . Helen Ouyang recognized , as a","to teach such skills . In a retreat with residents , I asked what their reactions would be to a","Dr . Helen Ouyang recognized , as a","to teach such skills . In a retreat with residents , I asked what their reactions would be to a","quite good and directionally helpful , but it's also led to instances where he's ordered extra workups largely to assuage",", early-stage queries , getting it wrong most of the time . When the chatbots had all of the pertinent","people just assume that it's right , \" Tiller says . Whereas a doctor or fitness coach would question a","anything but approved uses . And even among the insured , gaining coverage for weight loss remains challenging . One","Dr . Seeley imagined a hypothetical","A dozen years earlier , Beth and I met in an online","M.E . Beth , quieter but further reaching , co-founded the advocacy organization #MEAction , transforming an angry , chaotic","A dozen years earlier , Beth and I met in an online","M.E . Beth , quieter but further reaching , co-founded the advocacy organization #MEAction , transforming an angry , chaotic","That includes \" actually trying to not get ourselves and others sick , to including vulnerable and","89 % ) ; CAMPAIGNS &amp; ELECTIONS ( 89 % ) ; VACCINATION &amp; IMMUNIZATION ( 89 % ) ;","( 89 % ) ; COVID-19 CORONAVIRUS ( 91 % ) ; VOTERS &amp; VOTING ( 76 % ) ;","; SIC2834 PHARMACEUTICAL PREPARATIONS ( 90 % ) ; SIC2833 MEDICINAL CHEMICALS &amp; BOTANICAL PRODUCTS ( 90 % ) ;","former senior health editor at U.S . News , where she wrote and edited consumer-focused content on topics related to","content on topics related to patient advice , health and wellness . She also managed the U.S . News '","According to the , approximately 43 million Americans have had symptoms , some of which include people who are permanently","and edits wellness content and oversees the medical review process . Her writing is ranges broadly across health topics from","The experts advised women to","overcome resistance to vaccination , Gure reviews \" at length the overwhelming benefits of getting the influenza vaccine for the","It’s not just vaccine policy changes I’m worried about . In my professional life , I’m an","If people receive pushback from pharmacists , experts say it's important for patients to speak up and",". Hospital complications were more prevalent in the newonset hypertension group compared to those with preexisting hypertension . Only one","and not based on pseudoscientific ideology ” . He says that he still witnesses many people die or become permanently","pull the Covid vaccines off the market during a deadly phase of the pandemic when he worked as an anti-vaccine","both the issues plaguing the male workforce and where men are making strides ; it also illustrates where policymakers and","at a rate below the federal minimum , could make an impact - although a Biden-era proposed rule to bring","( 73 % ) ; LABOR SECTOR PERFORMANCE ( 90 % ) ; UNEMPLOYED PERSONS ( 90 % ) ;","( 89 % ) ; VOCATIONAL &amp; TECHNICAL TRAINING ( 93 % ) ; TRENDS ( 90 % ) ;","Due to the COVID restrictions in place at the time , visitors were allowed in hospital rooms only if the","to describe what it was that modern civilization was despoiling - - and several decades since the environmental writer and","\" There is a real tendency in America to blame the","” to describe what it was that modern civilization was despoiling — and several decades since the environmental writer and","I'd recently because I became","I didn't have \" become","FITNESS ( 91 % ) ; LONG COVID ( 70 % ) ; COVID CORONAVIRUS ( 70 % ) ;"],["activist","worker","patient","patient","patient","patient","patient","patient","patient","patient","patient","patient","patient","patient","patient","patient","patient","disabled","PATIENT","PATIENT","PATIENT","patient","patient","disabled","patient","advocate","patient","advocate","advocate","patient","disabled","activist","worker","disabled","DISABLED","DISABLED","patient","activist","patient","activist","disabled","disabled","DISABLED"],["who had been a defendant in the infamous Chicago Seven trial to be the state’s director of occupational health .",", wife , and partner .","data showed a high correlation between COVID infection and cancer recurrence makes him think they are on to something .","data showed a high correlation between COVID infection and cancer recurrence makes him think they are on to something .",", that ChatGPT was more helpful than her doctor had been . American health care emphasizes good communication in principle","who started crying at the start of a visit . A brave resident answered with a curse ( and others",", that ChatGPT was more helpful than her doctor had been . American health care emphasizes good communication in principle","who started crying at the start of a visit . A brave resident answered with a curse ( and others","anxieties . \" I was reassured the AI was perhaps wrong , but we spent some resources in doing that","readings and insights , they generally got diagnoses right - but often , when someone is , they're not bringing","or be honest when they're not sure about an answer , AI is sycophantic , and it won't say when","I spoke to had been using compounded GLP-1s to manage her lupus symptoms because of cost issues and was increasing","with obesity who is diagnosed with breast cancer . Obesity increases the risk of cancer recurrence , so GLP-1s could","group that felt like part laboratory group , part refugee camp . We were both sick with myalgic encephalomyelitis /","community into a coordinated force for change . She organized protests , lobbied Congress , urged Google to rewrite its","group that felt like part laboratory group , part refugee camp . We were both sick with myalgic encephalomyelitis /","community into a coordinated force for change . She organized protests , lobbied Congress , urged Google to rewrite its","people in everyday life . \"","CONSENT ( 78 % ) ; CANCER ( 78 % ) ; ELECTIONS ( 77 % ) ; PUBLIC OFFICIALS","CONSENT ( 78 % ) ; CONSPIRACY ( 75 % ) ; CANCER ( 78 % ) ; HEADS OF","CONSENT ( 78 % ) ; VACCINATION &amp; IMMUNIZATION ( 89 % ) ; PODCASTING ( 50 % ) ;","advice , health and wellness . She also managed the U.S . News ' patient advice blog , and oversaw","advice blog , and oversaw the .","due to the virus .","advice and senior living to wellness , nutrition and fitness .","assertively for themselves and to seek second opinions .","and their loved ones . \"","for sensible environmental protections that keep children and communities safe from air pollution and climate change , not least because","for themselves if they want the vaccine .","developed diabetes after long Covid . Researchers noted that the new onset of hypertension did not appear to affect inflammation","from Covid , and he’s afraid that those numbers are about to soar .",". The health secretary also has espoused a discredited theory that the Covid vaccines were the deadliest ever made .","organizations can step in .","workers up to the minimum wage .","WORKERS ( 90 % ) ; POPULATION CHARACTERISTICS ( 78 % ) ; AGING TRENDS ( 78 % ) ;","PERSONS ( 90 % ) ; SECONDARY SCHOOLS ( 54 % ) ; Economy ( % ) ; labor-market (","was likely to die . Nurses told Tracey that her husband would remain in hospital for two weeks and that","Bill McKibben warned of the end of nature - - there is no longer really such a thing , or","for their illness and women are just ignored , \" he said , adding women were often passed off as","Bill McKibben warned of the end of nature — there is no longer really such a thing , or such","with long COVID . I wasn't able to take care of myself in the same ways or exercise at the",", move home with my parents , join a water aerobics class frequented by retirees , and make new friends","PERSONS ( 70 % ) ; SPORTS INSTRUCTION ( 90 % ) ; Health ( % ) ; health ("]],"container":"<table class=\"display\">\n  <thead>\n    <tr>\n      <th>Preceding Context<\/th>\n      <th>Keyword<\/th>\n      <th>Following Context<\/th>\n    <\/tr>\n  <\/thead>\n<\/table>","options":{"pageLength":10,"autoWidth":true,"columnDefs":[{"name":"pre","targets":0},{"name":"keyword","targets":1},{"name":"post","targets":2}],"order":[],"orderClasses":false}},"evals":[],"jsHooks":[]}</script>
 </div>
 </div>
 <p>A brief note that I used AI to learn how to make an interactive table rather than just a static table to display the results of my KWIC analysis. I wanted myself and the readers to be able to click through all entries and visualize the preceding and following context for keyword matches in the data.</p>
@@ -754,99 +660,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <div class="cell-output-display">
 <div>
 <figure class="figure">
-<p><img src="NT_final_project_files/figure-html/unnamed-chunk-29-1.png" class="img-fluid figure-img" width="672"></p>
-</figure>
-</div>
-</div>
-</div>
-<div style="text-align: center;">
-<p><strong>Aggregate Frequencies of Expertise Types by Year</strong></p>
-</div>
-<div class="cell">
-<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb6"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb6-1"><a href="#cb6-1" aria-hidden="true" tabindex="-1"></a>knitr<span class="sc">::</span><span class="fu">kable</span>(expertise_frequencies_year)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
-<div class="cell-output-display">
-<table class="caption-top table table-sm table-striped small">
-<thead>
-<tr class="header">
-<th style="text-align: right;">year</th>
-<th style="text-align: left;">expertise</th>
-<th style="text-align: right;">n</th>
-</tr>
-</thead>
-<tbody>
-<tr class="odd">
-<td style="text-align: right;">2025</td>
-<td style="text-align: left;">Institutional</td>
-<td style="text-align: right;">475</td>
-</tr>
-<tr class="even">
-<td style="text-align: right;">2025</td>
-<td style="text-align: left;">Scientific</td>
-<td style="text-align: right;">93</td>
-</tr>
-<tr class="odd">
-<td style="text-align: right;">2025</td>
-<td style="text-align: left;">Clinical</td>
-<td style="text-align: right;">35</td>
-</tr>
-<tr class="even">
-<td style="text-align: right;">2025</td>
-<td style="text-align: left;">Advocacy</td>
-<td style="text-align: right;">11</td>
-</tr>
-<tr class="odd">
-<td style="text-align: right;">2025</td>
-<td style="text-align: left;">Experiential</td>
-<td style="text-align: right;">8</td>
-</tr>
-<tr class="even">
-<td style="text-align: right;">2026</td>
-<td style="text-align: left;">Institutional</td>
-<td style="text-align: right;">393</td>
-</tr>
-<tr class="odd">
-<td style="text-align: right;">2026</td>
-<td style="text-align: left;">Clinical</td>
-<td style="text-align: right;">84</td>
-</tr>
-<tr class="even">
-<td style="text-align: right;">2026</td>
-<td style="text-align: left;">Scientific</td>
-<td style="text-align: right;">74</td>
-</tr>
-<tr class="odd">
-<td style="text-align: right;">2026</td>
-<td style="text-align: left;">Experiential</td>
-<td style="text-align: right;">23</td>
-</tr>
-<tr class="even">
-<td style="text-align: right;">2026</td>
-<td style="text-align: left;">Advocacy</td>
-<td style="text-align: right;">7</td>
-</tr>
-</tbody>
-</table>
-</div>
-</div>
-<div style="text-align: center;">
-<p><strong>Visualize Aggregate Frequencies of Expertise Types over Time</strong></p>
-</div>
-<div class="cell">
-<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb7"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb7-1"><a href="#cb7-1" aria-hidden="true" tabindex="-1"></a><span class="fu">ggplot</span>(expertise_frequencies_year,</span>
-<span id="cb7-2"><a href="#cb7-2" aria-hidden="true" tabindex="-1"></a>       <span class="fu">aes</span>(<span class="at">x =</span> year, <span class="at">y =</span> n, <span class="at">color =</span> expertise, <span class="at">group =</span> expertise)) <span class="sc">+</span></span>
-<span id="cb7-3"><a href="#cb7-3" aria-hidden="true" tabindex="-1"></a>  <span class="fu">geom_line</span>() <span class="sc">+</span></span>
-<span id="cb7-4"><a href="#cb7-4" aria-hidden="true" tabindex="-1"></a>  <span class="fu">geom_point</span>() <span class="sc">+</span></span>
-<span id="cb7-5"><a href="#cb7-5" aria-hidden="true" tabindex="-1"></a>  <span class="fu">labs</span>(</span>
-<span id="cb7-6"><a href="#cb7-6" aria-hidden="true" tabindex="-1"></a>    <span class="at">title =</span> <span class="st">"Frequency of Dictionary Matches by Expertise Type and Year"</span>,</span>
-<span id="cb7-7"><a href="#cb7-7" aria-hidden="true" tabindex="-1"></a>    <span class="at">x =</span> <span class="st">"Year"</span>,</span>
-<span id="cb7-8"><a href="#cb7-8" aria-hidden="true" tabindex="-1"></a>    <span class="at">y =</span> <span class="st">"Frequency"</span>,</span>
-<span id="cb7-9"><a href="#cb7-9" aria-hidden="true" tabindex="-1"></a>    <span class="at">color =</span> <span class="st">"Expertise Type"</span></span>
-<span id="cb7-10"><a href="#cb7-10" aria-hidden="true" tabindex="-1"></a>  ) <span class="sc">+</span></span>
-<span id="cb7-11"><a href="#cb7-11" aria-hidden="true" tabindex="-1"></a>  <span class="fu">theme_minimal</span>()</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
-<div class="cell-output-display">
-<div>
-<figure class="figure">
-<p><img src="NT_final_project_files/figure-html/unnamed-chunk-32-1.png" class="img-fluid figure-img" width="672"></p>
+<p><img src="NT_final_project_files/figure-html/unnamed-chunk-25-1.png" class="img-fluid figure-img" width="672"></p>
 </figure>
 </div>
 </div>
