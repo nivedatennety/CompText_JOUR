@@ -5,21 +5,20 @@ date: "2025-05-10"
 output: html_document
 ---
 
-<div style="text-align: center;">
+::: {style="text-align: center;"}
 # 4B Movement in the English-Speaking World
-</div>
+:::
 
 The 4B movement is a radical feminist movement that originated in South Korea between 2017 and 2019 (Lee & Jeong 2021). It advocates for four principles: no dating, no sex, no childbirth, and no marriage with men. This movement aims to reject traditional gender roles and challenge patriarchal culture. In this project, I aim to explore the 4B movement in the English-speaking world, particularly in the United States.
 
-My key **research questions** are:  
-  1.  How is the 4B movement reported by mainstream media?  
-  2.  What are participants of the 4B movement discussing in online spaces?
+My key **research questions** are:\
+1. How is the 4B movement reported by mainstream media?\
+2. What are participants of the 4B movement discussing in online spaces?
 
-**Data**:  
-  I used data from newspaper articles and Reddit discussions.  
-  1.  **Newspaper**: I searched for “4B movement” in NexisUni and found 317 English-language articles published in North America before February 5th, 2025. After removing duplicates and excluding articles that did not mention the movement in the main body, the final sample size for newspaper articles is **238**.  
-  2.  **Reddit**: I also collected posts and comments from the “4Bmovement” subreddit between April 1st and May 1st, 2025. The final sample size for online discussions is **6,773**.
-
+**Data**:\
+I used data from newspaper articles and Reddit discussions.\
+1. **Newspaper**: I searched for “4B movement” in NexisUni and found 317 English-language articles published in North America before February 5th, 2025. After removing duplicates and excluding articles that did not mention the movement in the main body, the final sample size for newspaper articles is **238**.\
+2. **Reddit**: I also collected posts and comments from the “4Bmovement” subreddit between April 1st and May 1st, 2025. The final sample size for online discussions is **6,773**.
 
 ```{r message=FALSE, warning=FALSE, include=FALSE, paged.print=FALSE}
 library(RedditExtractoR)
@@ -52,9 +51,9 @@ library(reshape2)
 
 ```
 
-<div style="text-align: center;">
+::: {style="text-align: center;"}
 ## Result 1: Trend – Is 4B a Real Thing?
-</div>
+:::
 
 ```{r message=FALSE, warning=FALSE, include=FALSE, paged.print=FALSE}
 newspaper <- read_csv("FullArticles_4.14.csv")
@@ -97,7 +96,6 @@ newspaper %>%
 
 ```
 
-
 ### Trends of Social Media
 
 ```{r echo=FALSE, message=FALSE, warning=FALSE, paged.print=FALSE}
@@ -116,7 +114,7 @@ reddit %>%
 
 ```
 
-<div style="background-color:#fffde7; padding:4px; border-radius:4px;">
+::: {style="background-color:#fffde7; padding:4px; border-radius:4px;"}
 #### Summary of Trend
 
 First, this study examines the **trends in news coverage and online discussions** related to the 4B movement.
@@ -124,12 +122,11 @@ First, this study examines the **trends in news coverage and online discussions*
 Most of the **news articles** were published **during the presidential election period**, with about 5 to 15 articles each day during that time. Before and after the election, the 4B movement was rarely mentioned. This suggests that, in the eyes of mainstream media, 4B was seen as a fleeting reaction to the election or a debate topic between political parties, rather than a real or ongoing issue worthy of attention.
 
 In contrast, when we turn to **online discussions**, a different picture emerges. The 4Bmovement subreddit was created in 2023 and currently has around 24,000 members. In the past 30 days alone, there were 6,773 posts and comments. These discussions were **evenly distributed throughout the month**, with over 100 entries per day. This indicates that, in the English-speaking world, the 4B movement is not just a momentary reaction to presidential election. It is an ongoing and active discourse.
-</div>
+:::
 
-
-<div style="text-align: center;">
+::: {style="text-align: center;"}
 ## Result 2: Bigrams & KWIC – Who or What Is the Subject of 4B?
-</div>
+:::
 
 ### Bigrams from Newspapers
 
@@ -175,7 +172,6 @@ ggplot(bigram2, aes(x = fct_reorder(bigram, n), y = n)) +
   theme_minimal()
 
 ```
-
 
 ### Bigrams from Social Media
 
@@ -238,8 +234,9 @@ ggplot(bigram2, aes(x = fct_reorder(bigram, n), y = n)) +
 
 ```
 
-<div style="background-color:#fffde7; padding:4px; border-radius:4px;">
+::: {style="background-color:#fffde7; padding:4px; border-radius:4px;"}
 #### Summary of Bigrams
+
 Here, I examined the most frequently occurring bigrams in both news articles and online discussions. After removing meaningless or irrelevant phrases such as “video clip” and “http www.reddit.com,” I listed the top 20 most common bigrams in each dataset.
 
 In the news articles, most of the top bigrams were related to the **4B movement** itself, its **social context** (such as its origin in South Korea), and various **political figures or events** in the US.
@@ -247,11 +244,12 @@ In the news articles, most of the top bigrams were related to the **4B movement*
 In online discussions, the most common bigrams focused on **men, women, friends, and relationships**, as well as phrases that criticized patriarchy and heteronormative norms, such as **male-centered, hate women, and internalized misogyny**.
 
 These bigrams help reveal the main subjects of the reports and discussions. To further understand the specific meanings and contexts of these terms, I next use **KWIC analysis** to closely examine what adjectives are associated with those subjects.
-</div>
+:::
 
 ### KWIC with Newspapers
 
 #### Word Cloud for 4B movement
+
 ```{r message=FALSE, warning=FALSE, include=FALSE, paged.print=FALSE}
 my_corpus <- corpus(newspaper, text_field = "sentence")
 my_tokens <- tokens(my_corpus)
@@ -278,6 +276,7 @@ wordcloud(words = word$word,
 ```
 
 #### Word Cloud for Donald Trump
+
 ```{r echo=FALSE, message=FALSE, warning=FALSE, paged.print=FALSE}
 my_corpus <- corpus(newspaper, text_field = "sentence")
 my_tokens <- tokens(my_corpus)
@@ -307,6 +306,7 @@ wordcloud(words = word$word,
 ### KWIC with Reddits
 
 #### Word Cloud for Men
+
 ```{r message=FALSE, warning=FALSE, include=FALSE, paged.print=FALSE}
 my_corpus <- corpus(reddit, text_field = "full_text")
 my_tokens <- tokens(my_corpus)
@@ -334,6 +334,7 @@ wordcloud(words = word$word,
 ```
 
 #### Word Cloud for Relationships & Marriage
+
 ```{r message=FALSE, warning=FALSE, include=FALSE, paged.print=FALSE}
 my_corpus <- corpus(reddit, text_field = "full_text")
 my_tokens <- tokens(my_corpus)
@@ -352,7 +353,6 @@ word <- tokens %>%
 
 ```
 
-
 ```{r echo=FALSE, message=FALSE, warning=FALSE, paged.print=FALSE}
 wordcloud(words = word$word, 
           freq = word$n, 
@@ -361,19 +361,20 @@ wordcloud(words = word$word,
           scale = c(5, 0.3))
 ```
 
-
-<div style="background-color:#fffde7; padding:4px; border-radius:4px;">
+::: {style="background-color:#fffde7; padding:4px; border-radius:4px;"}
 #### Summary of KWIC
+
 Based on the top 20 bigrams from newspaper reports, the most common subjects are the “4B movement” and “Donald Trump.” I used KWIC analysis to examine the adjectives surrounding these terms. The results show that 4B-related news often mentions **Trump’s return** to the presidency, and the **4B movement** is frequently described as **feminist and extreme**.
 
 In Reddit discussions, the most frequent bigrams center around “men” and “relationships.” KWIC analysis reveals that **men are often portrayed negatively**, with adjectives like desperate, uncomfortable and violent. Meanwhile, **marriage and romantic relationships**, especially heterosexual ones, are frequently framed as a **trap** or as **unimportant**.
-</div>
+:::
 
-<div style="text-align: center;">
+::: {style="text-align: center;"}
 ## Result 3: Sentiment Analysis - How Does 4B Feel About Sex, Romance, and Men?
-</div>
+:::
 
 #### Sentiment Analysis for Newspaper
+
 ```{r message=FALSE, warning=FALSE, include=FALSE, paged.print=FALSE}
 sentence <- str_replace_all(newspaper$sentence, "- ", "")
 sentence_tk <- tibble(sentence,)
@@ -461,6 +462,7 @@ sentiments_all %>%
 ```
 
 #### Sentiment Analysis for Reddit Discussions
+
 ```{r message=FALSE, warning=FALSE, include=FALSE, paged.print=FALSE}
 sentence <- str_replace_all(reddit$full_text, "- ", "")
 sentence_tk <- tibble(sentence,)
@@ -544,9 +546,10 @@ sentiments_all %>%
        y = NULL)
 ```
 
-####  Examine the positive sentiment
+#### Examine the positive sentiment
 
 ##### Word Cloud for Sex in Newspapers
+
 ```{r message=FALSE, warning=FALSE, include=FALSE, paged.print=FALSE}
 my_corpus <- corpus(newspaper, text_field = "sentence")
 my_tokens <- tokens(my_corpus)
@@ -585,6 +588,7 @@ comparison.cloud(sentiment_matrix,
 ```
 
 ##### Word Cloud for Sex in Reddit
+
 ```{r message=FALSE, warning=FALSE, include=FALSE, paged.print=FALSE}
 my_corpus <- corpus(reddit, text_field = "full_text")
 my_tokens <- tokens(my_corpus)
@@ -602,7 +606,6 @@ word <- tokens %>%
   count(word, sort = TRUE)
 
 ```
-
 
 ```{r echo=FALSE, message=FALSE, warning=FALSE, paged.print=FALSE}
 nrc_posneg <- get_sentiments("nrc") %>%
@@ -623,15 +626,14 @@ comparison.cloud(sentiment_matrix,
                  title.size = 1.5)
 ```
 
-
-<div style="background-color:#fffde7; padding:4px; border-radius:4px;">
+::: {style="background-color:#fffde7; padding:4px; border-radius:4px;"}
 #### Summary of the positive sentiment analysis
 
 Both the sentiment analysis of news reports and online discussions show that **positive is the most common sentiment**, with trust and anticipation as the leading sub-sentiments. For each of these positive sentiments, **sex** emerges as the most contributing word. This reflects that in the NRC lexicon, sex is categorized as a positive term, associated with joy, trust, and anticipation.
 
 However, when I actually read the original online discussions, I noticed that sex was often not discussed in a positive way by 4B participants. This made me question **how accurately** the positive sentiment analysis captures the tone and meaning of these discussions and reports.
 
-To explore this further, I used KWIC and generated two word clouds to examine **what kinds of words typically appear in the context of sex**. 
+To explore this further, I used KWIC and generated two word clouds to examine **what kinds of words typically appear in the context of sex**.
 
 Based on the two sentiment word clouds, it’s clear that sex is definitely not being discussed in a genuinely positive way.
 
@@ -640,11 +642,12 @@ In newspaper articles, discussions of sex often appear alongside terms like **vi
 In online discussions, leading words include **humiliating and degrading**, reflecting how 4B participants perceive heterosexual sex. Other frequently co-occurring words are **abuse, painful, porn, and assault**, which also help explain why they view sex in this way.
 
 In conclusion, I believe it’s fair to say that the sentiment analysis **overestimates the positivity** in both the articles and the online discussions.
-</div>
+:::
 
-####  Examine the negative sentiment
+#### Examine the negative sentiment
 
 ##### Quotes from Reddit: violence and hate
+
 ```{r message=FALSE, warning=FALSE, include=FALSE, paged.print=FALSE}
 my_corpus <- corpus(reddit, text_field = "full_text")
 my_tokens <- tokens(my_corpus)
@@ -657,31 +660,39 @@ kwic %>%
 
 ```
 
-<div style="font-size:16px; line-height:1.8; margin-top:10px;">
-
+::: {style="font-size:16px; line-height:1.8; margin-top:10px;"}
 <p style="color:#D2691E; text-align:center;">
+
 “ I don’t hate men the same way men hate women. ”
+
 </p>
 
 <p style="color:#4682B4; text-align:center;">
+
 “ When women say they hate men, they want nothing to do with them. ”
+
 </p>
 
 <p style="color:#8B008B; text-align:center;">
+
 “ What you’re describing isn’t the hatred of men but the violence and sexism you have received from men. ”
+
 </p>
 
 <p style="color:#2E8B57; text-align:center;">
+
 “ A world where we are never truly safe from male violence. ”
+
 </p>
 
 <p style="color:#B22222; text-align:center;">
+
 “ Decentering them does not exclude us from their violence. We need to keep ourselves safe. ”
+
 </p>
+:::
 
-</div>
-
-<div style="background-color:#fffde7; padding:4px; border-radius:4px;">
+::: {style="background-color:#fffde7; padding:4px; border-radius:4px;"}
 #### Summary of the negative sentiment analysis
 
 For the negative sentiment analysis, the most common words in newspapers are **hate, violence, abuse, abortion, murder, and strike**. In Reddit posts, the top negative words include **hate, abuse, violence, and porn**.
@@ -693,11 +704,11 @@ These sentences express women’s negative emotions toward men, while also provi
 Second, 4B participants seem to try to redefine the concept of hate. They view men’s hatred of women as more active, violent, and malicious, while women’s hatred of men as a reaction and an expression of indifference or emotional detachment.
 
 Overall, based on my observations, the negative sentiment analysis seems more accurate in capturing the tone of these discussions. Although the original analysis identified positive sentiment, especially trust and anticipation, as the most common, my further investigation suggests that negative emotions, particularly fear and anger, may actually be more dominant.
-</div>
+:::
 
 What is the final takeaway for sentiment analysis?
 
-<div style="background-color:#fffde7; padding:4px; border-radius:4px;">
+::: {style="background-color:#fffde7; padding:4px; border-radius:4px;"}
 #### Summary of Sentiment Analysis
 
 I believe the **inaccuracy of sentiment analysis** in this case actually reflects a core feature of the 4B movement, that is, its emphasis on **deconstructing and redefining dominant social and gender norms**.
@@ -705,12 +716,11 @@ I believe the **inaccuracy of sentiment analysis** in this case actually reflect
 In traditional patriarchal and heteronormative cultures, **marriage, romantic relationships, and sex** are typically seen as **desirable and normative**. **Men** are viewed as the **stronger and superior** gender, both socially and relationally, and often perceived by women as **cooperative and attractive**.
 
 However, within 4B discourse, these ideas are turned upside down. **Sex**, especially heterosexual sex, is seen as something that primarily serves men, while being **degrading** and frequently associated with **violence** for women. **Marriage and romance** are portrayed as **unimportant, deceptive, or as symbols of patriarchy**, representing the exploitation and oppression of women. **Men**, in this discourse, are often associated with **violence, danger, and unattractiveness**, reflecting a kind of **gender separatism**.
-</div>
+:::
 
-
-<div style="text-align: center;">
-##  Result 4: Topic Modeling – What Are the Main Topics of 4B?
-</div>
+::: {style="text-align: center;"}
+## Result 4: Topic Modeling – What Are the Main Topics of 4B?
+:::
 
 #### Topic model for Newspaper Reports
 
@@ -740,7 +750,6 @@ DTM <- DTM[sel_idx, ]
 textdata <- textdata[sel_idx, ]
 ```
 
-
 ```{r message=FALSE, warning=FALSE, include=FALSE, paged.print=FALSE}
 K <- 5
 set.seed(8888)
@@ -760,7 +769,7 @@ topics <- tibble(topic = 1:K, top_words = topicNames)
 print(topics)
 ```
 
-##### Quote from Topic 1: Trump & Politics 
+##### Quote from Topic 1: Trump & Politics
 
 ```{r echo=FALSE, message=FALSE, warning=FALSE, paged.print=FALSE, results='asis'}
 theta_df <- as.data.frame(theta) %>%
@@ -862,7 +871,6 @@ highlighted_quote <- glue('<div style="color: #0088cc; padding: 10px;">
 cat(highlighted_quote)
 ```
 
-
 ```{r message=FALSE, warning=FALSE, include=FALSE, paged.print=FALSE}
 top_terms <- tidy(topicModel, matrix = "beta") %>%
   group_by(topic) %>%
@@ -885,7 +893,6 @@ top_terms <- top_terms %>%
   left_join(topic_labels, by = "topic")
 
 ```
-
 
 ```{r echo=FALSE, message=FALSE, warning=FALSE, paged.print=FALSE}
 theta_df <- as.data.frame(theta) %>% 
@@ -910,7 +917,6 @@ ggplot(topic_prop,
        x = NULL, y = "Proportion of Corpus") +
   theme_minimal(base_size = 13)
 ```
-
 
 ```{r echo=FALSE, message=FALSE, warning=FALSE, paged.print=FALSE}
 blue_palette <- c(
@@ -937,21 +943,17 @@ ggplot(top_terms, aes(x = beta, y = term, fill = factor(topic))) +
   )
 ```
 
-<div style="background-color:#fffde7; padding:4px; border-radius:4px;">
+::: {style="background-color:#fffde7; padding:4px; border-radius:4px;"}
 ##### Summary of Topic Modeling on Newspaper Report of the 4B Movement
 
 In analyzing U.S. media coverage of the 4B movement, I tested models with 4 to 7 topics and ultimately selected the **5-topic** version.
 
-First, some news articles mention the 4B movement as a **side example** in the context of **presidential election debates**, rather than engaging with it in depth. 
-1) In Democratic discourse, 4B is often connected to **abortion rights**. 
-2) In contrast, Republican commentary tends to **mock or dismiss** the movement. For example, one commentator said: “I still can’t get over the 4B movement… women that are cutting their hair and putting it on social media… pledging to never have sex with their husband… divorcing their husbands if they voted for Donald Trump…”
+First, some news articles mention the 4B movement as a **side example** in the context of **presidential election debates**, rather than engaging with it in depth. 1) In Democratic discourse, 4B is often connected to **abortion rights**. 2) In contrast, Republican commentary tends to **mock or dismiss** the movement. For example, one commentator said: “I still can’t get over the 4B movement… women that are cutting their hair and putting it on social media… pledging to never have sex with their husband… divorcing their husbands if they voted for Donald Trump…”
 
-In articles **focused specifically on the 4B movement**,
-1) one theme highlights its **origins in South Korea**, where it emerged as a response to deeply rooted patriarchy and gender-based violence, including hate crimes against women in public spaces. 
-2) Another theme centers on **American 4B participants**, who are often active on platforms like TikTok and whose involvement is closely tied to Trump's presidential election.
+In articles **focused specifically on the 4B movement**, 1) one theme highlights its **origins in South Korea**, where it emerged as a response to deeply rooted patriarchy and gender-based violence, including hate crimes against women in public spaces. 2) Another theme centers on **American 4B participants**, who are often active on platforms like TikTok and whose involvement is closely tied to Trump's presidential election.
 
 Overall, U.S. media coverage of the 4B movement is highly related to its political background.
-</div>
+:::
 
 #### Topic model for Reddit Discussions
 
@@ -981,7 +983,6 @@ DTM <- DTM[sel_idx, ]
 textdata <- textdata[sel_idx, ]
 ```
 
-
 ```{r message=FALSE, warning=FALSE, include=FALSE, paged.print=FALSE}
 K <- 10
 set.seed(9999)
@@ -1002,6 +1003,7 @@ print(topics)
 ```
 
 ##### Quote from Topic 1: Patriarchal Family & Marriage
+
 ```{r echo=FALSE, message=FALSE, warning=FALSE, paged.print=FALSE, results='asis'}
 theta_df <- as.data.frame(theta) %>%
   rownames_to_column(var = "doc_id") %>%  
@@ -1024,6 +1026,7 @@ cat(highlighted_quote)
 ```
 
 ##### Quote from Topic 2: Feminist Discourse
+
 ```{r echo=FALSE, message=FALSE, warning=FALSE, paged.print=FALSE, results='asis'}
 topic_num <- 2
 topic_col <- as.character(topic_num)
@@ -1097,7 +1100,6 @@ cat(highlighted_quote)
 
 ```
 
-
 ##### Quote from Topic 6: Romantic Fantasy & Male Desire
 
 ```{r echo=FALSE, message=FALSE, warning=FALSE, paged.print=FALSE, results='asis'}
@@ -1116,7 +1118,8 @@ highlighted_quote <- glue('<div style="color:#26a69a; padding: 10px;"> {topic6$t
 cat(highlighted_quote)
 ```
 
-##### Quote from Topic 7: Harassment & De-Beautifying 
+##### Quote from Topic 7: Harassment & De-Beautifying
+
 ```{r echo=FALSE, message=FALSE, warning=FALSE, paged.print=FALSE, results='asis'}
 topic_num <- 7
 topic_col <- as.character(topic_num)
@@ -1133,8 +1136,8 @@ highlighted_quote <- glue('<div style="color:#9ccc65; padding: 10px;"> {topic7$t
 cat(highlighted_quote)
 ```
 
-
 ##### Quote from Topic 8: Friendship & Boundaries
+
 ```{r echo=FALSE, message=FALSE, warning=FALSE, paged.print=FALSE, results='asis'}
 topic_num <- 8
 topic_col <- as.character(topic_num)
@@ -1152,6 +1155,7 @@ cat(highlighted_quote)
 ```
 
 ##### Quote from Topic 9: Abusive Relationships
+
 ```{r echo=FALSE, message=FALSE, warning=FALSE, paged.print=FALSE, results='asis'}
 topic_num <- 9
 topic_col <- as.character(topic_num)
@@ -1169,6 +1173,7 @@ cat(highlighted_quote)
 ```
 
 ##### Quote from Topic 10: Life Beyond Sex and Romance
+
 ```{r echo=FALSE, message=FALSE, warning=FALSE, paged.print=FALSE, results='asis'}
 topic_num <- 10
 topic_col <- as.character(topic_num)
@@ -1184,7 +1189,6 @@ highlighted_quote <- glue('<div style="color:#a5d6a7; padding: 10px;"> {topic10$
 
 cat(highlighted_quote)
 ```
-
 
 ```{r message=FALSE, warning=FALSE, include=FALSE, paged.print=FALSE}
 top_terms <- tidy(topicModel, matrix = "beta") %>%
@@ -1215,7 +1219,6 @@ top_terms <- top_terms %>%
 
 ```
 
-
 ```{r echo=FALSE, message=FALSE, warning=FALSE, paged.print=FALSE}
 theta_df <- as.data.frame(theta) %>% 
   tibble::rownames_to_column(var = "doc_id")
@@ -1239,7 +1242,6 @@ ggplot(topic_prop,
        x = NULL, y = "Proportion of Corpus") +
   theme_minimal(base_size = 13)
 ```
-
 
 ```{r echo=FALSE, message=FALSE, warning=FALSE, paged.print=FALSE}
 green_palette <- c(
@@ -1271,8 +1273,7 @@ ggplot(top_terms, aes(x = beta, y = term, fill = factor(topic))) +
   )
 ```
 
-
-<div style="background-color:#fffde7; padding:4px; border-radius:4px;">
+::: {style="background-color:#fffde7; padding:4px; border-radius:4px;"}
 ##### Summary of Topic Modeling on Online Discussions of the 4B Movement
 
 In conducting the topic modeling, I explored models ranging from 5 to 10 topics. I ultimately chose to present the **10-topic** version, as I believe the online 4B movement contains rich and nuanced discussions that deserve a more detailed thematic breakdown.
@@ -1281,20 +1282,18 @@ The **first** thematic cluster centers on **critiques of patriarchal culture**. 
 
 In the **second** part, women share their **everyday experiences with men**, including: 1) **poor hygiene** and a lack of domestic responsibility in daily life; 2) **abusive relationships**, either personally or through friends. 3) and **harassment in public spaces**;
 
-Third, **friendship** emerges as a distinct theme.
-Many participants talk about having female friends who are stuck in toxic relationships but unwilling to leave. On one hand, they express the **emotional exhaustion** of constantly being expected to offer support, which leads to a strong need to set boundaries. On the other hand, they highlight the importance of investing in **friendships with shared values**.
+Third, **friendship** emerges as a distinct theme. Many participants talk about having female friends who are stuck in toxic relationships but unwilling to leave. On one hand, they express the **emotional exhaustion** of constantly being expected to offer support, which leads to a strong need to set boundaries. On the other hand, they highlight the importance of investing in **friendships with shared values**.
 
 Finally, participants also shared their **lives that are not centered around sex or romantic relationships**. This includes: 1) **feminist reading and discussions**; 2) friendship, leisure, work, and **other aspects of everyday life**.
 
-In summary, news reports related to the 4B movement mainly focus on the political context in the United States as well as the origins of the movement and the profiles of its participants. 
+In summary, news reports related to the 4B movement mainly focus on the political context in the United States as well as the origins of the movement and the profiles of its participants.
 
 In contrast, online discussions around 4B are more centered on critiques of patriarchy and its manifestations in sex, romantic relationships, marriage and family, and broader cultural norms. These discussions often stem from women’s negative experiences with men in daily life, intimate relationships, and public spaces. These discussions further reflect a desire to explore alternative ways of living that are not centered around sex or romantic love, and that are separated from men.
+:::
 
-</div>
-
-<div style="text-align: center;">
+::: {style="text-align: center;"}
 ## Conclusion
-</div>
+:::
 
 This project explored how the 4B movement is represented in mainstream media and discussed in online spaces. Using bigram analysis, sentiment analysis, and topic modeling, I addressed several key questions: Is the 4B movement a real phenomenon in the English-speaking world? What are its main subjects? How do participants feel about traditional notions of sex, romance, and men? And finally, what are the main topics of discussion?
 
@@ -1303,7 +1302,6 @@ The findings highlight a striking contrast between institutional and grassroots 
 In contrast, Reddit discussions reveal that the 4B movement operates as a dynamic and evolving discourse community in the English-speaking world. On one hand, participants deconstruct traditional cultural paradigms that are deeply rooted in patriarchal norm, includeing heterosexual romance, sex, and marriage. This deconstruction is grounded in widely shared personal and collective experiences of gender-based violence in both public and private life. On the other hand, participants attempt to redefine foundational concepts such as sex, men, romantic relationships, and marriage. The movement also imagines and builds a lifestylf that is not centered around sex or romantic relationships, but instead focused on friendship, women’s communities, hobbies, self-growth, and autonomy.
 
 Overall, I think the 4B movement shows how feminists are trying to break away from patriarchal and heteronormative norms in their personal lives and create new ways of living. While the movement is still relatively small in the English-speaking world, it may grow in the future, just as staying single or choosing not to have children has become a very common lifestyle among young people in China and South Korea.
-
 
 #### Limitation & Future Direction
 
@@ -1320,4 +1318,5 @@ Second, I want to thank my classmates for their thoughtful feedback and for gene
 Third, I used ChatGPT-4o to debug my codes.
 
 #### Reference
+
 Lee, J., & Jeong, E. (2021). The 4B movement: Envisioning a feminist future with/in a non-reproductive future in Korea. Journal of Gender Studies, 30(5), 633-644.

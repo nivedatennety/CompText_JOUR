@@ -21,7 +21,12 @@ My key **research questions** are:
 
 3.  Whose perspective and forms of expertise are represented in coverage of long COVID?
 
-**Data**: ###TO COMPLETE
+**Data**:
+I searched for data using the search terms, "long COVID", "long-COVID", "COVID long-haulers", "post-COVID symptoms" in Nexus Uni from January 2020 to December 2026 (through the date of data collection). My search filters included english-language articles, U.S-based news publications, and general-interest news media. 
+
+Based on my search terms and filters, I received 292 results from 2020, 1936 results from 2021, 3785 results from 2022, 1689 results from 2023, 1277 results from 2024, 1139 results from 2025, and 656 results from 2026 (10,774 total articles). 
+
+I conducted stratified random sampling, and randomly selected 100 eligible articles per year, resulting in a target corpus of **700 articles**. I chose this sampling method because I didn't want to disproportionately weigh years with greater volumes of coverage, to be able to capture trends across all years of the pandemic, and do a year-by-year analysis of the data. 
 
 ```{r message=FALSE, warning=FALSE, include=FALSE, paged.print=FALSE}
 library(stringi)
@@ -267,6 +272,47 @@ ggplot(frame_frequencies,
 ::: {style="text-align: center; background-color:#E8E8E8;"}
 **SUMMARY**
 :::
+
+::: {style="text-align: center;"}
+**Aggregate Frame Frequencies by Year**
+:::
+
+```{r, include=FALSE}
+head(frame_matches)
+```
+
+```{r, include=FALSE}
+#aggregate frame frequencies by year
+frame_frequencies_year <- frame_matches %>%
+  mutate(year = lubridate::year(as.Date(`published_date`))) %>%
+  count(year, frame) %>%
+  arrange(year, desc(n))
+
+frame_frequencies_year
+```
+
+```{r}
+knitr::kable(frame_frequencies_year)
+```
+
+::: {style="text-align: center;"}
+**Visualize Aggregate Frame Frequencies over Time**
+:::
+
+```{r}
+ggplot(frame_frequencies_year,
+       aes(x = year, y = n, color = frame, group = frame)) +
+  geom_line() +
+  geom_point() +
+  labs(
+    title = "Frequency of Media Frame Dictionary Matches by Year",
+    x = "Year",
+    y = "Frequency",
+    color = "Media Frame"
+  ) +
+  theme_minimal()
+```
+
 
 TO POPULATE TO DO
 
@@ -516,6 +562,44 @@ ggplot(expertise_frequencies,
   ) +
   theme_minimal()
 ```
+
+::: {style="text-align: center;"}
+**Aggregate Frequencies of Expertise Types by Year**
+:::
+
+```{r, include=FALSE}
+#aggregate expertise frequencies by year
+expertise_frequencies_year <- expertise_matches %>%
+  mutate(year = lubridate::year(as.Date(`published_date`))) %>%
+  count(year, expertise) %>%
+  arrange(year, desc(n))
+
+expertise_frequencies_year
+```
+
+```{r}
+knitr::kable(expertise_frequencies_year)
+```
+
+::: {style="text-align: center;"}
+**Visualize Aggregate Frequencies of Expertise Types over Time**
+:::
+
+```{r}
+ggplot(expertise_frequencies_year,
+       aes(x = year, y = n, color = expertise, group = expertise)) +
+  geom_line() +
+  geom_point() +
+  labs(
+    title = "Frequency of Dictionary Matches by Expertise Type and Year",
+    x = "Year",
+    y = "Frequency",
+    color = "Expertise Type"
+  ) +
+  theme_minimal()
+```
+
+
 ::: {style="text-align: center; background-color:#E8E8E8;"}
 **SUMMARY**
 :::
