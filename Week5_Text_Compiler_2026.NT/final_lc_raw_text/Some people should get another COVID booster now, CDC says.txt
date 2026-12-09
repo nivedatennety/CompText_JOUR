@@ -1,0 +1,88 @@
+
+
+
+San Francisco Chronicle Online
+February 28, 2024 Wednesday 11:10 PM EST
+
+
+Copyright 2024 Hearst Newspapers, a division of Hearst Communications, Inc.  All Rights Reserved
+Length: 676 words
+Byline: Aidin Vaziri
+Body
+
+
+Some Americans should now get a second dose of the  introduced last fall, the U.S. Centers for Disease Control and Prevention says.
+An advisory panel to the federal health agency on Wednesday recommended that individuals aged 65 and above  four months after their last vaccination, aiming to enhance protection, particularly for the age group most vulnerable to severe outcomes. In the past, advisers have also recommended waiting a similar amount of time after contracting COVID-19 to obtain an additional vaccination.
+The panel’s advice “allows older adults to receive an additional dose of this season’s COVID-19 vaccine to provide added protection,” Mandy Cohen, the head of the CDC, said in a statement after signing off on the recommendation. “Most COVID-19 deaths and hospitalizations last year were among people 65 years and older. An additional vaccine dose can provide added protection that may have decreased over time for those at highest risk.”
+The advisory panel spent a considerable amount of time deliberating on the language of the recommendation, deciding between whether to say older people “may” get the shots or if they “should.” Ultimately, they chose the latter wording.
+ experts are in disagreement about the necessity of routine vaccinations. Some argue that previous shots and infections provide sufficient protection against severe COVID-19 outcomes or worry that too many recommendations could contribute to public vaccine fatigue.
+Various studies have indicated that vaccine efficacy diminishes over time, especially in seniors. The committee previously recommended COVID-19 booster doses for older adults in 2022 and 2023.
+
+Despite a  since a winter peak in early January,  in most regions of the country. The CDC is still recording approximately 20,000 hospitalizations and 2,000 deaths each week due to the , predominantly among . 
+“It is devastating to see how many elderly and immunocompromised are being admitted to the hospital, are in the ICU and dying from COVID,” said Dr. Camille Kotton, a member of the advisory committee.
+Those with compromised immune systems are already permitted to get a second dose as early as two months after their previous shot.
+Members of the advisory panel concluded that the stronger “should” recommendation would provide clearer guidance to health care providers and pharmacists to offer the shots. 
+Dr. Jamie Loehr, a committee member and family doctor in Ithaca, N.Y., explained, “Most people are coming in either wanting the vaccine or not. I am trying to make it easier for providers to say, ‘Yes, we recommend this.’”
+Kotton was also among those pushing for more unambiguous wording.
+“I think we really need to provide clarity on this, and for me, this is a life or death situation for many of the patients I take care of,” she said.
+Federal health officials began distributing the reformulated COVID-19 vaccine, targeting the then-dominant omicron XBB.1.5 variant of the virus, to all Americans aged 6 months and older in September. 
+However, the newer shots have , with only 22% of adults and 13% of children in the U.S. having received the updated vaccine. Among adults aged 65 and older, the rate is approximately 42%.
+Despite the emergence of more immune-evasive variants, such as JN.1, a recent CDC study demonstrated that the latest version of the COVID-19 vaccine still reduces the risk of illness and hospitalization .
+Furthermore, a  of data on nearly 1.2 million people showed that getting vaccinated not only protected against the virus but also lowered the risk of experiencing  symptoms. That research, published in Nature on Wednesday, suggests that the more vaccine doses people have received, the less likely they are to have lingering effects related to the virus.
+Reach Aidin Vaziri:   m
+Classification
+
+
+Language: ENGLISH
+
+Publication-Type: Web Publication
+
+Journal Code: 666314613
+
+Subject: VACCINES (95%); COVID CORONAVIRUS (94%); COVID-19 CORONAVIRUS (93%); DISEASES & DISORDERS (90%); HEALTH DEPARTMENTS (90%); INFECTIOUS DISEASE (90%); PREVENTION & WELLNESS (90%); PUBLIC HEALTH (90%); PUBLIC HEALTH ADMINISTRATION (90%); SENIOR CITIZENS (90%); US FEDERAL GOVERNMENT (90%); VACCINATION & IMMUNIZATION (90%); ADULTS (89%); DISEASE IMMUNITY (89%); DEATH & DYING (78%); GOVERNMENT DEPARTMENTS & AUTHORITIES (78%); INTENSIVE CARE UNITS (78%); HEALTH CARE PROFESSIONALS (77%); CORONAVIRUSES (73%); PHARMACISTS (73%); VIRUSES (73%); DEMOGRAPHIC GROUPS (71%); PHYSICIANS & SURGEONS (71%)
+
+Organization: CENTERS FOR DISEASE CONTROL & PREVENTION (84%)
+
+Industry: VACCINES (95%); HEALTH DEPARTMENTS (90%); VACCINATION & IMMUNIZATION (90%); INTENSIVE CARE UNITS (78%); FAMILY PRACTICE (77%); HEALTH CARE PROFESSIONALS (77%); SEWERAGE SYSTEMS (77%); DRUG EFFICACY (73%); PHARMACISTS (73%); PHYSICIANS & SURGEONS (71%); HEALTH CARE (70%)
+
+Geographic: SAN FRANCISCO BAY AREA, CA, USA (79%); CALIFORNIA, USA (79%); NEW YORK, USA (79%); UNITED STATES (95%); New York & California; United States; Americas, Northern America
+SUB: COVID-19 CORONAVIRUS
+SUB: US FEDERAL GOVERNMENT
+SUB: PREVENTION & WELLNESS
+SUB: VACCINATION & IMMUNIZATION
+IND: VACCINATION & IMMUNIZATION
+SUB: HEALTH DEPARTMENTS
+IND: HEALTH DEPARTMENTS
+SUB: DISEASES & DISORDERS
+SUB: GOVERNMENT DEPARTMENTS & AUTHORITIES
+SUB: ADULTS
+SUB: PUBLIC HEALTH
+SUB: DEMOGRAPHIC GROUPS
+SUB: COVID CORONAVIRUS
+SUB: INTENSIVE CARE UNITS
+IND: INTENSIVE CARE UNITS
+IND: FAMILY PRACTICE
+SUB: SENIOR CITIZENS
+SUB: DEATH & DYING
+SUB: HEALTH CARE PROFESSIONALS
+IND: HEALTH CARE PROFESSIONALS
+SUB: PHYSICIANS & SURGEONS
+IND: PHYSICIANS & SURGEONS
+SUB: PUBLIC HEALTH ADMINISTRATION
+IND: DRUG EFFICACY
+GEO: UNITED STATES
+SUB: DISEASE IMMUNITY
+SUB: VIRUSES
+IND: HEALTH CARE
+SUB: CORONAVIRUSES
+IND: SEWERAGE SYSTEMS
+SUB: PHARMACISTS
+IND: PHARMACISTS
+SUB: INFECTIOUS DISEASE
+SUB: VACCINES
+IND: VACCINES
+
+Load-Date: February 29, 2024
+
+
+End of Document

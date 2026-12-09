@@ -1,0 +1,44 @@
+
+
+
+Eurasia Review
+January 19, 2024 Friday
+
+
+Copyright 2024 Buzz Future LLC Provided by Syndigate Media Inc.  All Rights Reserved
+
+
+Length: 449 words
+Byline: Eurasia Review
+Body
+
+
+Most people infected with the SARS-CoV-2 virus recover after the acute illness. However, a significant proportion of infected individuals develop long-lasting symptoms with a wide range of manifestations. The causes and disease mechanisms of Long Covid are still unknown, and there are no diagnostic tests or targeted treatments.
+Part of the immune system active for too long
+A team of researchers led by Onur Boyman, professor of immunology at the University of Zurich (UZH) and Director of the Department of Immunology at the University Hospital Zurich (USZ), has shown in a study that the complement system plays an important role in Long Covid.
+It is part of the innate immune system and normally helps to fight infections and eliminate damaged and infected body cells. “In patients with Long Covid, the complement system no longer returns to its basal state, but remains activated and, thus, also damages healthy body cells,” says Boyman.
+Continued activation of complement system damages tissue and blood cells
+The researchers followed 113 COVID-19 patients for up to one year after their acute SARS-CoV-2 infection and compared them with 39 healthy controls. After six months, 40 patients had active Long Covid disease. More than 6,500 proteins in the blood of the study participants were analyzed both during the acute infection and six months later.
+“The analyses of which proteins were altered in Long Covid confirmed the excessive activity of the complement system. Patients with active Long Covid disease also had elevated blood levels indicating damage to various body cells, including red blood cells, platelets and blood vessels,” explains Carlo Cervia-Hasler, a postdoctoral researcher in Boyman's team and first author of the study.
+Bioinformatics recognizes protein patterns
+The measurable changes in blood proteins in active Long Covid indicate an interaction between proteins of the complement system, which are involved in blood clotting and the repair of tissue damage and inflammation. In contrast, the blood levels of Long Covid patients who recovered from the disease returned to normal within six months.
+Active Long Covid is therefore characterized by the protein pattern in the blood. The blood markers were discovered using bioinformatics methods in collaboration with Karsten Borgwardt during his time as a professor at ETH Zurich.
+Improved diagnostics and new therapeutic approaches
+“Our work not only lays the foundation for better diagnosis, but also supports clinical research into substances that could be used to regulate the complement system. This opens up new avenues for the development of more targeted therapies for patients with Long Covid,” summarizes Onur Boyman.
+Classification
+
+
+Language: ENGLISH
+
+Publication-Type: Web Publication
+
+Journal Code: 1556
+
+Subject: COVID CORONAVIRUS (92%); COVID-19 CORONAVIRUS (91%); CORONAVIRUSES (90%); DISEASE IMMUNITY (90%); DISEASES & DISORDERS (90%); IMMUNOLOGY (90%); INFECTIOUS DISEASE (90%); RESPIRATORY DISORDERS & INJURIES (90%); AMINO ACIDS, PEPTIDES & PROTEINS (89%); BIOTECHNOLOGY & GENETIC SCIENCE (89%); BIOINFORMATICS (87%); MEDICAL DIAGNOSTICS, SCREENING & TESTING (78%); IMMUNODIAGNOSTICS (77%); MEDICAL RESEARCH (77%); COLLEGE & UNIVERSITY PROFESSORS (76%); EXPERIMENTATION & RESEARCH (76%); RESEARCH REPORTS (72%); ENTOMOLOGY (71%)
+
+Industry: IMMUNOLOGY (90%); ACADEMIC MEDICAL CENTERS (78%); IMMUNODIAGNOSTICS (77%); COLLEGE & UNIVERSITY PROFESSORS (76%)
+
+Load-Date: January 19, 2024
+
+
+End of Document

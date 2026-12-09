@@ -1,0 +1,58 @@
+
+
+
+RT: For Decision Makers in Respiratory Care
+November 25, 2026 Wednesday 7:55 PM EST
+
+
+Delivered by Newstex LLC. All Rights Reserved.
+Copyright 2026 RT: For Decision Makers in Respiratory Care 
+Length: 746 words
+Byline: RT Staff
+Body
+
+
+November 25th, 2026 (   - Delivered by   )
+Half of long COVID patients report ongoing breathing pattern problems, with non-hospitalized individuals facing higher risk.
+RT's Three Key Takeaways:
+Long-Term Prevalence: Half of long COVID patients reported symptoms suggestive of dysfunctional breathing four years after their initial infection.
+Elevated Risk Factors: Patients who were not hospitalized during their initial illness showed more than sixfold higher odds of persistent breathing difficulties at follow-up compared to hospitalized cohorts.
+Diagnostic Considerations: The findings suggest healthcare providers should evaluate breathing mechanics, inspiratory muscle strength, and autonomic function rather than relying solely on conventional pulmonary function tests.
+Half of patients living with   
+The prospective observational investigation evaluated 288 adults enrolled at a specialist post-COVID outpatient clinic at Karolinska University Hospital in Stockholm, Sweden. Researchers compared baseline clinical assessments conducted between 2020 and 2022 against follow-up questionnaire responses collected in 2024.
+After a median follow-up of 50 months, 143 participants (50%) reported symptoms consistent with possible dysfunctional breathing, defined by a Nijmegen Questionnaire score of 23 or higher. The study noted that participants reporting these symptoms were more frequently younger, female, and managed their acute COVID-19 illness without hospital admission.
+Key Predictors of Long-Term Symptoms
+Multivariable regression analysis conducted by the investigators identified four independent baseline predictors associated with elevated Nijmegen Questionnaire scores four years later: non-hospitalization during acute infection, younger age, greater initial breathlessness severity, and reduced forced expiratory volume in 1 second (FEV1).
+Participants who did not require hospitalization during the acute phase had more than sixfold higher odds of reporting dysfunctional breathing symptoms at follow-up (odds ratio [OR]: 6.33; 95% confidence interval [CI]: 1.51-29.40), according to the report.
+The authors also identified a strong connection between postural orthostatic tachycardia syndrome (POTS) and elevated scores at the four-year mark (OR: 4.58; 95% CI: 1.56-14.50). Additional factors linked to high symptom scores included depressive symptoms, elevated breathlessness severity, and a larger overall burden of persistent illness.
+Implications for Respiratory Care and Rehabilitation
+At baseline, participants who later experienced persistent breathing difficulties demonstrated lower inspiratory muscle strength, decreased exercise capacity, and reduced lower limb strength, despite having standard lung function measurements comparable to peers without those symptoms. Furthermore, patient-reported health outcomes in this group showed less improvement across the multi-year study window.
+The study authors highlighted that respiratory therapists and healthcare teams may need to look beyond traditional spirometry and static pulmonary function testing when managing persistent post-viral breathlessness. Patients presenting with ongoing dyspnea alongside normal lung function may benefit from targeted assessments focused on respiratory muscle function, autonomic stability, and breathing mechanics.
+The researchers acknowledged several study limitations, including the reliance on questionnaire scoring rather than diagnostic physiological testing to classify dysfunctional breathing, as well as potential selection bias related to recruiting from a single specialized outpatient center. The investigators concluded that future clinical trials should examine structured breathing retraining within multidisciplinary rehabilitation models to address the complex respiratory, psychological, and autonomic components of long COVID.
+Reference
+Hallberg C et al. Predictors and prevalence of symptoms suggestive of dysfunctional breathing four years after COVID-19: a prospective observational study. Respir Res. 2026;27:453.
+This article was  
+
+
+Notes
+
+The views expressed in any and all content distributed by Newstex and its re-distributors (collectively, the "Newstex Authoritative Content") are solely those of the respective author(s) and not necessarily the views of Newstex or its re-distributors. Stories from such authors are provided "AS IS," with no warranties, and confer no rights. The material and information provided in Newstex Authoritative Content are for general information only and should not, in any respect, be relied on as professional advice. Newstex Authoritative Content is not "read and approved" before it is posted. Accordingly, neither Newstex nor its re-distributors make any claims, promises or guarantees about the accuracy, completeness, or adequacy of the information contained therein or linked to from such content, nor do they take responsibility for any aspect of such content. The Newstex Authoritative Content shall be construed as author-based content and commentary. Accordingly, no warranties or other guarantees are offered as to the quality of the opinions, commentary or anything else appearing in such Newstex Authoritative Content. Newstex and its re-distributors expressly reserve the right to delete stories at its and their sole discretion.
+Classification
+
+
+Language: English
+
+Publication-Type: Web Blog
+
+Journal Code: 136312
+
+Subject:  COVID CORONAVIRUS (94%);  LONG COVID (91%);  INVESTIGATIONS (90%);  INFECTIOUS DISEASE (90%);  DISEASES & DISORDERS (89%);  RESEARCH REPORTS (89%);  COVID-19 CORONAVIRUS (89%);  HEALTH CARE (78%);  HEALTH CARE PROFESSIONALS (78%);  ACADEMIC MEDICAL CENTERS (78%);  NEGATIVE PERSONAL NEWS (77%);  HEART DISEASE (76%);  STATISTICAL METHOD (76%);  PHYSICAL THERAPY (74%);  WRITERS (72%);  DEPRESSION (71%);  CLINICS & OUTPATIENT SERVICES (67%); RESEARCH REPORTS (89%); COVID-19 CORONAVIRUS (78%); LONG COVID (93%); INFECTIOUS DISEASE (90%); STATISTICAL METHOD (77%); DISEASES & DISORDERS (90%); DEPRESSION (72%); PHYSICAL THERAPY (75%); COVID CORONAVIRUS (94%); NEGATIVE PERSONAL NEWS (78%); INVESTIGATIONS (90%); HEART DISEASE (76%); HEALTH CARE PROFESSIONALS (75%); Coronavirus (%); COVID-19 and SARS-CoV-2 (%); long COVID (%)
+
+Industry: HEALTH CARE (78%); ACADEMIC MEDICAL CENTERS (78%); HEALTH CARE OVERVIEW (78%); CLINICS & OUTPATIENT SERVICES (68%); HEALTH CARE PROFESSIONALS (75%)
+
+Geographic:  STOCKHOLM, SWEDEN (55%); STOCKHOLM, SWEDEN (56%);  SWEDEN (55%)
+
+Load-Date: November 25, 2026
+
+
+End of Document

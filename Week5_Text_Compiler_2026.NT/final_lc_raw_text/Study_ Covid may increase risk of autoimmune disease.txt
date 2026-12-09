@@ -1,0 +1,53 @@
+
+
+
+Tribune-Review (Greensburg, PA)
+February 25, 2023 Saturday
+
+
+Copyright 2023 Tribune Review Publishing Company All Rights Reserved
+Length: 652 words
+Byline: McClatchy Washington Bureau
+Body
+
+
+A coronavirus infection might make it more likely for someone without an autoimmune disease to develop at least one in the months after the infection subsides, new research suggests. 
+Viral infections are known for the potential to lead to autoimmune diseases, when the immune system launches an attack against the body. 
+Now, the large study, published as a preprint on the server medRxiv in late January, specifically pinpoints the likelihood of autoimmune disease risks linked to covid-19. The preprint, which has yet to undergo peer review, examined 40 autoimmune outcomes representing 30 diseases. 
+It may be about 43% more likely that someone without an auto­immune disease will develop one of the 30 autoimmune diseases after a covid-19 infection, the study based in Germany found. 
+For those already living with an autoimmune disease, such as Crohn's disease, rheumatoid arthritis and multiple sclerosis, there's a smaller but still heightened chance of developing an additional auto­immune disease after catching covid-19, according to the research. The risk was found to be 23% more likely than those who don't catch covid-19. 
+The researchers consider their work the largest cohort study examining the link between covid-19 infection and autoimmune diseases to date. 
+Health records of 614,407 people who caught covid-19, confirmed by a PCR test, in the early pandemic through Dec. 31, 2020, were examined and compared with more than 1.5 million people who didn't catch the virus. Then, these individuals were followed up with until June 30, 2021. 
+Among those who had gotten covid-19, 6,489 people without an autoimmune disease developed one within 15 months after their infection, the study found. 
+The period after a covid-19 infection is the post-acute period and is commonly referred to as long covid. The study defined the post-acute phase as three months after being diagnosed with covid-19, which is in line with the World Health Organization's definition. The Centers for Disease Control and Prevention defines post-covid conditions as health problems that emerge at least four weeks after an infection. 
+Meanwhile, for those in the study who already had an autoimmune disease and got covid-19, 1,744 developed a new one after their infections. 
+The risk for autoimmune diseases was higher if a preceding covid-19 infection was considered severe, study authors noted. 
+The most common autoimmune diseases study participants developed after the virus were related to vasculitis, when blood vessels become inflamed, according to the research. 
+When it came to generally common autoimmune diseases, the highest risks for developing one after covid-19, according to the study, were: 
+? Rheumatoid arthritis 
+? Sjögren disease 
+? Graves' disease 
+? Hashimoto thyroiditis 
+Other autoimmune diseases that developed in study participants, to a lesser extent, included psoriasis, diabetes type 1, ulcerative colitis, multiple sclerosis, celiac disease, alopecia and vitiligo, the research shows. 
+The study's findings fall in line with prior evidence about how viral infections are associated with developing autoimmune diseases, the researchers said. 
+The research's large study sample of hundreds of thousands of health records, and the follow-up period of three to 15 months, was noted as a major strength of the work. 
+"The impact of this study is huge -- it's the strongest evidence so far answering this question of covid-19 and autoimmune disease risk," Anuradhaa Subramanian, a research fellow of health informatics at the University of Birmingham in England, told Live Science. She wasn't involved in the study. 
+The authors emphasized that because the study is observational, it doesn't show a direct cause between a covid-19 infection and the risk of autoimmune diseases. 
+Additionally, the researchers noted vaccination status wasn't taken into account as it couldn't be "validly assessed in German claims data." 
+Classification
+
+
+Language: ENGLISH
+
+Publication-Type: Newspaper
+
+Subject: AUTOIMMUNE DISORDERS (95%); COVID CORONAVIRUS (95%); IMMUNE SYSTEM DISORDERS (95%); COVID-19 CORONAVIRUS (93%); RESEARCH REPORTS (91%); CORONAVIRUSES (90%); DISEASES & DISORDERS (90%); INFECTIOUS DISEASE (90%); PUBLIC HEALTH (90%); VIRUSES (90%); ENDOCRINE SYSTEM DISORDERS (89%); GASTROINTESTINAL DISORDERS (89%); INFLAMMATORY DISEASES (89%); MULTIPLE SCLEROSIS (89%); PUBLIC HEALTH ADMINISTRATION (89%); RHEUMATIC DISEASES (89%); SKIN DISORDERS (89%); ARTHRITIS (78%); DIABETES (78%); DISEASE IMMUNITY (78%); ENTOMOLOGY (78%); EPIDEMICS (78%); HEALTH DEPARTMENTS (78%); MEDICINE & HEALTH (78%); PANDEMICS (78%); PSORIASIS (78%); COLON DISEASE (73%); INTERNATIONAL GOVERNMENTAL ORGANIZATIONS (73%); INTERNATIONAL ORGANIZATIONS & BODIES (73%); WRITERS (73%); MEDICAL RECORDS (65%); ASSOCIATIONS & ORGANIZATIONS (50%); HAIR LOSS (50%); UNITED NATIONS INSTITUTIONS (50%)
+
+Industry: HEALTH DEPARTMENTS (78%); PUBLISHING (78%); WRITERS (73%); MEDICAL RECORDS (65%)
+
+Geographic: GERMANY (71%)
+
+Load-Date: February 27, 2023
+
+
+End of Document

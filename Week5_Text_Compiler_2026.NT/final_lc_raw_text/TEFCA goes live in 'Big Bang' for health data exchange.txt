@@ -1,0 +1,71 @@
+
+
+
+Healthcare Dive
+December 12, 2023 Tuesday 4:08 PM EST
+
+
+Copyright 2023 Industry Dive.  All Rights Reserved
+
+
+Length: 434 words
+Byline: Emily Olsen
+Body
+
+
+Dive Brief:
+Nationwide , the Trusted Exchange Framework and Common Agreement, is now operational, the HHS' Office of the National Coordinator for Health Information Technology announced on Tuesday.
+Five Qualified Health Information Networks, or QHINs, completed the onboarding process and are ready for data exchange: eHealth Exchange, Epic Nexus, Health Gorilla, KONZA and MedAllies.
+The go-live marks a significant milestone that's been years in the making, HHS leaders said at a signing event. "I feel like we're watching the Big Bang occur in 2023," said Secretary Xavier Becerra.
+Dive Insight:
+TEFCA is a governance framework for data exchange, setting technical requirements and exchange policies for companies to pull together clinical information sharing networks across the country. 
+Interoperability is key to improving patient access to their medical records, and ensuring providers and health plans can securely exchange data, HHS and health information exchange leaders said at a signing event on Tuesday.
+The effort also supports research to improve public health overall. 
+"We do this by using data to drive knowledge and progress to better understand things like long COVID, to assess the impact of things like climate change on health and to do the work that we need to do, again, to think about executing against our mission to improve the health and well being of all Americans," said HHS Deputy Secretary Andrea Palm.
+The initiative comes from the 21st Century Cures Act, which was passed in 2016. The TEFCA framework was . 
+TEFCA's goal is to create a standardized connectivity infrastructure for providers, plans, patients and public health agencies. The effort builds on national networks, state and regional health information exchanges.
+Early this year, the ONC  that had received approval to be onboarded under TEFCA, promising the process could be done by the end of 2023. 
+Five were officially designated as QHINs today, tasked with providing services and governance to route queries, responses and messages across networks.
+Two other organizations are still working to implement their infrastructures, CommonWell Health Alliance and Kno2, said Micky Tripathi, national coordinator for health information technology. Two more -  and  - have applied to become QHINs.
+"Remember TEFCA is a network of networks," Tripathi said. "It's not about building things from scratch. It's about connecting things and helping all of those organizations get to the next level."
+Classification
+
+
+Language: ENGLISH
+
+Publication-Type: Web Publication
+
+Journal Code: 665448253
+
+Subject: HEALTH CARE INFORMATION (92%); AGREEMENTS (90%); HEALTH CARE INFORMATION TECHNOLOGY (90%); HEALTH INFORMATION EXCHANGE (90%); MEDICAL RECORDS (79%); CORPORATE GOVERNANCE (78%); APPROVALS (77%); PUBLIC HEALTH (77%); PUBLIC HEALTH ADMINISTRATION (77%); HEALTH DEPARTMENTS (74%); MEDICINE & HEALTH (74%); COVID CORONAVIRUS (73%); NEWS BRIEFS (73%)
+
+Industry: HEALTH CARE INFORMATION (92%); HEALTH CARE INFORMATION TECHNOLOGY (90%); HEALTH INFORMATION EXCHANGE (90%); MEDICAL RECORDS (79%); DATA GOVERNANCE & STEWARDSHIP (78%); HEALTH DEPARTMENTS (74%)
+
+Person: XAVIER BECERRA (89%)
+
+Geographic: UNITED STATES (92%)
+SUB: CORPORATE GOVERNANCE
+SUB: HEALTH CARE INFORMATION
+IND: HEALTH CARE INFORMATION
+SUB: MEDICINE & HEALTH
+SUB: COVID CORONAVIRUS
+SUB: HEALTH INFORMATION EXCHANGE
+IND: HEALTH INFORMATION EXCHANGE
+SUB: AGREEMENTS
+GEO: UNITED STATES
+PEO: XAVIER BECERRA
+SUB: APPROVALS
+IND: DATA GOVERNANCE & STEWARDSHIP
+SUB: PUBLIC HEALTH ADMINISTRATION
+SUB: HEALTH CARE INFORMATION TECHNOLOGY
+IND: HEALTH CARE INFORMATION TECHNOLOGY
+SUB: MEDICAL RECORDS
+IND: MEDICAL RECORDS
+SUB: HEALTH DEPARTMENTS
+IND: HEALTH DEPARTMENTS
+SUB: PUBLIC HEALTH
+
+Load-Date: December 12, 2023
+
+
+End of Document

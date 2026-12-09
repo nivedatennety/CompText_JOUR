@@ -1,0 +1,52 @@
+
+
+
+USA Today
+March 15, 2021 Monday
+1 Edition
+
+
+Copyright 2021 USA Today All Rights Reserved
+Section: NEWS; Pg. A3
+Length: 650 words
+Byline: By, Adrianna Rodriguez, USA TODAY
+Body
+
+
+A new study suggests coronavirus symptoms felt in the first week of infection may be a predictor of how long they will last.
+Patients with COVID-19 who felt more than five symptoms in their first week of illness were more likely to become a  "COVID-19 long hauler," which researchers qualified as having symptoms for longer than 28 days, according to the study published Wednesday in the  journal Nature Medicine.
+The five symptoms experienced during the first week that were most predictive of becoming a long hauler were fatigue, headache, hoarse voice, muscle pain and difficulty breathing.
+Researchers from King's College London, Massachusetts General Hospital and Boston Children's Hospital asked COVID-19 patients from the U.K., U.S. and Sweden to report their symptoms  from March to September 2020.
+Out of more than 4,000 participants, about 13% of patients reported symptoms lasting more than 28 days, 4% for more than eight weeks and 2% more than 12 weeks.
+Out of the patients who reported symptoms for more than four weeks, "a third of those will have symptoms at 8 weeks and then a third of those at 12 weeks," said study co-author Dr. Christina Astley, a physician scientist at Boston Children's Hospital. "If you think about it, 1 in 20 people who have COVID-19 will have symptoms lasting 8 weeks or more."
+The likelihood of having persistent symptoms was significantly associated with increasing age, rising from 9.9% of individuals 18 to 49, to 21.9% in those above 70. Anosmia, or the loss of smell, was the most common symptom in older age groups.
+Women also were more likely to have long COVID-19 than men, with 14.9% of female study participants reporting symptoms 28 days after initial infection, compared with 9.5% of men.
+Long-haul COVID-19 "can happen in any age group, but it's most alarming to younger people who are otherwise healthy and not used to these symptoms,"said Dr. Michael Wechsler, a pulmonologist at National Jewish Health.
+The study found two main patterns among study participants. One group of COVID-19 long haulers exclusively reported fatigue, headache and upper respiratory issues. However, a second group of long haulers had persistent multisystem complaints, such as a fever or gastrointestinal symptoms.
+Weschler sees a wide array of symptoms in the clinic that  caters to COVID-19 long haulers at National Jewish Health. Similar clinics have popped up across the country to accommodate the growing number of COVID-19 patients with symptoms months after recovery.
+"Long COVID is common. It affects a large proportion of patients and has a wide distribution of symptoms," he said. "It's important to make people aware that all these different side effects and symptoms can occur."
+The study comes a few weeks after Dr. Anthony Fauci announced the U.S. government was launching nationwide initiative to study long COVID-19, which he called Post Acute Sequelae of SARS-CoV-2 (PASC).
+A study published in JAMA Network Open on Feb. 19 found that about 30% of COVID-19 patients reported persistent symptoms as long as nine months after illness.
+"(There are) a lot of important questions that are now unanswered that we hope with this series of initiatives we will ultimately answer," he said on Feb. 24.
+Boston Children's Astley hopes Wednesday's  study will lay the groundwork for future research to help pinpoint participants and intervene on long COVID-19.
+"A lot of attention has been paid to morbidity and mortality associated with COVID and that drove a lot of modeling and decision making," she said. "But now that more and more of the population has had exposure and infection with COVID, this more chronic aspect of COVID becomes more important."
+Health and patient safety coverage at USA TODAY is made possible in part by a grant from the Masimo Foundation for Ethics, Innovation and Competition in Healthcare. The Masimo Foundation does not provide editorial input.
+Classification
+
+
+Language: ENGLISH
+
+Publication-Type: Newspaper
+
+Journal Code: usa
+
+Subject: COVID CORONAVIRUS (94%); COVID-19 CORONAVIRUS (94%); RESEARCH REPORTS (91%); CORONAVIRUSES (90%); INFECTIOUS DISEASE (90%); DISEASES & DISORDERS (78%); EAR, NOSE & THROAT DISORDERS (78%); ENTOMOLOGY (78%); SCIENCE & TECHNOLOGY (78%); VIRUSES (78%); DEMOGRAPHIC GROUPS (74%); WRITERS (71%)
+
+Industry: ACADEMIC MEDICAL CENTERS (90%); CHILDREN'S HOSPITALS (74%); WRITERS (71%)
+
+Geographic: BOSTON, MA, USA (90%); LONDON, ENGLAND (57%); MASSACHUSETTS, USA (79%); UNITED STATES (93%); UNITED KINGDOM (71%)
+
+Load-Date: May 11, 2021
+
+
+End of Document

@@ -1,0 +1,41 @@
+
+
+
+Center for Economic and Policy Research
+December 11, 2023 Monday 6:58 PM EST
+
+
+Delivered by Newstex LLC. All Rights Reserved.
+2023 Center for Economic and Policy Research
+Length: 759 words
+Byline: Adam Fishbein
+Body
+
+
+Dec 11, 2023( Center for Economic and Policy Research: / Delivered by Newstex)   In its monthly job reports, the Bureau of Labor Statistics (BLS) disaggregates certain labor force indicators by disability status. They do so using information from the Current Population Survey (CPS), which includes a set of questions about 'serious difficulty' with vision, hearing, ambulation, cognition, self-care, and independent living. Those who report any type of serious difficulty are classified as disabled. These questions provide a limited but useful view of how disability intersects with other socioeconomic characteristics. 
+ Disabled people remain less likely[1] to have jobs than non-disabled people, and those who are employed tend to be paid less[2] than their nondisabled peers. However, 2023 has been a seemingly promising year for disabled employment. Both the labor force participation rate and the employment-to-population ratio for people with disabilities have been higher this year than any other since the CPS first began including its current set of disability questions in mid-2008.  As Paul Krugman noted last month[3], workforce participation among those with disabilities has soared. While Krugman interprets this as a sign that more marginalized adults are empowered to find work, there is more to this particular indicator than meets the eye. While the number of working-age disabled people with jobs has increased, the number without jobs has been fairly steady since 2018 (Figure 1). This suggests that the recent increase in employment among disabled nonelderly adults isn't necessarily the result of disabled people who didn't have jobs before getting jobs now. The increase in disabled employment among those ages 18 to 64 may instead reflect an overall increase in the number of disabled working-age people. This is something we at CEPR noted earlier this year[4], and the trend continues to hold.  Figure 1 One potential factor driving the recent increase in nonelderly adults with disabilities is Long COVID. Millions of people in the US report lingering symptoms following infection with SARS-CoV-2[5], the virus that causes COVID-19. One of the trademark symptom clusters associated with Long COVID involves cognitive dysfunction, sometimes referred to as 'brain fog' (though sufferers emphasize that their conditions can be much more debilitating than the term 'brain fog' might suggest[6]). While the CPS does not ask about Long COVID specifically, previous research has demonstrated a strong link between increased reports of cognitive difficulty and Long COVID[7], making the former the best proxy we have for the latter in the CPS.  As Francesca Paris noted in another recent[8] New York Times piece, more nonelderly people in the US are now reporting cognitive difficulty. Paris further breaks down these trends and notes that younger adults - those under the age of 45 - appear to be driving the surge in cognitive dysfunction. Meanwhile, surveys that ask about Long COVID specifically have found that the condition disproportionately affects women[5]. As shown in Figure 2, there is a marked gender difference even within the age cohort Paris examines. While there has been a consistent upward trend in the share of young men reporting cognitive difficulty, this predates the pandemic, and its trajectory more or less continued after the pandemic began. By contrast, the share of younger women who reported serious cognitive difficulty was fairly flat prior to the pandemic, and only began to climb sharply after COVID-19 emerged. The ongoing rise in cognitive dysfunction among men is certainly concerning, but the sharp rise among women deserves attention given its potential link to Long COVID gender disparities.  Figure 2  [ 1]:  [ 2]: / [ 3]:  [ 4]: / [ 5]: / [ 6]:  [ 7]:  [ 8]:  
+
+Notes
+
+The views expressed in any and all content distributed by Newstex and its re-distributors (collectively, the "Newstex Authoritative Content") are solely those of the respective author(s) and not necessarily the views of Newstex or its re-distributors. Stories from such authors are provided "AS IS," with no warranties, and confer no rights. The material and information provided in Newstex Authoritative Content are for general information only and should not, in any respect, be relied on as professional advice. Newstex Authoritative Content is not "read and approved" before it is posted. Accordingly, neither Newstex nor its re-distributors make any claims, promises or guarantees about the accuracy, completeness, or adequacy of the information contained therein or linked to from such content, nor do they take responsibility for any aspect of such content. The Newstex Authoritative Content shall be construed as author-based content and commentary. Accordingly, no warranties or other guarantees are offered as to the quality of the opinions, commentary or anything else appearing in such Newstex Authoritative Content. Newstex and its re-distributors expressly reserve the right to delete stories at its and their sole discretion.
+Classification
+
+
+Language: English
+
+Publication-Type: Web Blog
+
+Journal Code: CEPR-120981
+
+Subject:  DISABLED PERSONS (92%);  LABOR FORCE (90%);  GOVERNMENT STATISTICS AGENCIES (90%);  LABOR SECTOR PERFORMANCE (90%);  FINANCIAL MARKET UPDATES (90%);  EMPLOYMENT (90%);  DISABLED WORKERS (90%);  RESEARCH INSTITUTES (89%);  ADULTS (89%);  TRENDS (89%);  COVID CORONAVIRUS (87%);  COVID-19 CORONAVIRUS (85%);  ECONOMY & ECONOMIC INDICATORS (78%);  EMPLOYMENT RATES (78%);  LABOR DEPARTMENTS (78%);  ECONOMICS (78%);  POPULATION SIZE (77%);  STATISTICS (77%);  VIRUSES (73%);  LABOR & EMPLOYMENT (73%);  INFECTIOUS DISEASE (65%);  CORONAVIRUSES (65%); COVID-19 CORONAVIRUS (85%); ADULTS (89%); RESEARCH INSTITUTES (89%); VIRUSES (73%); LABOR SECTOR PERFORMANCE (91%); LONG COVID (87%); LABOR DEPARTMENTS (78%); CORONAVIRUSES (66%); LABOR & EMPLOYMENT (73%); DISABLED WORKERS (90%); STATISTICS (78%); INFECTIOUS DISEASE (66%); GOVERNMENT STATISTICS AGENCIES (90%); ECONOMICS (78%); POPULATION SIZE (78%); COVID CORONAVIRUS (87%); LABOR FORCE (91%); ECONOMY & ECONOMIC INDICATORS (78%); TRENDS (89%); DISABLED PERSONS (93%); EMPLOYMENT RATES (78%); Uncategorized (%)
+
+Organization: BUREAU OF LABOR STATISTICS (84%)
+
+Person:  PAUL KRUGMAN (73%); PAUL KRUGMAN (73%)
+
+Geographic:  UNITED STATES (92%); UNITED STATES (92%); Global
+
+Load-Date: December 12, 2023
+
+
+End of Document

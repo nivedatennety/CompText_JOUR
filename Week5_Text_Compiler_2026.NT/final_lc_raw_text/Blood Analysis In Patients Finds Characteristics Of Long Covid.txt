@@ -1,0 +1,39 @@
+
+
+
+Eurasia Review
+January 20, 2024 Saturday
+
+
+Copyright 2024 Buzz Future LLC Provided by Syndigate Media Inc.  All Rights Reserved
+
+
+Length: 400 words
+Byline: Eurasia Review
+Body
+
+
+Analysis of blood samples from patients with Long Covid - a debilitating condition with unknown causes - has revealed serum protein changes as the likely culprit. The findings highlight potential biomarkers for Long Covid diagnosis and could yield insights into treating the condition.
+Not everyone fully recovers from COVID-19. Roughly 20% of patients diagnosed with it and about 5% of all SARS-CoV-2-infected persons develop lingering symptoms, called Long Covid, that can persist for many months. Symptoms of Long Covid can include fatigue, post-exertional malaise, and cognitive impairment, and involve multiple organs.
+Although previous studies have shown that patients with Long Covid display signs of immune dysfunction, persistent immune cell activation, and autoimmune antibody production, the root cause of Long Covid is poorly understood, and diagnostic biomarkers for the condition aren't well defined.
+Currently, Long Covid also lacks an effective treatment. Here, Carlo Cervia-Hasler and colleagues report the findings of a longitudinal analysis of blood serum from 113 patients who either fully recovered from COVID-19 or developed Long Covid, as well as healthy controls.
+Using high-throughput proteomics approaches, Cervia-Hasler et al. measured serum levels of 6596 human proteins across study participants. Those with confirmed acute COVID-19 were followed for up to a year, and their blood serum was sampled again at 6 months and at 12 months where possible. Patients experiencing Long Covid exhibited changes to blood serum proteins, indicating dysregulated activation of the complement system, altered coagulation, and tissue injury, suggesting ongoing thromboinflammatory responses.
+The authors show that, at the cellular level, the thromboinflammatory signature associated with Long Covid was linked with increased monocyte-platelet aggregates. Dysregulation of complement proteins could contribute to the thromboinflammation associated with Long COVID. The findings of the study identify potential biomarkers for Long Covid and new treatment strategies that warrant further diagnostic and therapeutic investigation.
+"Although therapeutic interventions with coagulation and complement inhibitors in acute COVID-19 produced mixed results, the pathological features specific for Long Covid suggest potential interventions for clinical testing," writes Wolfram Ruf in a related Perspective.
+Classification
+
+
+Language: ENGLISH
+
+Publication-Type: Web Publication
+
+Journal Code: 1556
+
+Subject: COVID CORONAVIRUS (96%); COVID-19 CORONAVIRUS (91%); AMINO ACIDS, PEPTIDES & PROTEINS (90%); DISEASE MARKERS (90%); DISEASES & DISORDERS (90%); IMMUNE SYSTEM DISORDERS (90%); INFECTIOUS DISEASE (90%); INVESTIGATIONS (89%); PROTEOMICS (79%); IMMUNODIAGNOSTICS (78%); RESEARCH REPORTS (78%); BIOTECHNOLOGY & GENETIC SCIENCE (72%); WOUNDS & INJURIES (71%); ENTOMOLOGY (70%); WRITERS (63%)
+
+Industry: IMMUNODIAGNOSTICS (78%); IMMUNOLOGIC FACTORS (78%); PROTEIN BASED DRUGS (78%); WRITERS (63%)
+
+Load-Date: January 20, 2024
+
+
+End of Document

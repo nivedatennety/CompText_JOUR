@@ -1,0 +1,39 @@
+
+
+
+Axios
+February 24, 2023 Friday 1:25 PM EST
+
+
+Copyright 2023 Newstex LLC All Rights Reserved
+Length: 254 words
+Byline: Emily Peck
+Body
+
+
+Feb 24, 2023( Axios:  Delivered by Newstex)   Data: Bureau of Labor Statistics; Chart: Axios Visuals The employment rate for Americans with disabilities hit a new record last year, according to government data[1] out Thursday. 
+Why it matters: This is a big surge. Folks with disabilities face extraordinary obstacles when it comes to getting jobs. High levels of bias and discrimination have long kept unemployment levels high for this group[2]. Zoom out: There are a few reasons for the employment increase over the last few years. For one, remote work[3] has made it possible for more people with disabilities to work. And, less heartening: The COVID pandemic, and especially long COVID, led to an increase in the number of Americans with disabilities[4]. How it works: The Bureau of Labor Statistics identifies those with disabilities through a survey it sends out each month as part of its employment report, using six questions, including asking if anyone is deaf or has difficulty hearing, is blind or has difficulty seeing. (You can read the full list in the report[1].) People are classified as having a disability if they answer yes to any of the questions.  [ 1]:  [ 2]:  [ 3]:  [ 4]:  
+
+
+Notes
+
+The views expressed in any and all content distributed by Newstex and its re-distributors (collectively, the "Newstex Authoritative Content") are solely those of the respective author(s) and not necessarily the views of Newstex or its re-distributors. Stories from such authors are provided "AS IS," with no warranties, and confer no rights. The material and information provided in Newstex Authoritative Content are for general information only and should not, in any respect, be relied on as professional advice. Newstex Authoritative Content is not "read and approved" before it is posted. Accordingly, neither Newstex nor its re-distributors make any claims, promises or guarantees about the accuracy, completeness, or adequacy of the information contained therein or linked to from such content, nor do they take responsibility for any aspect of such content. The Newstex Authoritative Content shall be construed as author-based content and commentary. Accordingly, no warranties or other guarantees are offered as to the quality of the opinions, commentary or anything else appearing in such Newstex Authoritative Content. Newstex and its re-distributors expressly reserve the right to delete stories at its and their sole discretion.
+Classification
+
+
+Language: English
+
+Publication-Type: Web Blog
+
+Journal Code: AXIO-10009544
+
+Subject:  LABOR SECTOR PERFORMANCE (91%);  EMPLOYMENT RATES (91%);  GOVERNMENT STATISTICS AGENCIES (90%);  LABOR DEPARTMENTS (90%);  POPULATION CHARACTERISTICS (90%);  DISABLED PERSONS (90%);  FINANCIAL MARKET UPDATES (90%);  STATISTICS (90%);  TELECOMMUTING (89%);  HOME BASED EMPLOYMENT (78%);  NEGATIVE EMPLOYMENT NEWS (78%);  UNEMPLOYMENT RATES (78%);  DISCRIMINATION (77%);  COVID CORONAVIRUS (74%);  LABOR SHORTAGES (73%);  PANDEMICS (69%);  EPIDEMICS (69%);  COVID-19 CORONAVIRUS (69%); DISCRIMINATION (77%); POPULATION CHARACTERISTICS (90%); TELECOMMUTING (75%); UNEMPLOYMENT RATES (78%); COVID-19 CORONAVIRUS (68%); EPIDEMICS (68%); LABOR SECTOR PERFORMANCE (92%); COVID CORONAVIRUS (68%); LABOR DEPARTMENTS (90%); PANDEMICS (68%); NEGATIVE EMPLOYMENT NEWS (78%); STATISTICS (90%); DISABLED PERSONS (90%); EMPLOYMENT RATES (96%); GOVERNMENT STATISTICS AGENCIES (93%)
+
+Organization: BUREAU OF LABOR STATISTICS (91%)
+
+Geographic:  UNITED STATES (94%); UNITED STATES (94%)
+
+Load-Date: February 24, 2023
+
+
+End of Document

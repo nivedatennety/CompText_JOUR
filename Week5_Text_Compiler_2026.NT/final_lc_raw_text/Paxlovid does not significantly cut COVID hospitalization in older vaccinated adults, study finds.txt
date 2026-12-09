@@ -1,0 +1,50 @@
+
+
+
+San Francisco Chronicle Online
+February 20, 2025 Thursday 10:27 PM EST
+
+
+Copyright 2025 Hearst Newspapers, a division of Hearst Communications, Inc.  All Rights Reserved
+Section: PHARMA INDUSTRY NEWS & PFIZER NEWS
+Length: 505 words
+Byline: Catherine Ho
+Body
+
+
+The antiviral pill Paxlovid does not significantly reduce COVID-19 hospitalizations in vaccinated older adults, according to new research by UCLA doctors.
+The findings, published Thursday in a  in the Journal of the American Medical Association (JAMA), are notable because they provide some new insight into how Paxlovid works in older adults who have received the COVID-19 vaccine — a question that has long lingered because the initial clinical trials for the drug, which showed significant reductions in COVID hospitalizations, were done in unvaccinated middle-aged adults. 
+The takeaway is not that Paxlovid doesn’t work — but rather that its effectiveness is lower in vaccinated older adults than was previously reported in unvaccinated adults, said the study’s lead author Dr. John Mafi, an associate professor-in-residence of medicine in the Division of General Internal Medicine and Health Services Research at UCLA’s David Geffen School of Medicine.
+“We’re not saying Paxlovid is useless,” Mafi said. “What we can say with more certainty is Paxlovid’s effects on reducing COVID hospitalization is far weaker than previously shown. People should know that caveat when trying to weigh the risks and benefits of starting Paxlovid.”
+Mafi noted there are potential benefits to taking Paxlovid for reducing COVID symptoms, short of hospitalization, and for long COVID, which were not part of this study.
+Paxlovid’s effectiveness at reducing hospitalizations in older vaccinated adults is about four times weaker than previously reported — reducing hospitalization by 1.3 percentage points, not by the 5.5 percentage points that was previously shown in unvaccinated adults, the new analysis found. 
+Put another way, Mafi said, Pfizer’s original clinical trials for Paxlovid found that in order to prevent one person from being hospitalized for COVID, the drug would have to be given to 18 people. The new findings show that in order to prevent one COVID hospitalization, Paxlovid would have to be given to 77 people. 
+When Paxlovid first became available to Americans, , the recommendation that high-risk people take it was based on the drugmaker Pfizer’s initial trials, which showed that the medication significantly reduced hospitalizations in unvaccinated middle-aged people. But by now, most Americans have received at least two COVID shots — which makes the older data in unvaccinated adults less applicable than it was when Paxlovid first came out. 
+Pfizer subsequently did trials in vaccinated middle-aged people, and found that Paxlovid made less of a difference in hospitalizations than it did in unvaccinated middle-aged people. The new UCLA-led research mirrors those findings. 
+The study analyzed data from about 1.6 million older adults in Ontario, Canada, aged 65 to 74, between April and November 2022. Most, about 88%, had received at least two COVID vaccinations. Many had underlying medical conditions, including diabetes, high blood pressure and cancer.
+Reach Catherine Ho:   m
+Classification
+
+
+Language: ENGLISH
+
+Publication-Type: Web Publication
+
+Journal Code: 666314613
+
+Subject: COVID CORONAVIRUS (94%); ADULTS (92%); VACCINES (91%); COVID DRUGS (90%); COVID-19 CORONAVIRUS (90%); EXPERIMENTATION & RESEARCH (90%); INFECTIOUS DISEASE (90%); RESEARCH REPORTS (90%); COVID-19 CORONAVIRUS VACCINE (89%); MIDDLE AGED PERSONS (89%); SENIOR CITIZENS (89%); STATISTICS (88%); HEALTH SERVICES RESEARCH (79%); MEDICINE & HEALTH (79%); DISEASES & DISORDERS (78%); VACCINATION & IMMUNIZATION (78%); WRITERS (78%); BUSINESS & PROFESSIONAL ASSOCIATIONS (73%); INTERNAL MEDICINE (73%); HYPERTENSION (68%); ASSOCIATIONS & ORGANIZATIONS (57%); DIABETES (50%)
+
+Company:  PFIZER INC (84%)
+
+Organization: UNIVERSITY OF CALIFORNIA (LOS ANGELES) (91%); AMERICAN MEDICAL ASSOCIATION (58%)
+
+Ticker: PFZ (LSE) (84%); PFE (NYSE) (84%)
+
+Industry: NAICS325414 BIOLOGICAL PRODUCT (EXCEPT DIAGNOSTIC) MANUFACTURING (84%); NAICS325412 PHARMACEUTICAL PREPARATION MANUFACTURING (84%); NAICS325411 MEDICINAL & BOTANICAL MANUFACTURING (84%); SIC2836 BIOLOGICAL PRODUCTS, EXCEPT DIAGNOSTIC SUBSTANCES (84%); SIC2834 PHARMACEUTICAL PREPARATIONS (84%); SIC2833 MEDICINAL CHEMICALS & BOTANICAL PRODUCTS (84%); VACCINES (91%); COVID DRUGS (90%); PHARMACEUTICALS INDUSTRY (90%); COVID-19 CORONAVIRUS VACCINE (89%); PHARMACEUTICAL PREPARATION MFG (89%); PHARMACEUTICALS PRODUCT DEVELOPMENT (89%); HEALTH SERVICES RESEARCH (79%); PHARMACEUTICALS & BIOTECHNOLOGY (79%); VACCINATION & IMMUNIZATION (78%); WRITERS (78%); INTERNAL MEDICINE (73%)
+
+Geographic: ONTARIO, CANADA (74%); CANADA (93%); UNITED STATES (93%); Ontario; Canada; Americas, Northern America
+
+Load-Date: February 20, 2025
+
+
+End of Document

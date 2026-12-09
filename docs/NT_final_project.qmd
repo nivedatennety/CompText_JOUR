@@ -11,7 +11,7 @@ output: html_document
 
 The COVID-19 pandemic caused 15 million excess deaths globally and resulted in 400 million cases of long-COVID, which include over 200 symptoms a person might experience long after recovering from acute COVID-19 infection (Msemburi, 2023; Al-Aly, 2024; Szabo, 2026). Despite successes of long COVID activists in gaining social and medical recognition of the condition, people with long COVID face stigma in social and medical environments, and debates over the legitimacy of their condition (O’Mahoney et al., 2023; Roth & Gadebusch-Bondio, 2022; Byrne, 2022; van Daalen et al., 2021). Some studies illustrate the relationship between media coverage and stigmatization of COVID-19, and research on media framing of health and illness demonstrates that media framing can reinforce negative attitudes about complex health conditions among media consumers (Wang & Zhang, 2025; Ogbodo et al.; Teschendorft, 2024 2020; Sieff, 2003). However, there is little literature on media framing of long COVID, based on a search for articles using keywords like "long covid & media framing," "news media framing long covid" "news long covid" and "media long covid" in databases such as Google Scholar, Scopus, Web of Science, and PubMed.
 
-This study examines media of framing of long COVID through a computational content analysis, combining dictionary-based analysis, keyword-in-context (KWIC) analysis, and sentiment analysis. Dictionary-based analysis will be used to identify the prevalence of different media frames and forms of expertise across the corpus. KWIC analysis will examine how people with long COVID are described and represented in news coverage. Finally, sentiment analysis will examine the sentiment associated with sentences mentioning different forms of expertise, providing an additional perspective on how these sources and actors are discussed.
+This study examines media of framing of long COVID through a computational content analysis, combining dictionary-based analysis and keyword-in-context (KWIC) analysis. Dictionary-based analysis will be used to identify the prevalence of different media frames and forms of expertise across the corpus. KWIC analysis will examine how people with long COVID are described and represented in news coverage.
 
 My key **research questions** are:
 
@@ -21,12 +21,11 @@ My key **research questions** are:
 
 3.  Whose perspective and forms of expertise are represented in coverage of long COVID?
 
-**Data**:
-I searched for data using the search terms, "long COVID", "long-COVID", "COVID long-haulers", "post-COVID symptoms" in Nexus Uni from January 2020 to December 2026 (through the date of data collection). My search filters included english-language articles, U.S-based news publications, and general-interest news media. 
+**Data**: I searched for data using the search terms, "long COVID", "long-COVID", "COVID long-haulers", "post-COVID symptoms" in Nexus Uni from January 2020 to December 2026 (through the date of data collection). My search filters included english-language articles, U.S-based news publications, and general-interest news media.
 
-Based on my search terms and filters, I received 292 results from 2020, 1936 results from 2021, 3785 results from 2022, 1689 results from 2023, 1277 results from 2024, 1139 results from 2025, and 656 results from 2026 (10,774 total articles). 
+Based on my search terms and filters, I received 292 results from 2020, 1936 results from 2021, 3785 results from 2022, 1689 results from 2023, 1277 results from 2024, 1139 results from 2025, and 656 results from 2026 (10,774 total articles).
 
-I conducted stratified random sampling, and randomly selected 100 eligible articles per year, resulting in a target corpus of **700 articles**. I chose this sampling method because I didn't want to disproportionately weigh years with greater volumes of coverage, to be able to capture trends across all years of the pandemic, and do a year-by-year analysis of the data. 
+I conducted stratified random sampling, and randomly selected 100 eligible articles per year, resulting in a target corpus of **700 articles**. I chose this sampling method because I didn't want to disproportionately weigh years with greater volumes of coverage, to be able to capture trends across all years of the pandemic, and do a year-by-year analysis of the data.
 
 ```{r message=FALSE, warning=FALSE, include=FALSE, paged.print=FALSE}
 library(stringi)
@@ -59,10 +58,255 @@ library(reshape2)
 ```
 
 ::: {style="text-align: center; background-color:#D6EAF8;"}
-## Information about Dataset
+## General Exploration of the Corpus
 :::
 
-TO POPULATE TO DO ggplot showing data distribution over time gg plot showing top 20 bigrams sentiment analysis by bigram. determine how sentiment has changed over time. visualize the sentiment analysis.
+```{r, include=FALSE}
+#import dataset
+articles_df <- import("final_articles_df.csv")
+```
+
+```{r, include=FALSE}
+###creating bigrams
+
+#tokenize the sentence column
+final_long_covid_words <- articles_df %>%
+  unnest_tokens(word, sentence)
+```
+
+```{r, include=FALSE}
+#remove stopwords and count the words
+word_counts <- final_long_covid_words |> 
+  anti_join(stop_words) |> 
+  count(word, sort = TRUE)
+
+word_counts
+```
+
+```{r, include=FALSE}
+#create bigrams
+final_long_covid_bigrams <- articles_df |> 
+  unnest_tokens(bigram, sentence, token = "ngrams", n = 2)
+
+#Filter out stop words.
+
+bigrams1 <- articles_df %>%
+  unnest_tokens(bigram, sentence, token = "ngrams", n = 2) %>%
+  filter(!is.na(bigram)) |> 
+  separate(bigram, c("word1", "word2"), sep = " ")
+
+bigrams2 <- bigrams1 %>%
+  filter(!word1 %in% stop_words$word) %>%
+  filter(!word2 %in% stop_words$word) |> 
+  count(word1, word2, sort = TRUE)
+
+custom_stopwords <- c(
+  "wp",
+  "preset",
+  "newstex",
+  "authoritative",
+  "var", 
+  "publication",
+  "type",
+  "load",
+  "date",
+  "language",
+  "english",
+  "rights",
+  "reserved",
+  "19",
+  "border",
+  "color",
+  "background",
+  "journal",
+  "code",
+  "luminous",
+  "vivid",
+  "79",
+  "green",
+  "cyan"
+)
+
+bigrams_clean <- bigrams2 %>%
+  filter(
+    !word1 %in% custom_stopwords,
+    !word2 %in% custom_stopwords
+  )
+
+head(bigrams_clean, 100)
+```
+
+::: {style="text-align: center;"}
+**Bigrams from Long Covid News Corpus**
+:::
+
+```{r, echo=FALSE}
+bigrams_clean %>%
+  unite(bigram, word1, word2, sep = " ") %>%
+  slice_max(n, n = 20, with_ties = FALSE) %>%
+  ggplot(aes(x = fct_reorder(bigram, n), y = n)) +
+  geom_col(fill = "steelblue") +
+  coord_flip() +
+  labs(
+    title = "Top 20 Most Frequent Bigrams in Long COVID Corpus",
+    x = "Bigram",
+    y = "Frequency"
+  ) +
+  theme_minimal()
+```
+
+::: {style="text-align: left; background-color:#fffde7"}
+**Summary of Bigram Analysis:**
+
+Here, I examined the most frequently occuring bigrams in my dataset of news articles on long COVID from 2020 to present day. I manually removed meaningless or irrelevant words and phrases, and listed the top 20 most common bigrams after.
+
+The most common bigrams are broader in scope, addressing concepts such as **healthcare, public health, infectious disease, disease control, and health departments**. These are concepts relevant to, but not unique to COVID-19 or long COVID.
+
+Notably, however, specific symptoms of long COVID were included in the top 15 most frequent bigrams: **brain fog** and **chronic fatigue**. From this, I infer that symptom-related terminology is relatively prominent in my corpus, and that brain fog and chronic fatigue may be the symptoms that are reported on most frequently in my corpus.
+
+Together, the presence of these concepts indicates that the corpus contains language with both ***institutional public health*** and ***individual health experiences***.
+:::
+
+::: {style="text-align: center;"}
+**Sentiment Analysis of Sentences Containing the Top 20 Bigrams**
+:::
+
+```{r, include=FALSE}
+#Extract top 20 bigrams
+top_bigrams <- bigrams_clean %>%
+  unite(bigram, word1, word2, sep = " ") %>%
+  slice_max(n, n = 20, with_ties = FALSE)
+```
+
+```{r, include=FALSE}
+#calculate sentence-level sentiment
+library(sentimentr)
+
+sentence_sentiment <- articles_df %>%
+  filter(!is.na(sentence)) %>%
+  mutate(
+    sentence_id = row_number(),
+    sentiment = sentiment_by(sentence)$ave_sentiment
+  )
+```
+
+```{r, include=FALSE}
+#identify sentences containing the top 20 bigrams
+bigram_sentiment <- sentence_sentiment %>%
+  unnest_tokens(
+    bigram,
+    sentence,
+    token = "ngrams",
+    n = 2,
+    drop = FALSE
+  ) %>%
+  filter(bigram %in% top_bigrams$bigram) %>%
+  distinct(sentence_id, bigram, .keep_all = TRUE)
+```
+
+```{r, include=FALSE}
+#summarize sentiment by bigram
+bigram_sentiment_summary <- bigram_sentiment %>%
+  group_by(bigram) %>%
+  summarise(
+    n_sentences = n(),
+    mean_sentiment = mean(sentiment, na.rm = TRUE),
+    median_sentiment = median(sentiment, na.rm = TRUE),
+    sd_sentiment = sd(sentiment, na.rm = TRUE)
+  ) %>%
+  arrange(mean_sentiment)
+
+knitr::kable(bigram_sentiment_summary, digits = 3)
+```
+
+```{r, echo=FALSE}
+bigram_sentiment_summary %>%
+  ggplot(aes(
+    x = fct_reorder(bigram, mean_sentiment),
+    y = mean_sentiment,
+    fill = mean_sentiment > 0
+  )) +
+  geom_col() +
+  coord_flip() +
+  geom_hline(yintercept = 0) +
+  scale_fill_manual(
+    values = c("indianred", "steelblue"),
+    guide = "none"
+  ) +
+  labs(
+    title = "Sentiment Associated with the Top 20 Bigrams",
+    subtitle = "Mean sentiment of sentences containing each bigram",
+    x = "Bigram",
+    y = "Mean Sentiment"
+  ) +
+  theme_minimal()
+```
+
+::: {style="text-align: left; background-color:#fffde7"}
+**Summary of Sentiment Analysis of Sentences Containing Top 20 Bigrams:**
+
+Here, I examined the the sentiment scores of sentences containing the top 20 bigrams in my long covid news corpus. I found that of the top 20 bigrams, only **care professionals, health care, and post covid" had positive sentiment scores. The remaining bigrams on the list had negative sentiment scores. Sentences containing** care professionals\*\* and **health care** having the highest positive mean sentiment scores could reflect that the bigrams were used in discussions of treatment, support, or access to care, and therefore demonstrated positive scores. However, further examination of the corpus is necessary to establish this.
+
+Not entirely unexpectedly, sentences containing symptoms such as **brain fog** and **chronic fatigue**, and relatedly, **mental health** and **COVID symptoms** were associated with negative mean sentiment. However, negative sentiment was not exclusive to discussions of symptoms. Sentences containing terms associated with public health institutions such as **health departments**, **disease control** and **public health** also had negative sentiment scores.
+
+These findings provide preliminary insight into the affective contexts in whcih different aspects of long COVID were discussed in the news media. Further qualitative examination of these sentences is necessary to understand what drives these differences in sentiment.
+:::
+
+::: {style="text-align: center;"}
+**Sentiment Analysis of Sentences Containing the Top 20 Bigrams over Time**
+:::
+
+```{r, include=FALSE}
+#grouping by year
+yearly_bigram_sentiment <- bigram_sentiment %>%
+  mutate(year = lubridate::year(as.Date(`published_date`))) %>%
+  group_by(year, bigram) %>%
+  summarise(
+    n_sentences = n(),
+    mean_sentiment = mean(sentiment, na.rm = TRUE),
+    median_sentiment = median(sentiment, na.rm = TRUE),
+    .groups = "drop"
+  ) %>%
+  arrange(year, desc(mean_sentiment))
+
+yearly_bigram_sentiment
+```
+
+```{r, echo=FALSE}
+yearly_bigram_sentiment %>%
+  filter(bigram %in% c(
+    "brain fog",
+    "chronic fatigue",
+    "mental health",
+    "health care",
+    "care professionals",
+    "public health"
+  )) %>%
+  ggplot(aes(x = year, y = mean_sentiment)) +
+  geom_line(color = "steelblue", linewidth = 1) +
+  geom_point(color = "steelblue", size = 2) +
+  geom_hline(yintercept = 0, linetype = "dashed") +
+  facet_wrap(~ bigram, ncol = 3) +
+  scale_x_continuous(breaks = c(2020, 2022, 2024, 2026)) +
+  labs(
+    title = "Changes in Sentiment Associated with Selected Bigrams",
+    x = "Year",
+    y = "Mean Sentence Sentiment"
+  ) +
+  theme_minimal()
+```
+
+::: {style="text-align: left; background-color:#fffde7"}
+**Summary of Changes in Sentiment Associated with Selected Bigrams:**
+
+Here, I chose six select bigrams from the list of top 20 bigrams to examine changes in sentiment over time. I chose **brain fog, care professionals, chronic fatigue, health care, mental health** and **public health** to encompass the different dimensions we identified earlier in our bigram analysis: ***institutional and individual long COVID experiences***.
+
+Notably, despite year-to-year fluctuations, the direction of sentiment associated with most of these bigrams remains relatively consistent over the seven-year period. Sentences containing **care professionals** and **health care** have consistent positive sentiment scores, while sentences containing **brain fog**, **chronic fatigue**, **mental health**, and **public health** have consistently negative sentiment scores.
+
+Of the two symptoms represented in this set of bigrams, **chronic fatigue** interestingly has stronger negative valence overall compared to **brain fog** across all seven years.
+
+In summary, for these selected bigrams, the differences in the affective contexts in which these concepts are discussed -- namely positive or negative sentiment -- remained relatively consistent over the seven years of the pandemic, and did not jump between positive or negative mean sentiment scores.
+:::
 
 ::: {style="text-align: center; background-color:#D6EAF8;"}
 ## RQ1: How is long COVID framed in mainstream U.S newspaper coverage from 2020 to present day?
@@ -72,7 +316,9 @@ TO POPULATE TO DO ggplot showing data distribution over time gg plot showing top
 **PROCESS**
 :::
 
-Semetko & Valkenberg’s (2000) framework on media frames was used to guide analysis. This framework was chosen because it provides an established framework for systematically examining how news coverage may emphasize different dimensions of an issue.
+The computational approach used to address this research question is a dictionary-based framing analysis.
+
+Semetko & Valkenberg’s (2000) framework on media frames was used to guide analysis. This framework was chosen because it provides means for systematically examining how news coverage may emphasize different dimensions of an issue.
 
 The authors identify five frames: Conflict Frame, Economic Consequences Frame, Human Interest Frame, Attribution of Responsibility Frame, Morality Frame
 
@@ -88,11 +334,7 @@ The authors identify five frames: Conflict Frame, Economic Consequences Frame, H
 
 5.  **Morality Frame:** This frame places an issue or event within the context of religious tenets, ethical prescriptions, or moral values.
 
-::: {style="text-align: center;"}
-**The computational approach used to address this research question is a dictionary-based framing analysis.**
-:::
-
-**Codebook: Media Frames (Semetko & Valkenburg, 2000) and Corresponding Dictionary Terms**
+**Codebook:** *Media Frames (Semetko & Valkenburg, 2000) and Corresponding Dictionary Terms*
 
 **1. Conflict Frame**
 
@@ -172,9 +414,6 @@ frame_dictionary <- tribble(
 ```
 
 ```{r, include=FALSE}
-#import dataset
-articles_df <- import("articles_df.xlsx")
-
 #tokenize into unigrams
 frame_unigrams <- articles_df %>%
   unnest_tokens(term, sentence, token = "words") %>%
@@ -220,11 +459,7 @@ dictionary_frequencies <- frame_matches %>%
 dictionary_frequencies
 ```
 
-::: {style="text-align: center;"}
-**Frequencies of Frames by Codebook Term**
-:::
-
-```{r}
+```{r, include=FALSE}
 knitr::kable(dictionary_frequencies)
 ```
 
@@ -248,7 +483,7 @@ frame_frequencies <- frame_frequencies %>%
   mutate(percentage = round(n / sum(n) * 100, 2))
 ```
 
-```{r}
+```{r, echo=FALSE}
 knitr::kable(frame_frequencies)
 ```
 
@@ -256,26 +491,22 @@ knitr::kable(frame_frequencies)
 **Visualize Frame Frequencies**
 :::
 
-```{r}
+**Table 1:** This table shows the number of preselected dictionary terms identified in the corpus for each frame type, and percentages for each type out of the total frames recognized.
+
+```{r, echo=FALSE}
 ggplot(frame_frequencies,
        aes(x = reorder(frame, n), y = n)) +
   geom_col(fill = "steelblue") +
   coord_flip() +
   labs(
-    title = "Frequency of Media Frame Dictionary Matches",
+    title = "Media Frame Dictionary Matches",
     x = "Media Frame",
-    y = "Frequency"
+    y = "Number of dictionary matches"
   ) +
   theme_minimal()
 ```
 
-::: {style="text-align: center; background-color:#E8E8E8;"}
-**SUMMARY**
-:::
-
-::: {style="text-align: center;"}
-**Aggregate Frame Frequencies by Year**
-:::
+**Figure 1:** This bar chart depicts the number of dictionary matches in the corpus for each media frame type.
 
 ```{r, include=FALSE}
 head(frame_matches)
@@ -291,7 +522,7 @@ frame_frequencies_year <- frame_matches %>%
 frame_frequencies_year
 ```
 
-```{r}
+```{r, include=FALSE}
 knitr::kable(frame_frequencies_year)
 ```
 
@@ -299,7 +530,7 @@ knitr::kable(frame_frequencies_year)
 **Visualize Aggregate Frame Frequencies over Time**
 :::
 
-```{r}
+```{r, echo=FALSE}
 ggplot(frame_frequencies_year,
        aes(x = year, y = n, color = frame, group = frame)) +
   geom_line() +
@@ -313,8 +544,19 @@ ggplot(frame_frequencies_year,
   theme_minimal()
 ```
 
+**Figure 2:** This line chart visualizes the changes in the frequency of media frame dictionary matches over time.
 
-TO POPULATE TO DO
+::: {style="text-align: center; background-color:#E8E8E8;"}
+**SUMMARY**
+:::
+
+::: {style="text-align: left; background-color:#fffde7"}
+Across the corpus, **dictionary terms associated with the responsibility frame were identified most frequently**, accounting for 52.44% of all dictionary matches, followed by human interest (24.12%) and economic consequences (21.82%). Comparatively, very few dictionary matches were associated with morality and conflict. These findings suggest that language about responsibility, individual experiences, and economic consequences were particularly prominent in news coverage of long COVID across all seven years.
+
+Examining changes in dictionary matches over time revealed a few interesting patterns. While terms associated with **human interest** were initially **more frequent in 2020**, **responsibility** emerged as the **predominant frame** in **later years of the pandemic**. Frequencies of dictionary matches associated with responsibility, human interest, and economic consequences frames all peaked in 2023, before declining in 2024 and 2025. All three categories experienced an increase in 2026, however.
+
+Speculating from these findings, it might be possible that news media about long COVID covers topics like public health and government response to COVID more frequently than human interest stories. One possible reason could be that human interest stories are more common in long-form reporting as opposed to short-form reporting, and there could just be a larger number of short-form articles. Further exploration of the corpus and of this topic are needed to understand these trends.
+:::
 
 ::: {style="text-align: center; background-color:#D6EAF8;"}
 ## RQ2: How are people with long COVID represented in this coverage?
@@ -375,10 +617,22 @@ long_covid_representation_df %>%
   )
 ```
 
-A brief note that I used AI to learn how to make an interactive table rather than just a static table to display the results of my KWIC analysis. I wanted myself and the readers to be able to click through all entries and visualize the preceding and following context for keyword matches in the data.
+**Table 3:** This table visualizes the selected keywords with preceding and following context in the text of the articles.
 
 ::: {style="text-align: center; background-color:#E8E8E8;"}
 **SUMMARY**
+:::
+
+::: {style="text-align: left; background-color:#fffde7"}
+I found the KWIC process to be very interesting. It changed some of my initial assumptions about what I thought I would find in the data.
+
+For the term "**patient**," I expected that it would be used exclusively to refer to people with long COVID in the articles. For example, to introduce a patient or provide some background, or explain symptoms that people with long COVID experience. While there are definitely instances of these types of use, **the term "patient" was also used in reference to patient-driven projects, patient support groups, patient advocacy, and patient researchers**. I wanted to analyze this term further because of the politics of the term and potential for its use in a disempowering way (i.e. potentially reducing a person with long COVID to just being a patient). However, it was interesting to see that the term is used in a way to also highlight resources for patients, resources created by patients, and agency through other means, situating people with long COVID in broader traditions of patient advocacy.
+
+Of note, the term "**long hauler**" originated within the patient community in early 2020 (Callard, 2021), but the KWIC process suggests that it has been adopted by the news media as a legitimate or commonplace way to refer to people with long COVID. Sometimes, the term is used in the corpus by patients to self-identify, but other times, people with long COVID are referred to as "long haulers" in the article body irrespective of their self-identification. I realized that KWIC can be a useful tool to gain insight into siloed terminology potentially becoming more mainstream.
+
+In this corpus, "**disabled**" seems to be used in a primarily descriptive way -- to describe that someone has become disabled by long COVID, or as an identity marker. From immersion in online long COVID spaces, I understand long COVID advocacy as overlapping with disability advocacy, rights and justice movements. At least in corpus, that connection or explicit linking does not seem to be reflected frequently. However, while significantly less frequent, there are some poignant references. For example, one disability rights advocate notes *"**disabled people already understand the bureaucratic challenges long haulers will face and can provide peer support**."*
+
+I was interested to examine the term "**worker**" to see if I could find articles discussing workers disabled by long COVID. In other words, long COVID impacting the workforce. However, the more common context seems to be references to social workers.
 :::
 
 ::: {style="text-align: center; background-color:#D6EAF8;"}
@@ -405,7 +659,7 @@ I used a dictionary-based framing analysis to answer this question. I created di
 
 [Included Search Terms:]{.underline}
 
-1.  **Experiential:** Patient, lived experience, personal experience, survivor, patient perspective, long-hauler
+1.  **Experiential:** Patient, lived experience, personal experience, survivor, patient perspective, long-hauler, patient knowledge
 
 2.  **Clinical:** Physician, doctor, clinician, specialist
 
@@ -429,6 +683,7 @@ expertise_dictionary <- tribble(
   "Experiential", "survivor",
   "Experiential", "patient perspective",
   "Experiential", "long-hauler",
+  "Experiential", "patient knowledge",
 
   "Clinical", "physician",
   "Clinical", "doctor",
@@ -516,14 +771,9 @@ expertise_dictionary_frequencies <- expertise_matches %>%
 expertise_dictionary_frequencies
 ```
 
-::: {style="text-align: center;"}
-**Frequencies of Expertise Types by Codebook Term**
-:::
-
-```{r, echo=FALSE}
+```{r, include=FALSE}
 knitr::kable(expertise_dictionary_frequencies)
 ```
-
 
 ::: {style="text-align: center;"}
 **Aggregate Frequencies of Expertise Types**
@@ -541,10 +791,11 @@ expertise_frequencies <- expertise_frequencies %>%
   mutate(percentage = round(n / sum(n) * 100, 2))
 ```
 
-
 ```{r, echo=FALSE}
 knitr::kable(expertise_frequencies)
 ```
+
+**Table 4:** This table shows the number of dictionary matches in the corpus for each expertise type.
 
 ::: {style="text-align: center;"}
 **Visualize Expertise Type Frequencies**
@@ -558,14 +809,12 @@ ggplot(expertise_frequencies,
   labs(
     title = "Frequency of Dictionary Matches by Expertise Type",
     x = "Expertise Type",
-    y = "Frequency"
+    y = "Number of Dictionary Matches"
   ) +
   theme_minimal()
 ```
 
-::: {style="text-align: center;"}
-**Aggregate Frequencies of Expertise Types by Year**
-:::
+**Figure 3**: This bar chart depicts the number of dictionary matches in the corpus for each expertise type.
 
 ```{r, include=FALSE}
 #aggregate expertise frequencies by year
@@ -577,7 +826,7 @@ expertise_frequencies_year <- expertise_matches %>%
 expertise_frequencies_year
 ```
 
-```{r}
+```{r, include=FALSE}
 knitr::kable(expertise_frequencies_year)
 ```
 
@@ -585,7 +834,7 @@ knitr::kable(expertise_frequencies_year)
 **Visualize Aggregate Frequencies of Expertise Types over Time**
 :::
 
-```{r}
+```{r, echo=FALSE}
 ggplot(expertise_frequencies_year,
        aes(x = year, y = n, color = expertise, group = expertise)) +
   geom_line() +
@@ -599,7 +848,84 @@ ggplot(expertise_frequencies_year,
   theme_minimal()
 ```
 
+**Figure 4:** This line chart Visualizes the changes in the frequences of expertise type dictionary matches over time.
 
 ::: {style="text-align: center; background-color:#E8E8E8;"}
 **SUMMARY**
 :::
+
+::: {style="text-align: left; background-color:#fffde7"}
+Across the corpus, dictionary **terms associated with institutional expertise were the most frequently identified**, accounting for 72.15% of all dictionary matches, followed by scientific (13.88%) and clinical (9.89%) expertise. Dictionary terms associated with experiential expertise and advocacy accounted for only 4.08% of all matches combined.
+
+This suggests that language associated with formal institutions and professional forms of expertise is much more prominent in news coverage of long COVID than language associated with experiential knowledge and patient advocacy. This stands out to me given the significant role of patients and patient-led advocacy in ensuring that long COVID was recognized in the first place.
+
+Between 2025 and 2026, the frequency of dictionary matches associated with institutional and scientific expertise declined, while the frequency of matches associated with clinical and experiential expertise increased. However, institutional expertise remained the predominant category.
+
+These findings suggest that more research is needed on whose knowledge is represented in long COVID news coverage, whose perspectives are solicited by news media organizations, and how different forms of expertise are positioned in relation to one another. For example, are articles only citing one source of expertise or integrating multiple sources? If multiple sources of expertise are cited in an article, is one source positioned as more or less authoritative? If so, how?
+:::
+
+::: {style="text-align: center; background-color:#D6EAF8;"}
+## Conclusion
+:::
+
+In this project, I explored how long COVID and people with long COVID were represented in news media from 2020 to 2026 using several computational text analysis methods.
+
+
+**Key Findings:**
+
+::: {style="text-align: left; background-color:#F0E8FA"}
+
+- **Bigrams and sentiment:** Differences in the affective contexts in which individual health experiences, health care provision, and public health are discussed remain relatively consistent over time.
+
+- **Media framing:** Dictionary terms associated with the responsibility frame were most frequently identified, followed by human interest and economic consequences
+
+- **Forms of expertise:** Language associated with institutional expertise was much more prominent than language associated with experiential expertise and patient advocacy
+
+- **Representation of people with long COVID:** The KWIC analysis complicated some of my initial assumptions of the usage of the term "patient," revealing instances where people with long COVID were represented as researchers, advocates, and creators of resources, not just people experiencing the condition. It also provided insight into the use of patient-generated terminology in mainstream news media. While limited in this corpus, there were a few explicit connections to broader disability rights movements.
+:::
+
+**Limitations:**
+
+::: {style="text-align: left; background-color:#F0E8FA"}
+
+There are several limitations to this exploratory analysis. First, the selection of publications and articles may limit the generalizability of the findings. For example, because all news media sources and web-based publications were included in article selection, this study does not account for sources that circulate the most widely, or in some other ways, are more influential for or reflective of public opinion. Second, the dictionaries used to identify media frames and forms of expertise have not been systematically validated, and the presence of a dictionary term does not necessarily always indicate the presence of a particular frame or the recognition of a particular form of expertise. Further manual validation needs to be done.
+
+In future research, I would try to refine my corpus selection criteria, systematically validate my dictionaries or attempt to apply existing frameworks with validated search terms, and pair this analysis with a more in–depth qualitative analysis of how people with long COVID, their experiences, and their contributions to knowledge production are represented in news media.
+:::
+
+**Final Reflections:**
+
+::: {style="text-align: left; background-color:#F0E8FA"}
+
+I see this project as an exploratory analysis that can inform a more systematic examination of long COVID news coverage.
+
+One of my biggest takeaways is that combining computational and qualitative approaches to text analysis can be very useful. Computational analysis methods allowed me to identify broader patterns in the corpus, but the KWIC process acted as a tool for me to contextualize some of these patterns and challenge my initial assumptions.
+
+This process also generated new questions for me about the representation of people with long COVID, particularly their agency, contributions to knowledge production, and depiction and/or recognition of their expertise in mainstream news media.
+:::
+
+::: {style="text-align: center; background-color:#D6EAF8;"}
+## AI Disclosure
+:::
+
+For sentiment analysis over time, I used AI to learn how to display changes in sentiment across multiple graphs rather than combining all the trends in one graph. For the KWIC analysis, I used AI to learn how to create interactive tables. I wanted myself and the readers to be able to click through all entries and visualize the preceding and following context for keyword matches in the data. I also used AI to troubleshoot errors and debug my R code. I used chatGPT 6-2.
+
+::: {style="text-align: center; background-color:#D6EAF8;"}
+## References
+:::
+
+Al-Aly, Z., Davis, H., McCorkell, L., Soares, L., Wulf-Hanson, S., Iwasaki, A., & Topol, E. J. (2024). Long COVID science, research and policy. Nature Medicine, 30(8), 2148–2164. <https://doi.org/10.1038/s41591-024-03173-6>
+
+Callard F, Perego E. How and why patients made Long Covid. Soc Sci Med. 2021 Jan;268:113426. doi: 10.1016/j.socscimed.2020.113426. Epub 2020 Oct 7. PMID: 33199035; PMCID: PMC7539940.
+
+Msemburi, W., Karlinsky, A., Knutson, V., Aleshin-Guendel, S., Chatterji, S., & Wakefield, J. (2023). The WHO estimates of excess mortality associated with the COVID-19
+
+Ogbodo JN, Onwe EC, Chukwu J, Nwasum CJ, Nwakpu ES, Nwankwo SU, Nwamini S, Elem S, Iroabuchi Ogbaeja N. Communicating health crisis: a content analysis of global media framing of COVID-19. Health Promot Perspect. 2020 Jul 12;10(3):257-269. doi: 10.34172/hpp.2020.40. PMID: 32802763; PMCID: PMC7420175.
+
+Roth & Gadebusch-Bondio: https://www.sciencedirect.com/science/article/pii/S0277953621009515?via%3Dihub van Daalen KR, Cobain M, Franco OH, et al Stigma: the social virus spreading faster than COVID-19 J Epidemiol Community Health 2021;75:313-314.
+
+Szabo, L. (2026). Up to 56,000 people died from covid-19 or RSV last year. CIDRAP. https://www.cidrap.umn.edu/covid-19/56000-people-died-covid-19-or-rsv-last-year
+
+Teschendorf, V. S. (2026). Understanding COVID-19 Media Framing: Comparative Insights from Germany, the US, and the UK During Omicron. Journalism Practice, 20(4), 1303–1324. https://doi.org/10.1080/17512786.2024.2412832
+
+Wang, W., Zhang, W. Media portrayals and social stigma surrounding COVID-19 survivors: a content analysis of Chinese media coverage. BMC Public Health 25, 1222 (2025). https://doi.org/10.1186/s12889-025-21840-2

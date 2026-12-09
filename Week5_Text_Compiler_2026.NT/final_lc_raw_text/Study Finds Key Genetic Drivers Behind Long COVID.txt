@@ -1,0 +1,62 @@
+
+
+
+Rehab Management
+December 23, 2025 Tuesday 7:54 PM EST
+
+
+Delivered by Newstex LLC. All Rights Reserved
+Copyright 2025 Rehab Management
+Length: 807 words
+Body
+
+
+December 23rd, 2025 ( — Delivered by )
+Summary:
+Australian researchers have identified key genetic and molecular drivers of long COVID using large-scale global datasets and AI, offering a path toward more precise diagnosis, risk prediction, and targeted treatments.
+Key Takeaways:
+By integrating data from more than 100 international studies, researchers identified 32 causal genes linked to long COVID, including 13 not previously associated with the condition.
+Advanced bioinformatics and AI revealed persistent immune, inflammatory, metabolic, and neurological disruptions, along with specific genetic variants and molecular biomarkers that may enable personalized diagnostics.
+The findings underscore the need for larger, more diverse, and long-term global datasets and provide a blueprint for using big data and AI to address future pandemics and complex chronic diseases.
+Australian scientists have identified the key genetic drivers behind 
+The breakthrough, made using large scale biological datasets, could pave the way for targeted treatments and personalized diagnostics.
+The team, led by University of South Australia scientists, integrated genetic and molecular data from more than 100 different international studies, identifying 32 causal genes that increase the likelihood of a person developing long COVID, including 13 new genes not previous associated with the disease.
+Their findings have been reported in two new scientific papers published in  
+ 
+An estimated 400 million people have been affected by long COVID since 2020, imposing a $1 trillion annual cost to the global economy.
+Characterized by symptoms like prolonged fatigue, breathlessness, cardiovascular complications, and cognitive impairment beyond four weeks, the condition has proved stubbornly difficult to diagnose and treat. Many people have experienced symptoms for weeks, months, and sometimes years after contracting the virus.
+Lead author UniSA PhD candidate in Bioinformatics, Sindy Pinero, says large-scale datasets and advanced computational methods can more quickly identify the causes, risk factors, and potential treatment options for long COVID.
+The methods combine advanced bioinformatics and artificial intelligence to interpret massive biological datasets known as #8216;omics#8217; data #8212; encompassing genomics, proteomics, metabolomics, transcriptomics, and epigenomics.
+#8216;These findings mark a major step towards a more precise way of diagnosing and treating the condition,#8217; Pinero says. #8216;Long COVID is incredibly complex. It affects multiple organs, shows highly variable symptoms, and has no single final diagnostic marker. However, by using computational models to integrate data from across the world, we can begin to uncover consistent molecular signatures of disease and identify biomarkers that point to new treatment targets.#8217;
+ 
+The review identifies dozens of genetic, epigenetic, and protein-level biomarkers linked to immune dysfunction, persistent inflammation, and mitochondrial and metabolic abnormalities.
+Among the key discoveries is a genetic variant in the FOX P4 gene, associated with immune regulation and lung function, that appears to increase people's susceptibility to long COVID.
+Researchers also found 71 molecular switches that can turn genes on or off, persisting a year after infection, and more than 1500 altered gene expression profiles tied to immune and neurological disruption.
+By integrating these findings using machine learning, the study demonstrates how different layers of biological data can be combined to predict which patients are at risk of long-term complications and how their symptoms may evolve.
+Co-author, UniSA Associate Professor Thuc Le, says that computational science is essential to solving the long COVID puzzle. 
+#8216;Traditional biomedical research can't keep pace with the complexity of this condition,#8217; Assoc Prof Le says. #8216;By applying artificial intelligence to global datasets, we can identify causal relationships that are invisible in small clinical trials #8212; for example, how specific genes interact with immune pathways to drive persistent inflammation.
+#8216;This research is not only about long COVID. It represents a blueprint for how global science can use big data, AI and molecular biology to respond to future pandemics and complex chronic diseases.#8217;
+Featured image: Dreamstime
+
+Notes
+
+The views expressed in any and all content distributed by Newstex and its re-distributors (collectively, the "Newstex Authoritative Content") are solely those of the respective author(s) and not necessarily the views of Newstex or its re-distributors. Stories from such authors are provided "AS IS," with no warranties, and confer no rights. The material and information provided in Newstex Authoritative Content are for general information only and should not, in any respect, be relied on as professional advice. Newstex Authoritative Content is not "read and approved" before it is posted. Accordingly, neither Newstex nor its re-distributors make any claims, promises or guarantees about the accuracy, completeness, or adequacy of the information contained therein or linked to from such content, nor do they take responsibility for any aspect of such content. The Newstex Authoritative Content shall be construed as author-based content and commentary. Accordingly, no warranties or other guarantees are offered as to the quality of the opinions, commentary or anything else appearing in such Newstex Authoritative Content. Newstex and its re-distributors expressly reserve the right to delete stories at its and their sole discretion.
+Classification
+
+
+Language: English
+
+Publication-Type: Web Blog
+
+Journal Code: Newstex Blogs
+
+Subject:  LONG COVID (91%);  DISEASES & DISORDERS (90%);  PRECISION MEDICINE (90%);  INTERNATIONAL STUDIES (90%);  SCIENCE NEWS (90%);  COVID CORONAVIRUS (90%);  COMPUTATIONAL BIOLOGY (90%);  SCIENCE & TECHNOLOGY (90%);  RESEARCH REPORTS (90%);  FINANCIAL MARKET UPDATES (90%);  GENES & CHROMOSOMES (90%);  BIOINFORMATICS (89%);  ARTIFICIAL INTELLIGENCE (89%);  COMPUTATIONAL SCIENCE (89%);  GENETIC MARKERS (89%);  BIOTECHNOLOGY & GENETIC SCIENCE (89%);  PHYSICAL THERAPY (89%);  DISEASE MARKERS (89%);  COMPUTATIONAL RESEARCH (89%);  MOLECULAR BIOLOGY (78%);  BIOCHEMISTRY (78%);  NATURAL SCIENCES (78%);  PHARMACEUTICALS PRODUCT DEVELOPMENT (78%);  GENOMICS (78%);  GLOBALIZATION (77%);  EPIDEMICS (77%);  PHARMACEUTICALS INDUSTRY (77%);  INFECTIOUS DISEASE (75%);  MEDICAL TECHNOLOGY (75%);  NEUROSCIENCE (75%);  BUSINESS NEWS (73%);  PROTEOMICS (73%);  MEDICAL & DIAGNOSTIC LABORATORIES (73%);  PANDEMICS (72%);  CHRONIC DISEASES (72%);  WRITERS (65%);  ECONOMY & ECONOMIC INDICATORS (50%); MOLECULAR BIOLOGY (78%); EPIDEMICS (78%); DISEASE MARKERS (89%); LONG COVID (92%); PANDEMICS (73%); INFECTIOUS DISEASE (76%); AMINO ACIDS, PEPTIDES & PROTEINS (78%); PRECISION MEDICINE (90%); INTERNATIONAL STUDIES (90%); PROTEOMICS (78%); WRITERS (65%); GENES & CHROMOSOMES (90%); COVID CORONAVIRUS (90%); GENETIC DISEASE FACTORS (78%); ECONOMY & ECONOMIC INDICATORS (50%); IMMUNE SYSTEM DISORDERS (77%); RESEARCH REPORTS (90%); CHRONIC DISEASES (72%); GENOMICS (78%); GENETIC MARKERS (89%); BIOINFORMATICS (89%); BIOTECHNOLOGY & GENETIC SCIENCE (90%); INTELLIGENCE & COGNITION (69%); COMPUTATIONAL BIOLOGY (89%); COMPUTATIONAL SCIENCE (89%); DISEASES & DISORDERS (90%); SCIENCE & TECHNOLOGY (90%); GLOBALIZATION (77%); ARTIFICIAL INTELLIGENCE (89%); BUSINESS NEWS (66%); COMPUTATIONAL RESEARCH (78%); NEUROSCIENCE (75%); BIOCHEMISTRY (89%); Research (%); COVID-19 (%); long COVID (%); original (%)
+
+Industry: WRITERS (65%); PHARMACEUTICALS INDUSTRY (78%); PHARMACEUTICALS PRODUCT DEVELOPMENT (78%); ARTIFICIAL INTELLIGENCE (89%); COMPUTATIONAL RESEARCH (78%)
+
+Geographic:  SOUTH AUSTRALIA, AUSTRALIA (73%); SOUTH AUSTRALIA, AUSTRALIA (73%);  AUSTRALIA (90%); AUSTRALIA (90%)
+
+Load-Date: December 23, 2025
+
+
+End of Document
