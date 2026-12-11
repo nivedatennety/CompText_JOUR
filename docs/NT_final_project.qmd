@@ -1,33 +1,9 @@
 ---
 title: "JOUR689R Final Project"
 author: "Niveda Tennety"
-date: "2026-12-05"
+date: "2026-12-11"
 output: html_document
 ---
-
-::: {style="text-align: center;"}
-# Long COVID in the News
-:::
-
-The COVID-19 pandemic caused 15 million excess deaths globally and resulted in 400 million cases of long-COVID, which include over 200 symptoms a person might experience long after recovering from acute COVID-19 infection (Msemburi, 2023; Al-Aly, 2024; Szabo, 2026). Despite successes of long COVID activists in gaining social and medical recognition of the condition, people with long COVID face stigma in social and medical environments, and debates over the legitimacy of their condition (O’Mahoney et al., 2023; Roth & Gadebusch-Bondio, 2022; Byrne, 2022; van Daalen et al., 2021). Some studies illustrate the relationship between media coverage and stigmatization of COVID-19, and research on media framing of health and illness demonstrates that media framing can reinforce negative attitudes about complex health conditions among media consumers (Wang & Zhang, 2025; Ogbodo et al.; Teschendorft, 2024 2020; Sieff, 2003). However, there is little literature on media framing of long COVID, based on a search for articles using keywords like "long covid & media framing," "news media framing long covid" "news long covid" and "media long covid" in databases such as Google Scholar, Scopus, Web of Science, and PubMed.
-
-This study examines media of framing of long COVID through a computational content analysis, combining dictionary-based analysis and keyword-in-context (KWIC) analysis. Dictionary-based analysis will be used to identify the prevalence of different media frames and forms of expertise across the corpus. KWIC analysis will examine how people with long COVID are described and represented in news coverage.
-
-My key **research questions** are:
-
-1.  How is long COVID framed in mainstream U.S. newspaper coverage from 2020 to present day?
-
-2.  How are people with long COVID represented in this coverage?
-
-3.  Whose perspective and forms of expertise are represented in coverage of long COVID?
-
-**Data**: I searched for data using the search terms, "long COVID", "long-COVID", "COVID long-haulers", "post-COVID symptoms" in Nexus Uni from January 2020 to December 2026 (through the date of data collection). My search filters included english-language articles, U.S-based news publications, and general-interest news media.
-
-Based on my search terms and filters, I received 292 results from 2020, 1936 results from 2021, 3785 results from 2022, 1689 results from 2023, 1277 results from 2024, 1139 results from 2025, and 656 results from 2026 (10,774 total articles).
-
-I conducted stratified random sampling, and randomly selected 100 eligible articles per year, resulting in a target corpus of **700 articles**. I chose this sampling method because I didn't want to disproportionately weigh years with greater volumes of coverage, to be able to capture trends across all years of the pandemic, and do a year-by-year analysis of the data.
-
-**Data Source**: 
 
 ```{r message=FALSE, warning=FALSE, include=FALSE, paged.print=FALSE}
 library(stringi)
@@ -35,6 +11,7 @@ library(lubridate)
 library(wordcloud)
 library(RColorBrewer)
 library(tidyverse)
+library(ggplot2)
 library(rio)
 library(readtext)
 library(janitor)             
@@ -58,6 +35,49 @@ library(dplyr)
 library(reshape2)
 
 ```
+
+::: {style="text-align: center;"}
+# Long COVID in the News
+:::
+
+The COVID-19 pandemic caused 15 million excess deaths globally and resulted in 400 million cases of long-COVID, which include over 200 symptoms a person might experience long after recovering from acute COVID-19 infection (Msemburi, 2023; Al-Aly, 2024; Szabo, 2026). Despite successes of long COVID activists in gaining social and medical recognition of the condition, people with long COVID face stigma in social and medical environments, and debates over the legitimacy of their condition (O’Mahoney et al., 2023; Roth & Gadebusch-Bondio, 2022; Byrne, 2022; van Daalen et al., 2021). Some studies illustrate the relationship between media coverage and stigmatization of COVID-19, and research on media framing of health and illness demonstrates that media framing can reinforce negative attitudes about complex health conditions among media consumers (Wang & Zhang, 2025; Ogbodo et al.; Teschendorft, 2024 2020; Sieff, 2003). However, there is little literature on media framing of long COVID, based on a search for articles using keywords like "long covid & media framing," "news media framing long covid" "news long covid" and "media long covid" in databases such as Google Scholar, Scopus, Web of Science, and PubMed.
+
+This study examines media of framing of long COVID through a computational content analysis, combining dictionary-based analysis and keyword-in-context (KWIC) analysis. Dictionary-based analysis will be used to identify the prevalence of different media frames and forms of expertise across the corpus. KWIC analysis will examine how people with long COVID are described and represented in news coverage.
+
+My key **research questions** are:
+
+1.  How is long COVID framed in mainstream U.S. newspaper coverage from 2020 to present day?
+
+2.  How are people with long COVID represented in this coverage?
+
+3.  Whose perspective and forms of expertise are represented in coverage of long COVID?
+
+**Data**: I searched for data using the search terms, "long COVID", "long-COVID", "COVID long-haulers", "post-COVID symptoms" in Nexus Uni from January 2020 to December 2026 (through the date of data collection). My search filters included english-language articles, U.S-based news publications, and general-interest news media.
+
+Based on my search terms and filters, I received 10,774 total search results. **Breakdown by year:**
+
+```{r, echo=FALSE}
+search_results <- data.frame(
+  year = 2020:2026,
+  articles = c(292, 1936, 3785, 1689, 1277, 1139, 656)
+)
+
+ggplot(search_results, aes(x = factor(year), y = articles)) +
+  geom_col(fill = "steelblue") +
+  geom_text(aes(label = scales::comma(articles)),
+            vjust = -0.5, size = 3.5) +
+  labs(
+    title = "Nexis Uni Search Results by Year",
+    x = "Year",
+    y = "Number of Articles",
+    caption = "Data source: Nexis Uni | Search results: 10,774"
+  ) +
+  theme_minimal()
+```
+
+I then conducted stratified random sampling, and randomly selected 100 eligible articles per year, resulting in a target corpus of **700 articles**. I chose this sampling method because I didn't want to disproportionately weigh years with greater volumes of coverage, to be able to capture trends across all years of the pandemic, and do a year-by-year analysis of the data.
+
+**Data Source**: https://github.com/nivedatennety/CompText_JOUR/tree/main/docs/NT%20final%20project%20data
 
 ::: {style="text-align: center; background-color:#D6EAF8;"}
 ## General Exploration of the Corpus
@@ -84,7 +104,6 @@ articles_df <- articles_df |>
     })
   )
 ```
-
 
 ```{r, include=FALSE}
 ###creating bigrams
@@ -267,12 +286,74 @@ bigram_sentiment_summary %>%
 ::: {style="text-align: left; background-color:#fffde7"}
 **Summary of Sentiment Analysis of Sentences Containing Top 20 Bigrams:**
 
-Here, I examined the the sentiment scores of sentences containing the top 20 bigrams in my long covid news corpus. I found that of the top 20 bigrams, only **care professionals, health care, and post covid" had positive sentiment scores. The remaining bigrams on the list had negative sentiment scores. Sentences containing** care professionals\*\* and **health care** having the highest positive mean sentiment scores could reflect that the bigrams were used in discussions of treatment, support, or access to care, and therefore demonstrated positive scores. However, further examination of the corpus is necessary to establish this.
+Here, I examined the the sentiment scores of sentences containing the 20 most frequent bigrams in my long covid news corpus. Of these 20 bigrams, only **care professionals, health care, and post covid** were associated with positive sentiment scores; the remaining bigrams on the list had negative sentiment scores.The relatively high positive mean sentiment scores for **care professionals** and **health care** may reflect their use in discussions of treatment, support, or access to care. However, further examination of the surrounding contexts is needed to determine whether these associations account for the positive scores.
 
-Not entirely unexpectedly, sentences containing symptoms such as **brain fog** and **chronic fatigue**, and relatedly, **mental health** and **COVID symptoms** were associated with negative mean sentiment. However, negative sentiment was not exclusive to discussions of symptoms. Sentences containing terms associated with public health institutions such as **health departments**, **disease control** and **public health** also had negative sentiment scores. This is interesting because it implies a potential negative framing of healthcare and public health institutions within news media reporting, and may signify a low level of trust in these institutions either within the general public or within reporting trends. 
+Not entirely unexpectedly, sentences containing symptoms such as **brain fog** and **chronic fatigue**, and relatedly, **mental health** and **COVID symptoms** were associated with negative mean sentiment. However, negative sentiment was not exclusive to discussions of symptoms. Sentences containing terms associated with public health institutions such as **health departments**, **disease control** and **public health** also had negative sentiment scores.
 
-These findings provide preliminary insight into the affective contexts in whcih different aspects of long COVID were discussed in the news media. Further qualitative examination of these sentences is necessary to understand what drives these differences in sentiment.
+These findings provide preliminary insight into the affective contexts in which different aspects of long COVID were discussed in the news media. Further qualitative examination of these sentences is necessary to understand what drives these differences in sentiment.
 :::
+
+::: {style="text-align: center;"}
+**Explorations of Bigrams Pertaining to Institutions**
+:::
+
+I found the fact that terms associated with public health institutions had consistently negative sentiment scores interesting, so I decided to explore this further. Low sentiment scores imply a potential negative framing of healthcare and public health institutions within news media reporting, and may signify a low level of institutional trust either within the general public or within reporting trends. This would echo studies showing low levels of trust in public health institutions during COVID-19 in various parts of the world (Khemani, 2020). I wanted to explore these terms in context of the corpus to see if I could learn more about their usage.
+
+To do this, I identified some candidate institutional-trust bigrams and manually reviewed select sentences.
+
+::: {style="text-align: left; background-color:#fffde7"}
+**Summary of Manual Validation of Institution-Related Bigrams:**
+
+**Sentence 1** (sentiment score:-0.79): *"But according to **Public Health** Agency of Canada, people have reported ""more than 100"" symptoms that interfere with daily life, including fatigue, memory problems, difficulty thinking or concentrating, pain, depression, and others."*
+
+Here, the negative sentiment score might be because the "Public Health Agency of Canada" was in the same sentence as various long COVID symptoms. There is no reference to trust or distrust in the institution.
+
+**Sentence 2** (sentiment score: -0.04): *"While **public health** agencies have recommended the vaccinations for children as young as six months old, legislation calling for vaccine mandates in schools has stalled in Sacramento. Gov. Gavin Newsom initially proposed requiring students to be vaccinated as of last July but has put his order on hold. And courts have stopped local school districts from acting on their own."*
+
+Here, the sentiment score is not very low. It is closer to neutral. The sentence describes the discrepancy between the stoppage of legislation calling for vaccine mandates in school and public health guidance to require vaccinations. This is very interesting. While it does not refer to public opinion broadly, it shows that legislation in practice looks different from public health institutional guidance.
+
+**Sentence 3** (sentiment score: 0.45): *"It should also be noted that much of the scientific research referred to by the group is available publicly, and is not exclusive to government or **Public Health** officials. It's available across the globe within research, academic and medical communities, as everyone strives to better understand this condition and how to effectively treat it."*
+
+Here, the sentiment score is positive. The sentence refers to the public availability of scientific research across research, academic, and medical communities, not just to the government or public health officials. This is interesting, because it makes a normative judgement that the openness of research and its characteristic of not being isolated to government domains is a positive thing.
+
+**Sentence 4** (sentiment score: -1.05): *"If Kennedy makes good on his vision for transforming **public health**, childhood vaccine mandates could wither. New vaccines might never win approval, even as the Food and Drug Administration allows dangerous or inefficient therapies onto the market."*
+
+This sentence more explicitly describes low trust in R.F.K Jr's leadership, referring to the current administration's FDA "allowing dangerous or inefficient therapies onto the market."
+
+**In summary,** manually validating the sentiment analysis showed that it coded sentences indicating low levels of trust in the current administration with negative sentiment scores, as I had hypothesized from the bigram analysis. However, the review also revealed other dynamics between public health agencies and legislators, as well as normative claims in news reporting about the importance of open research and data. The manual validation also highlighted potential confounders in sentiment scoring: sentences referencing institutions may receive negative sentiment scores because they also discuss long COVID symptoms, even when the negative sentiment is not directed toward the institution itself.
+:::
+
+```{r, include=FALSE}
+institutional_trust_bigrams <- c(
+  "health departments",
+  "health administration",
+  "public health"
+)
+```
+
+```{r, include=FALSE}
+#retrieve sentences containing selected bigrams
+institutional_trust_sentences <- bigram_sentiment %>%
+  filter(bigram %in% institutional_trust_bigrams) %>%
+  select(index, bigram, sentence, sentiment)
+```
+
+```{r, include=FALSE}
+set.seed(123)
+
+institutional_trust_sample <- institutional_trust_sentences %>%
+  group_by(bigram) %>%
+  group_modify(~ slice_sample(.x, n = min(20, nrow(.x)))) %>%
+  ungroup()
+```
+
+```{r, include=FALSE}
+write.csv(
+  institutional_trust_sample,
+  "institutional_trust_validation.csv",
+  row.names = FALSE
+)
+```
 
 ::: {style="text-align: center;"}
 **Sentiment Analysis of Sentences Containing the Top 20 Bigrams over Time**
@@ -352,7 +433,6 @@ udmodel <- udpipe_load_model(udmodel$file_model)
 ```{r, include=FALSE}
 view(articles_df)
 ```
-
 
 ```{r, include=FALSE}
 # Then run your annotation
@@ -441,7 +521,6 @@ DT::datatable(
 )
 ```
 
-
 ::: {style="text-align: left; background-color:#fffde7"}
 **Summary of dependency parsing: 50 most widely distributed adjective-noun pairs in long COVID coverage**
 
@@ -451,15 +530,15 @@ I did this to understand how particular qualities are linguistically associated 
 
 Here, I am extracting analytically interesting adjective-noun pairs that might give me some insight into my research questions:
 
-1. **long-haulers** (263 uses across 100 articles): This term is analytically interesting to me because it initially originated in communities of patient activism. I will use keyword-in-context analysis in next phases of this project to determine if it is being used in the context of patients self-identifying or if patients are being described as "long-haulers" otherwise.
+1.  **long-haulers** (263 uses across 100 articles): This term is analytically interesting to me because it originated in communities of patient activism. In the next phase of the project, I will use keyword-in-context analysis to examine whether the term appears in contexts where patients are self-identifying as "long-haulers" or whether it is being used by others to describe them.
 
-2. **chronic syndrome** (111 uses across 60 articles): This term is interesting because it seems that the characterization of long COVID as a chronic syndrome is relatively commonplace. This may possibly reflect trends of legitimization of the condition over time in the news. 
+2.  **chronic syndrome** (111 uses across 60 articles): This pairing suggests that characterizing long COVID as a chronic syndrome is relatively common in the corpus. This may reflect broader trends in the legitimization of long COVID in news coverage over time.
 
-3. **public health** (122 uses across 59 articles): Long COVID seems to be consistently framed as a public health issue, not just an individual issue. If reducing long COVID rates is consistently framed as beneficial for not just people who experience it but the general public, that would be a win for long COVID advocacy movements.
+3.  **public health** (122 uses across 59 articles): This pairing suggests that long COVID is frequently framed as a public health issue rather than solely as an individual concern. Framing the reduction of long COVID as beneficial to the broader public, as well as to those directly affected, reflects arguments made by long COVID advocacy movements.
 
-4. **initial infection** (74 uses across 55 articles): This term is interesting because it differentiates initial COVID-19 infection from long-term impacts. This is important framing to educate the public that long COVID is a possibility even if initial infection is mild or asymptomatic. This also indicates that in my corpus, long COVID is being treated as a legitimate condition.
+4.  **initial infection** (74 uses across 55 articles): This term is interesting because it distinguishes initial COVID-19 infection from long-term impacts. This distinction may help communicate that long COVID can develop even when an initial infection is mild or asymptomatic. It also suggests that news coverage recognizes long COVID as a condition with impacts that extend beyond the acute phase of infection.
 
-5. **government bodies** (58 uses across 45 articles): This term is interesting because it potentially invokes the responsibility of government bodies in addressing or mitigating long COVID. This is also indicative of long COVID being treated as a legitimate condition in at least parts of the corpus.
+5.  **government bodies** (58 uses across 45 articles): This term potentially invokes the responsibility of government bodies to address or mitigate long COVID. Its presence across multiple articles may also indicate that alt least some news coverage treats long COVID as a public health issue requiring institutional attention and action.
 :::
 
 ::: {style="text-align: center; background-color:#D6EAF8;"}
@@ -773,7 +852,6 @@ long_covid_representation_df %>%
   )
 ```
 
-
 **Table 3:** This table visualizes the selected keywords with preceding and following context in the text of the articles.
 
 ::: {style="text-align: center; background-color:#E8E8E8;"}
@@ -783,13 +861,13 @@ long_covid_representation_df %>%
 ::: {style="text-align: left; background-color:#fffde7"}
 I found the KWIC process to be very interesting. It changed some of my initial assumptions about what I thought I would find in the data.
 
-For the term "**patient**," I expected that it would be used exclusively to refer to people with long COVID in the articles. For example, to introduce a patient or provide some background, or explain symptoms that people with long COVID experience. While there are definitely instances of these types of use, **the term "patient" was also used in reference to patient-driven projects, patient support groups, patient advocacy, and patient researchers**. I wanted to analyze this term further because of the politics of the term and potential for its use in a disempowering way (i.e. potentially reducing a person with long COVID to just being a patient). However, it was interesting to see that the term is used in a way to also highlight resources for patients, resources created by patients, and agency through other means, situating people with long COVID in broader traditions of patient advocacy.
+For the term "**patient**," I expected that it would be used exclusively to refer to people with long COVID in the articles. For example, to introduce a patient or provide some background, or explain symptoms that people with long COVID experience. While the term was used in these ways, **it also appeared in references to patient-driven projects, patient support groups, patient advocacy, and patient researchers**. I wanted to examine this term further because of its political implications and potential to be used in a disempowering way (i.e. potentially reducing a person with long COVID to their identity as a patient). However, I found it interesting to see that the term was also used to highlight resources for patients, resources created by patients, and other forms of patient agency, situating people with long COVID in broader traditions of patient advocacy.
 
-Of note, the term "**long hauler**" originated within the patient community in early 2020 (Callard, 2021), but the KWIC process suggests that it has been adopted by the news media as a legitimate or commonplace way to refer to people with long COVID. Sometimes, the term is used in the corpus by patients to self-identify, but other times, people with long COVID are referred to as "long haulers" in the article body irrespective of their self-identification. I realized that KWIC can be a useful tool to gain insight into siloed terminology potentially becoming more mainstream.
+Of note, the term "**long hauler**" originated within the patient community in early 2020 (Callard, 2021), but the KWIC process suggests that it has been adopted by the news media as a legitimate or commonplace way to refer to people with long COVID. In some instances, patients use the term to self-identify. In others, articles refer to people with long COVID as "long haulers" generally. I realized that KWIC can be a useful tool to gain insight into how terminology originating in community spaces becomes incorporated into mainstream discourse.
 
-In this corpus, "**disabled**" seems to be used in a primarily descriptive way -- to describe that someone has become disabled by long COVID, or as an identity marker. From immersion in online long COVID spaces, I understand long COVID advocacy as overlapping with disability advocacy, rights and justice movements. At least in corpus, that connection or explicit linking does not seem to be reflected frequently. However, while significantly less frequent, there are some poignant references. For example, one disability rights advocate notes *"**disabled people already understand the bureaucratic challenges long haulers will face and can provide peer support**."*
+In this corpus, "**disabled**" seems to be used in a primarily descriptive way -- to describe that someone has become disabled by long COVID, or as an identity marker. Based on my familiarity with online long COVID spaces, I understand long COVID advocacy as overlapping with disability advocacy, rights and justice movements. However, this connection does not appear to be explicitly reflected very often in the corpus. There are limited examples. For example, one disability rights advocate notes *"**disabled people already understand the bureaucratic challenges long haulers will face and can provide peer support**."*
 
-I was interested to examine the term "**worker**" to see if I could find articles discussing workers disabled by long COVID. In other words, long COVID impacting the workforce. However, the more common context seems to be references to social workers.
+I examined the term "**worker**" to try and find articles discussing the effects of long COVID on the workforce, and particularly its impacts on workers who became disabled by the condition. However, the term appeared more frequently in references to social workers than in discussion of long COVID's broader effects on workers and employment.
 :::
 
 ::: {style="text-align: center; background-color:#D6EAF8;"}
@@ -1023,47 +1101,39 @@ Between 2025 and 2026, the frequency of dictionary matches associated with insti
 These findings suggest that more research is needed on whose knowledge is represented in long COVID news coverage, whose perspectives are solicited by news media organizations, and how different forms of expertise are positioned in relation to one another. For example, are articles only citing one source of expertise or integrating multiple sources? If multiple sources of expertise are cited in an article, is one source positioned as more or less authoritative? If so, how?
 :::
 
-::: {style="text-align: center; background-color:#D6EAF8;"}
+::: {style="text-align: center; background-color:#F0E8FA;"}
 ## Conclusion
 :::
 
 In this project, I explored how long COVID and people with long COVID were represented in news media from 2020 to 2026 using several computational text analysis methods.
 
-
 **Key Findings:**
 
-::: {style="text-align: left; background-color:#F0E8FA"}
+- **Bigrams and sentiment:** Differences in the affective contexts in which individual health experiences, health care provision, and public health are discussed remain relatively consistent over time. Consistently low sentiment scores for terms referring to public health and healthcare institutions may indicate a low level of systemic or institutional trust in pandemic handling.
 
-- **Bigrams and sentiment:** Differences in the affective contexts in which individual health experiences, health care provision, and public health are discussed remain relatively consistent over time. Consistently low sentiment scores for terms referring to public health and healthcare institutions may indicate a low level of trust in governing bodies in their handling of the pandemic.
+- **Institutional trust and sentiment:** Manual validation showed that negative sentiment scores sometimes reflected criticism of the current administration and its public health leadership, particularly the FDA. The analysis also revealed tensions between public health guidance and legislative action, as well as the positive framing of publicly accessible scientific research. These findings highlight the importance of interpreting sentiment scores in context, since negative scores may also result from references to long COVID symptoms in sentences that mention public health institutions.
 
-- **Legitimization of long COVID:** The dependency parsing, and adjective-noun pairing analyses revealed that news media reporting may be contributing to the legitimization of long COVID by describing it as a "chronic condition," differentiating long-term impacts from the "initial infection," and framing long COVID as a "public health" issue that "government bodies" may be responsible for, indicating that its management benefits the general public, not just people with the condition.
+- **Legitimization of long COVID:** The dependency parsing and adjective-noun pairing analyses suggest that news media reporting may contribute to the legitimization of long COVID by characterizing it as a "chronic condition," distinguishing its long-term impacts from the "initial infection," and framing long COVID as a "public health" issue that "government bodies" may be responsible for acting on. This framing positions long COVID as a concern that extends beyond the people directly affected, emphasizing the broader public health benefits of addressing the condition.
 
-- **Media framing:** Dictionary terms associated with the responsibility frame were most frequently identified, followed by human interest and economic consequences
+- **Media framing:** Dictionary terms associated with the responsibility frame were most frequently identified, followed by human interest and economic consequences.
 
-- **Forms of expertise:** Language associated with institutional expertise was much more prominent than language associated with experiential expertise and patient advocacy
+- **Forms of expertise:** Language associated with institutional expertise was much more prominent than language associated with experiential expertise and patient advocacy.
 
 - **Representation of people with long COVID:** The KWIC analysis complicated some of my initial assumptions of the usage of the term "patient," revealing instances where people with long COVID were represented as researchers, advocates, and creators of resources, not just people experiencing the condition. It also provided insight into the use of patient-generated terminology in mainstream news media. While limited in this corpus, there were a few explicit connections to broader disability rights movements.
-:::
 
 **Limitations:**
-
-::: {style="text-align: left; background-color:#F0E8FA"}
 
 There are several limitations to this exploratory analysis. First, the selection of publications and articles may limit the generalizability of the findings. For example, because all news media sources and web-based publications were included in article selection, this study does not account for sources that circulate the most widely, or in some other ways, are more influential for or reflective of public opinion. Second, the dictionaries used to identify media frames and forms of expertise have not been systematically validated, and the presence of a dictionary term does not necessarily always indicate the presence of a particular frame or the recognition of a particular form of expertise. Further manual validation needs to be done.
 
 In future research, I would try to refine my corpus selection criteria, systematically validate my dictionaries or attempt to apply existing frameworks with validated search terms, and pair this analysis with a more in–depth qualitative analysis of how people with long COVID, their experiences, and their contributions to knowledge production are represented in news media.
-:::
 
 **Final Reflections:**
 
-::: {style="text-align: left; background-color:#F0E8FA"}
-
 I see this project as an exploratory analysis that can inform a more systematic examination of long COVID news coverage.
 
-One of my biggest takeaways is that combining computational and qualitative approaches to text analysis can be very useful. Computational analysis methods allowed me to identify broader patterns in the corpus, but the KWIC process acted as a tool for me to contextualize some of these patterns and challenge my initial assumptions.
+One of my biggest takeaways is the value of combining computational and qualitative approaches to text analysis. Computational methods allowed me to identify broader patterns in the corpus, while the KWIC analysis helped me contextualize some of these patterns and challenge some of my initial assumptions.
 
-This process also generated new questions for me about the representation of people with long COVID, particularly their agency, contributions to knowledge production, and depiction and/or recognition of their expertise in mainstream news media.
-:::
+This process also generated new research questions for me about the how people with long COVID are represented in mainstream news media, particularly their agency, contributions to knowledge production, and the visibility and recognition of their expertise.
 
 ::: {style="text-align: center; background-color:#D6EAF8;"}
 ## AI Disclosure
@@ -1078,6 +1148,8 @@ For sentiment analysis over time, I used AI to learn how to display changes in s
 Al-Aly, Z., Davis, H., McCorkell, L., Soares, L., Wulf-Hanson, S., Iwasaki, A., & Topol, E. J. (2024). Long COVID science, research and policy. Nature Medicine, 30(8), 2148–2164. <https://doi.org/10.1038/s41591-024-03173-6>
 
 Callard F, Perego E. How and why patients made Long Covid. Soc Sci Med. 2021 Jan;268:113426. doi: 10.1016/j.socscimed.2020.113426. Epub 2020 Oct 7. PMID: 33199035; PMCID: PMC7539940.
+
+Khemani, S. (2020, May 4). An opportunity to build legitimacy and trust in public institutions in the time of COVID-19 (World Bank Research and Policy Briefs No. 148256). World Bank. https://papers.ssrn.com/sol3/papers.cfm?abstract_id=3602352
 
 Msemburi, W., Karlinsky, A., Knutson, V., Aleshin-Guendel, S., Chatterji, S., & Wakefield, J. (2023). The WHO estimates of excess mortality associated with the COVID-19
 
