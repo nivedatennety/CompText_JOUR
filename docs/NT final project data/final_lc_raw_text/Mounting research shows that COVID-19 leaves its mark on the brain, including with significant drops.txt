@@ -1,0 +1,66 @@
+
+
+
+The Conversation - United States
+February 28, 2024 Wednesday 10:42 PM EST
+
+
+Copyright 2024 The Conversation Media Group Ltd All Rights Reserved
+
+
+Length: 1211 words
+Byline: Ziyad Al-Aly, Chief of Research and Development, VA St. Louis Health Care System. Clinical Epidemiologist, Washington University in St. Louis
+Highlight: Two new high-profile studies add to the increasingly worrisome picture of how even mild cases of COVID-19 can have detrimental effects on brain health.
+Body
+
+
+From the very early days of the pandemic,   that many experience after COVID-19. 
+Brain fog is a colloquial term that describes a state of mental sluggishness or lack of clarity and haziness that makes it difficult to concentrate, remember things and think clearly.
+Fast-forward four years and there is now abundant evidence that being infected with SARS-CoV-2 - the virus that causes COVID-19 - .
+In addition to brain fog, COVID-19 can lead to , including headaches, seizure disorders, strokes, sleep problems, and tingling and paralysis of the nerves, as well as . 
+A large and growing body of evidence amassed throughout the pandemic details the many ways that  on the brain. But the specific pathways by which the virus does so are still being elucidated, and curative treatments are nonexistent.
+Now, two new studies published in the New England Journal of Medicine shed further light on the . 
+I am a , and I have been devoted to studying  since early patient reports about this condition - even before the term "long COVID" was coined. I have testified before the U.S. Senate as  and have  on this topic.
+How COVID-19 leaves its mark on the brain
+Here are some of the most important studies to date documenting how COVID-19 affects brain health: 
+Large epidemiological analyses showed that people who had COVID-19 were at an increased risk of cognitive deficits, such as memory problems.
+Imaging studies done in people before and after their COVID-19 infections show shrinkage of brain volume and altered brain structure after infection.
+A study of people with mild to moderate COVID-19 showed significant prolonged inflammation of the brain and changes that are commensurate with seven years of brain aging.
+Severe COVID-19 that requires hospitalization or intensive care may result in cognitive deficits and other brain damage that are equivalent to 20 years of aging.
+Laboratory experiments in human and mouse brain organoids designed to emulate changes in the human brain showed that SARS-CoV-2 infection triggers the fusion of brain cells. This effectively short-circuits brain electrical activity and compromises function.
+Autopsy studies of people who had severe COVID-19 but died months later from other causes showed that the virus was still present in brain tissue. This provides evidence that contrary to its name, SARS-CoV-2 is not only a respiratory virus, but it can also enter the brain in some individuals. But whether the persistence of the virus in brain tissue is driving some of the brain problems seen in people who have had COVID-19 is not yet clear.
+Studies show that even when the virus is mild and exclusively confined to the lungs, it can still provoke inflammation in the brain and impair brain cells' ability to regenerate.
+COVID-19 can also disrupt the blood brain barrier, the shield that protects the nervous system - which is the control and command center of our bodies - making it "leaky." Studies using imaging to assess the brains of people hospitalized with COVID-19 showed disrupted or leaky blood brain barriers in those who experienced brain fog.
+A large preliminary analysis pooling together data from 11 studies encompassing almost 1 million people with COVID-19 and more than 6 million uninfected individuals showed that COVID-19 increased the risk of development of new-onset dementia in people older than 60 years of age.
+Drops in IQ
+Most recently, a new study published in the New England Journal of Medicine  such as memory, planning and spatial reasoning in nearly 113,000 people who had previously had COVID-19. The researchers found that those who had been infected had significant deficits in memory and executive task performance. 
+This decline was evident among those infected in the early phase of the pandemic and  and  were dominant. These findings show that the risk of cognitive decline did not abate as the pandemic virus evolved from the ancestral strain to omicron.
+In the same study, those who had mild and resolved COVID-19 showed cognitive decline equivalent to a three-point loss of IQ. In comparison, those with unresolved persistent symptoms, such as people with persistent shortness of breath or fatigue, had a six-point loss in IQ. Those who had been admitted to the intensive care unit for COVID-19 had a nine-point loss in IQ. Reinfection with the virus contributed an additional two-point loss in IQ, as compared with no reinfection.
+Generally the average IQ is about 100. An IQ above 130 indicates a highly gifted individual, while an IQ below 70 generally indicates a level of intellectual disability that may require significant societal support.
+To put the finding of the New England Journal of Medicine study into perspective, I estimate that a three-point downward shift in IQ would increase the number of U.S. adults with an IQ less than 70 from 4.7 million to 7.5 million - an increase of 2.8 million adults with a level of cognitive impairment that requires significant societal support.
+Another study in the same issue of the New England Journal of Medicine involved more than 100,000 Norwegians between March 2020 and April 2023. It  at several time points up to 36 months following a positive SARS-CoV-2 test. 
+Parsing the implications
+Taken together, these studies show that COVID-19 poses a serious risk to brain health, even in mild cases, and the effects are now being revealed at the population level. 
+A recent analysis of the  showed that after the start of the COVID-19 pandemic, an  reported having "serious difficulty" remembering, concentrating or making decisions than at any time in the preceding 15 years. Most disconcertingly, this was mostly driven by younger adults between the ages of 18 to 44. 
+Data from the European Union shows a similar trend - in 2022, 15% of people in the EU .
+Looking ahead, it will be critical to identify who is most at risk. A better understanding is also needed of how these trends might affect the educational attainment of children and young adults and the economic productivity of working-age adults. And the extent to which these shifts will influence the epidemiology of dementia and Alzheimer's disease is also not clear. 
+The growing body of research now confirms that COVID-19 should be considered a virus with a significant impact on the brain. The implications are far-reaching, from individuals experiencing cognitive struggles to the potential impact on populations and the economy. 
+Lifting the fog on the true causes behind these cognitive impairments, including brain fog, will require years if not decades of concerted efforts by researchers across the globe. And unfortunately, nearly everyone is a test case in this unprecedented global undertaking.
+Ziyad Al-Aly receives funding from the U.S. Department of Veterans Affairs.
+Classification
+
+
+Language: ENGLISH
+
+Publication-Type: Web Publication
+
+Subject: COVID CORONAVIRUS (97%); COVID-19 CORONAVIRUS (95%); DISEASES & DISORDERS (90%); EPIDEMICS (90%); INFECTIOUS DISEASE (90%); INTELLIGENCE & COGNITION (90%); MEDICINE & HEALTH (90%); BRAIN (89%); CORONAVIRUSES (89%); EPIDEMIOLOGY (89%); PANDEMICS (89%); RESPIRATORY DISORDERS & INJURIES (89%); SARS (89%); AGING (78%); HEADACHES (78%); MEMORY (78%); MEMORY DISORDERS (78%); MENTAL HEALTH (78%); NEUROLOGICAL DISORDERS & INJURIES (78%); RESEARCH REPORTS (78%); SEIZURES (78%); WITNESSES (78%); MENTAL ILLNESS (77%); VIRUSES (77%); TESTIMONY (76%); LEVELS OF CARE (74%); LEGISLATIVE BODIES (73%); SLEEP (73%); US CONGRESS (73%); RODENTS (72%); EXPERT WITNESSES (71%); PARALYSIS (69%); AUTOPSIES (60%)
+
+Industry: EPIDEMIOLOGY (89%); MEDIA & TELECOMMUNICATIONS (73%)
+
+Geographic: UNITED STATES (93%)
+
+Load-Date: February 28, 2024
+
+
+End of Document

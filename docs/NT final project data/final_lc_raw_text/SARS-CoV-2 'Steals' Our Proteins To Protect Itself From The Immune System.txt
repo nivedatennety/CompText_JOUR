@@ -1,0 +1,40 @@
+
+
+
+Eurasia Review
+November 11, 2024 Monday
+
+
+Copyright 2024  Buzz Future LLC Provided by Syndigate Media Inc.  All Rights Reserved
+
+
+Length: 470 words
+Byline: Eurasia Review
+Body
+
+
+Researchers at the Medical University of Vienna and the Medical University of Innsbruck discovered that SARS-CoV-2 hijacks three important host proteins that dampen the activity of the complement system, a key component of early antiviral immunity.
+This significantly impairs viral clearance which may affect the course of both acute COVID-19 infections and post-COVID-19 sequelae. The study was recently published in the journal "Emerging Microbes & Infections".
+An early and effective immune response is crucial for resolving viral infections and preventing post-infectious complications. The complement system, a pivotal element of antiviral immunity, is a cascade of proteins found in the bloodstream and at mucosal sites, such as the respiratory tract. Activated through three different pathways, complement facilitates the clearance of virus particles by directly inducing their destruction (lysis). To prevent bystander damage to host cells, complement is rapidly inactivated by a set of host molecules referred to as complement regulatory proteins.
+The new study led by Anna Ohradanova-Repic and colleagues from the Center for Pathophysiology, Infectiology and Immunology at the Medical University of Vienna in collaboration with the team of Heribert Stoiber from the Institute of Virology at the Medical University of Innsbruck shows that SARS-CoV-2 hijacks three of these regulatory proteins, CD55, CD59 and Factor H, and thereby successfully shields itself from complement-mediated lysis.
+Hijacking host proteins for effective complement resistance
+By propagating SARS-CoV-2 in human cells the researchers discovered that the virus particles acquire the cellular proteins CD55 and CD59. Further experiments showed that SARS-CoV-2 also binds to Factor H, another complement regulatory protein that is primarily found in the bloodstream.
+Confronting the virus particles with active complement revealed that they are partially resistant to complement-mediated lysis. By removing CD55, CD59 and Factor H from the virus surface or inhibiting their biological functions, the researchers could successfully restore complement-mediated clearance of SARS-CoV-2.
+"Through hijacking these three proteins, SARS-CoV-2 can evade all three complement pathways, resulting in reduced or delayed viral clearance by the infected host," Anna Ohradanova-Repic, the leader of the study explains. Because complement is intricately linked with other components of the immune system, this not only affects virus elimination but can also cause significant inflammation, a core feature of both severe COVID-19 and Long COVID. "Uncovering immune evasion mechanisms that allow the virus to linger within the host for longer, deepen our understanding of the acute and long-term impacts of SARS-CoV-2 infection," says first author Laura Gebetsberger.
+Classification
+
+
+Language: ENGLISH
+
+Publication-Type: Web Publication
+
+Journal Code: 1556
+
+Subject: COVID CORONAVIRUS (92%); COVID-19 CORONAVIRUS (91%); DISEASE IMMUNITY (91%); AMINO ACIDS, PEPTIDES & PROTEINS (90%); CORONAVIRUSES (90%); IMMUNOLOGY (90%); INFECTIOUS DISEASE (90%); RESPIRATORY DISORDERS & INJURIES (90%); SARS (90%); RESEARCH REPORTS (89%); COLLEGES & UNIVERSITIES (79%); DISEASES & DISORDERS (79%); VIROLOGY (79%); ANATOMY & PHYSIOLOGY (78%); BIOCHEMISTRY (78%); MICROBIOLOGY (77%); SCIENCE & TECHNOLOGY (76%); WRITERS (71%)
+
+Industry: IMMUNOLOGY (90%); COLLEGES & UNIVERSITIES (79%); VIROLOGY (79%); WRITERS (71%)
+
+Load-Date: November 11, 2024
+
+
+End of Document

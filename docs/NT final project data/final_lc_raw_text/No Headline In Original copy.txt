@@ -1,0 +1,69 @@
+
+
+
+The Columbian (Vancouver, Washington)
+January 3, 2025 Friday
+
+
+Copyright 2025 The Columbian Publishing Co. All Rights Reserved
+Section: NATION; Pg. A1
+Length: 837 words
+Byline: LAURAN NEERGAARD, LAURA UNGAR and MIKE STOBBE Associated Press
+Highlight: Five years after virus first appeared, headway made but questions remain
+Five years ago, a cluster of people in Wuhan, China, fell sick with a virus never before seen in the world.
+The germ didn't have a name, nor did the illness it would cause. It wound up setting off a pandemic that exposed deep inequities in the global health system and reshaped public opinion about how to control deadly emerging viruses.
+Body
+
+
+Five years after virus first appeared, headway made but questions remain
+Five years ago, a cluster of people in Wuhan, China, fell sick with a virus never before seen in the world.
+The germ didn't have a name, nor did the illness it would cause. It wound up setting off a pandemic that exposed deep inequities in the global health system and reshaped public opinion about how to control deadly emerging viruses.
+The virus is still with us, though humanity has built up immunity through vaccinations and infections. It's less deadly than it was in the pandemic's early days and it no longer tops the list of leading causes of death. But the virus is evolving, meaning scientists must track it closely.
+  
+          Where did the SARS-CoV-2 virus come from?
+We don't know. Scientists think the most likely scenario is that it circulated in bats, like many coronaviruses. They think it then infected another species, probably racoon dogs, civet cats or bamboo rats, which in turn infected humans handling or butchering those animals at a market in Wuhan, where the first human cases appeared in late November 2019.
+That's a known pathway for disease transmission and likely triggered the first epidemic of a similar virus, known as SARS. But this theory has not been proven for the virus that causes COVID-19. Wuhan is home to several research labs involved in collecting and studying coronaviruses, fueling debate over whether the virus instead may have leaked from one.
+It's a difficult scientific puzzle to crack in the best of circumstances. The effort has been made even more challenging by political sniping around the virus's origins and by what international researchers say are moves by China to withhold evidence that could help.
+The true origin of the pandemic may not be known for many years - if ever.
+  
+          How many people died
+          ?
+Probably more than 20 million. The World Health Organization has said member countries reported more than 7 million deaths from COVID-19 but the true death toll is estimated to be at least three times higher.
+In the U.S., an average of about 900 people a week have died of COVID-19 over the past year, according to the U.S. Centers for Disease Control and Prevention.
+The coronavirus continues to affect older adults the most. Last winter in the U.S., people age 75 and older accounted for about half the nation's COVID-19 hospitalizations and in-hospital deaths, according to the CDC.
+  
+          What vaccines were made available?
+Scientists and vaccine-makers broke speed records developing COVID-19 vaccines that have saved tens of millions of lives worldwide - and were the critical step to getting life back to normal.
+Less than a year after China identified the virus, health authorities in the U.S. and Britain cleared vaccines made by Pfizer and Moderna. Years of earlier research gave a head start for so-called mRNA vaccines.
+Today, there's also a more traditional vaccine made by Novavax, and some countries have tried additional options. Rollout to poorer countries was slow but the WHO estimates more than 13 billion doses of COVID-19 vaccines have been given globally since 2021.
+The vaccines aren't perfect. They do a good job of preventing severe disease, hospitalization and death, and have proven very safe, with only rare serious side effects. But protection against milder infection begins to wane after a few months.
+Like flu vaccines, COVID-19 shots must be updated regularly to match the ever-evolving virus - contributing to public frustration at the need for repeated vaccinations. Efforts to develop next-generation vaccines are underway.
+  
+          Which variant is dominant now?
+Genetic changes called mutations happen as viruses make copies of themselves. And this virus has proven to be no different.
+Scientists named these variants after Greek letters: alpha, beta, gamma, delta and omicron. Delta, which became dominant in the U.S. in June 2021, raised a lot of concerns because it was twice as likely to lead to hospitalization as the first version of the virus.
+Then in late November 2021, a new variant came on the scene: omicron.
+"It spread very rapidly," dominating within weeks, said Dr. Wesley Long, a pathologist at Houston Methodist in Texas.
+But on average, the WHO said, it caused less severe disease than delta. Scientists believe that may be partly because immunity had been building due to vaccination and infections.
+  
+          What do we know about long COVID?
+Millions of people remain in limbo with a sometimes disabling, often invisible, legacy of the pandemic called long COVID.
+The symptoms that last at least three months, sometimes for years, include fatigue, cognitive trouble known as "brain fog," pain and cardiovascular problems, among others.
+It isn't clear what causes long COVID, which complicates the search for treatments. One important clue: Increasingly researchers are discovering that remnants of the coronavirus can persist in some patients' bodies long after their initial infection, although that can't explain all cases.
+Classification
+
+
+Language: ENGLISH
+
+Publication-Type: Newspaper
+
+Subject: VIRUSES (91%); CORONAVIRUSES (90%); COVID CORONAVIRUS (90%); COVID-19 CORONAVIRUS (90%); DISEASES & DISORDERS (90%); EPIDEMICS (90%); HEALTH EQUITY (90%); INFECTIOUS DISEASE (90%); PANDEMICS (90%); PUBLIC HEALTH (90%); SARS (90%); SCIENCE & TECHNOLOGY (90%); ZOONOTIC DISEASES (90%); DEATH & DYING (89%); EPIDEMIOLOGY (89%); HEALTH DEPARTMENTS (89%); PUBLIC HEALTH ADMINISTRATION (89%); VACCINES (89%); DISEASE AGENTS & VECTORS (78%); DISEASE IMMUNITY (78%); INTERNATIONAL GOVERNMENTAL ORGANIZATIONS (78%); INTERNATIONAL ORGANIZATIONS & BODIES (78%); PREVENTION & WELLNESS (78%); VACCINATION & IMMUNIZATION (78%); VIROLOGY (78%); DEATH RATES (76%); COVID-19 CORONAVIRUS VACCINE (75%); RODENTS (74%); ADULTS (73%); ANIMALS (72%); CATS (70%); US FEDERAL GOVERNMENT (65%); ASSOCIATIONS & ORGANIZATIONS (61%); BIOLOGICS MFG (60%); SENIOR CITIZENS (60%); UNITED NATIONS INSTITUTIONS (50%)
+
+Industry: HEALTH EQUITY (90%); EPIDEMIOLOGY (89%); HEALTH DEPARTMENTS (89%); VACCINES (89%); VACCINATION & IMMUNIZATION (78%); VIROLOGY (78%); COVID-19 CORONAVIRUS VACCINE (75%); DRUG AVAILABILITY (75%); PHARMACEUTICALS INDUSTRY (73%); PUBLISHING (73%); BIOLOGICS MFG (60%)
+
+Geographic: WUHAN, HUBEI, CHINA (94%); WASHINGTON, USA (91%); CENTRAL CHINA (88%); UNITED STATES (95%); CHINA (91%)
+
+Load-Date: February 24, 2025
+
+
+End of Document

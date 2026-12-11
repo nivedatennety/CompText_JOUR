@@ -1,0 +1,54 @@
+
+
+
+Niagara Falls Review (Ontario)
+February 12, 2022 Saturday
+
+
+Copyright 2022 Metroland Media Group Ltd. All Rights Reserved
+Section: BUSINESS - COMMON PAGE; Pg. A11
+Length: 543 words
+Byline: Tara Deschamps The Canadian Press
+Body
+
+
+A Toronto tech institute is using artificial intelligence and social media to track and determine which long COVID symptoms are most prevalent.
+The Vector Institute, an artificial intelligence organization based at the MaRS tech hub in Toronto, has teamed up with telecommunications company Telus Corp., consulting firm Deloitte and diagnostics and pharmaceuticals business Roche Canada to help health care professionals learn more about the symptoms that people with a long-lasting form of COVID experience.
+They built an artificial intelligence framework that used machine learning to locate and process 460,000 Twitter posts from people with long COVID - defined by the Canadian government as people who show symptoms of COVID-19 for weeks or months after their initial recovery.
+The framework parsed through tweets to determine which are first-person accounts about long COVID and then tallied up the symptoms described.
+It found fatigue, pain, brain fog, anxiety and headaches were the most common symptoms and that many with long COVID experienced several symptoms at once.
+Replicating that research without AI would have taken a huge amount of hours worked and staff members, who would have had to manually locate hundreds of thousands of social media posts or people and siphon out those without long-COVID or first-person accounts and count symptoms.
+"AI is very good at taking large sets of large amounts of data to find patterns," said Cameron Schuler, Vector's chief commercialization officer and vice-president of industry innovation. "It's for stuff that is way too big for any human to actually be able to hold this in their brain."
+The framework speeds up the research process around a virus that is quickly evolving and still associated with so many unknowns.
+So far, long COVID isn't well understood. There's no uniform way to diagnose it nor a single treatment to ease or cure it. Information is key to giving patients better outcomes and ensuring hospitals aren't overwhelmed.
+A survey conducted in May 2021 of 1,048 Canadians with long COVID, also known as post-COVID syndrome, found more than 100 symptoms or difficulties with everyday activities.
+About 80 per cent of adults surveyed by Viral Neuro Exploration, COVID Long Haulers Support Group Canada and Neurological Health Charities Canada reported one or more symptoms between four and 12 weeks after they were first infected.
+Sixty per cent reported one or more symptoms in the long term. The symptoms were so severe that about 10 per cent are unable to return to work in the long term.
+Researchers and those behind the technology are hopeful it will quickly contribute to the world's fight against long COVID, but are already imagining ways they can advance the framework even further or apply it to other situations.
+"This is a novel kind of tool," Dr. Angela Cheung, a senior physician scientist at the University Health Network, who is running two large studies on long COVID.
+"I'm not aware of anyone else having done this and so I think it really may be quite useful going forward in health research."
+Researchers also suggest preliminary uses of the framework show it could also help uncover patterns related to symptom frequencies, co-occurrence, and distribution over time.
+The Canadian Press
+Classification
+
+
+Language: ENGLISH
+
+Publication-Type: Newspaper
+
+Journal Code: TNI
+
+Subject: COVID CORONAVIRUS (93%); ARTIFICIAL INTELLIGENCE (90%); SOCIAL MEDIA (90%); ASSOCIATIONS & ORGANIZATIONS (89%); COVID-19 CORONAVIRUS (78%); HEADACHES (78%); INTELLIGENCE SERVICES (78%); HEALTH CARE PROFESSIONALS (77%); SCIENCE & TECHNOLOGY (77%); INFECTIOUS DISEASE (76%); NEUROSCIENCE (76%); POLLS & SURVEYS (74%); MACHINE LEARNING (73%); MEDICAL CHARITIES (71%); PROFESSIONAL WORKERS (71%); VOLUNTARY HEALTH ORGANIZATIONS (68%); EXECUTIVES (64%)
+
+Company:  TELUS CORP (72%);  DELOITTE LLP (58%)
+
+Ticker: TU (72%)
+
+Industry: NAICS517312 WIRELESS TELECOMMUNICATIONS CARRIERS (EXCEPT SATELLITE) (72%); NAICS517311 WIRED TELECOMMUNICATIONS CARRIERS (72%); NAICS541211 OFFICES OF CERTIFIED PUBLIC ACCOUNTANTS (58%); SIC8721 ACCOUNTING, AUDITING, & BOOKKEEPING SERVICES (58%); ARTIFICIAL INTELLIGENCE (90%); MEDIA & TELECOMMUNICATIONS (90%); SOCIAL MEDIA (90%); PHARMACEUTICALS & BIOTECHNOLOGY (79%); CONSULTING SERVICES (77%); HEALTH CARE PROFESSIONALS (77%); PHARMACEUTICALS INDUSTRY (77%); MACHINE LEARNING (73%); TELECOMMUNICATIONS (72%); HEALTH CARE (71%)
+
+Geographic: TORONTO, ON, CANADA (90%); ONTARIO, CANADA (90%); CANADA (95%)
+
+Load-Date: February 12, 2022
+
+
+End of Document

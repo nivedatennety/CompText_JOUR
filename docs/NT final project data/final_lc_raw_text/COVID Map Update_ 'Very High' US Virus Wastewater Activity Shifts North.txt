@@ -1,0 +1,58 @@
+
+
+
+Newsweek.com
+October 7, 2024 Monday 12:35 PM EST
+
+
+Copyright © 2024 Newsweek Inc. All Rights Reserved
+
+
+Length: 475 words
+Byline: Pandora Dewan
+Highlight: New data from the CDC reveals a northward shift in the highest detection levels, with significant variability between different states.
+Body
+
+
+COVID-19 wastewater detection remains "very high" in certain states, and a Newsweek map of new data from the U.S. Centers for Disease Control and Prevention (CDC) reveals a northward shift in the highest levels.
+Average levels across the country have decreased to "moderate," with significant variability between different states.
+As of September 28, the overall viral activity level in wastewater across the country have been demoted from "high" to "moderate," although "very high" levels are still being detected in seven states. A further 18 states have "high" wastewater detection levels, with seven detecting "moderate" levels and 12 classified as "low."
+Five states, including D.C., are now reporting "minimal" detection levels, the lowest classification in the CDC's system.
+After a surge in COVID-19 cases this summer, infection rates seem to be on the decline. As of September 21, positive tests account for only 11.6 percent of all COVID tests (excluding at-home testing) in the U.S., down 1.8 percent from the previous week. However, coronavirus levels do remain high in certain states, especially in the North.
+The map below shows which states have seen the highest detections in wastewater.
+Viral levels in wastewater are a helpful indicator of disease prevalence within a population.
+Recent spikes in COVID-19 cases have been largely driven by a new class of subvariants nicknamed FLiRT after the position of the mutations on the virus' spike proteins, the projections that allow them to enter our cells.
+These proteins are also used as targets by immune systems and vaccinations, so changes in their structure can allow the virus to bypass the body's defenses more easily. However, existing vaccines are likely to provide at least some form of protection against more severe symptoms and long COVID.
+As of September 28, the now dominant subvariant, KP.3.1.1, accounted for more than 59 percent of all U.S. COVID-19 cases over the previous two weeks, according to the , with the FLiRT variants accounting for more than 80 percent of cases in total.
+However, while the U.S. has seen a steady rise in infections over the summer, hospitalizations and deaths have remained relatively low. It appears that the new FLiRT variants, while more infectious, do not generally cause such severe symptoms.
+The symptoms include the following, according to the CDC:
+Fever or chillsCoughShortness of breathFatigueMuscle or body achesHeadacheLoss of taste or smellSore throatRunny noseNausea or vomitingDiarrhea
+More vulnerable individuals may still be at risk of severe illness, so it is important to self-isolate if you receive a positive COVID test.
+Is there a health problem that's worrying you? Do you have a question about COVID-19? Let us know via  We can ask experts for advice, and your story could be featured in Newsweek.
+
+
+Graphic
+
+ 
+COVID wastewater map
+ffikretow / iStock / Getty Images Plus
+COVID wastewater map of the United States.
+Classification
+
+
+Language: ENGLISH
+
+Publication-Type: Web Publication
+
+Subject: COVID CORONAVIRUS (94%); COVID-19 CORONAVIRUS (91%); EPIDEMIOLOGY (91%); DISEASES & DISORDERS (90%); INFECTIOUS DISEASE (90%); PUBLIC HEALTH (90%); PUBLIC HEALTH ADMINISTRATION (90%); US FEDERAL GOVERNMENT (90%); PREVENTION & WELLNESS (89%); CORONAVIRUSES (79%); DISEASE IMMUNITY (79%); HEALTH DEPARTMENTS (79%); MEDICINE & HEALTH (79%); MORBIDITY RATES (79%); SOCIAL DISTANCING (79%); VACCINATION & IMMUNIZATION (79%); VACCINES (79%); VIRUSES (78%); VULNERABLE ADULTS (78%); HOME HEALTH TESTING (73%); Health (%)
+
+Organization: CENTERS FOR DISEASE CONTROL & PREVENTION (84%)
+
+Industry: EPIDEMIOLOGY (91%); HEALTH DEPARTMENTS (79%); MORBIDITY RATES (79%); VACCINATION & IMMUNIZATION (79%); VACCINES (79%); HOME HEALTH TESTING (73%)
+
+Geographic: WASHINGTON DC, USA (79%); UNITED STATES (93%)
+
+Load-Date: October 7, 2024
+
+
+End of Document

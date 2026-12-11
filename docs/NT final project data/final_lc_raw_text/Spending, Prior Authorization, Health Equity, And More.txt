@@ -1,0 +1,51 @@
+
+
+
+Health Affairs
+July 01, 2026
+
+
+Copyright 2026 Health Affairs Publishing, LLC., All Rights Reserved
+
+
+Section: Pg. 721 - 721; Vol. 45; No. 7; ISSN: 0278-2715 1544-5208 2694-233X
+Length: 811 words
+Byline: Donald E. Metz, and 1The Editorial Staff 2
+Body
+
+
+This issue of Health Affairs includes articles on health care spending, nonprofit hospitals’ investment portfolios, prior authorization in Medicare Advantage, and health equity. We also present articles in our sponsored series Eye On The IRA, Age-Friendly Health, and The Practice Of Medicine, supported, respectively, by the National Pharmaceutical Council, the John A. Hartford Foundation, and the Physicians Foundation.
+Health Spending
+Jacqueline Fiore and coauthors from the Centers for Medicare and Medicaid Services present the annual national health expenditure projections. They project expenditures of $9 trillion by 2034, by which time national health spending will have reached 20.6 percent of US gross domestic product.
+Betsy Cliff and Giacomo Meille dissect real per capita spending trends by income quintiles during 2005–23. They report that the highest levels and most rapid growth rates were seen in the highest income quintile, which reached $9,804 per person in 2023 on adjusted growth of 1.8 percent per year. In contrast, Americans in the lowest quintile spent $6,929 per capita in 2023 with no adjusted growth over the period.
+Nonprofit Hospitals’ Investments
+Cal Chengqi Fang and Joseph Dov Bruch present trends in the investment holdings of nonprofit hospitals. By 2023, the value of these holdings was just under $300 billion, representing total inflation-adjusted growth of 57 percent since 2010. Although most of this value was in publicly traded securities, the authors also report an increase in the share of hospital holdings in “alternative investments,” such as private equity or hedge funds. As the authors note, these investments “often have limited liquidity, less regulatory oversight, and less transparency than publicly traded securities.” The authors conclude that nonprofit hospitals’ growing dependency on complex and volatile investments is worthy of the attention of policy makers, regulators, and hospital leaders.
+Prior Authorization
+Jeffrey Marr and coauthors document differences in exposure to prior authorization in the Medicare Advantage program in 2021. They find that prior authorization rates varied by geography and plan characteristics and that Hispanic, Asian, Black or African American, and dual-eligible beneficiaries disproportionately faced higher levels of prior authorization. They also note that contracts with high prior authorization rates had higher disenrollment rates, suggesting that reducing prior authorization could improve beneficiary retention in Medicare Advantage plans.
+Health Equity
+Using national, county-level data, Maitreyi Sahu and coauthors examine the relationship between ten-minute access to community pharmacies and medication use, stratified by race and ethnicity. They find that a 1 percent increase in ten-minute access is associated with 0.7 percent higher use of medications and a 0.52 percent decrease in their measure of racial and ethnic disparities in medication use.
+Zachary Butzin-Dozier and coauthors assess the dynamics of race and ethnicity and long COVID diagnosis. Under standardized symptom presence and health care monitoring, the authors find that diagnosis of long COVID is statistically lower for Black patients than it is for White patients; other racial and ethnic groups show no differences relative to White patients. The authors conclude that their findings suggest the presence of a long COVID diagnostic bias for Black patients, highlighting the need for objective diagnostic criteria.
+Clinical algorithms play an important role in patient care, and the inputs can affect a wide range of clinical decisions and conclusions. Seetha Davis and coauthors examine whether, how, and why such algorithms use gender/sex variables as inputs. Their analysis identifies deficits in many of these tools, raising concerns about the clarity, specificity, and accuracy of inputs; alignment with clinical goals; and justification for, use of evidence in, and regular reevaluation of the inclusion of such inputs.
+Other Topics
+In Eye On The IRA, Paul Kim and Colleen Carey look at Inflation Reduction Act reforms to Medicare Part D reinsurance. In Age-Friendly Health, Vicki Freedman and coauthors explore trends in older adults’ care needs, and Brystana Kaufman and coauthors look at rates of hospice and palliative care providers by state. In The Practice Of Medicine, Darshali Vyas and coauthors discuss trends in physician trainees with J-1 visas, and Monica O’Reilly-Jacob and coauthors present health workforce projections for physicians, nurse practitioners, and physician associates.
+Arthur Robin Williams and coauthors report on trends in the uptake of long-acting injectable buprenorphine after Food and Drug Administration approvals. Narrative Matters features an essay by Isabela Wen-Chi Chang, a medical resident who was targeted by anti-Asian email harassment.
+Link to PDF
+Classification
+
+
+Language: ENGLISH
+
+Publication-Type: Web Publication
+
+Subject:  HEALTH CARE COSTS (91%);  HOSPITALS (91%);  EDITORIALS & OPINIONS (91%);  HEALTH EQUITY (91%);  HEALTH CARE POLICY (90%);  TRENDS (90%);  NONPROFIT ORGANIZATIONS (90%);  WRITERS (89%);  HEALTH CARE REGULATION & POLICY (89%);  RACE & ETHNICITY (89%);  MEDICARE (89%);  PHARMACEUTICALS & BIOTECHNOLOGY (89%);  SECURITIES & OTHER INVESTMENTS (89%);  ETHNICITY (84%);  HEALTH DEPARTMENTS (78%);  ALTERNATIVE INVESTMENTS (78%);  REGULATORY ACTIONS (78%);  PHYSICIANS & SURGEONS (78%);  SECURITIES TRADING (78%);  PUBLIC POLICY (78%);  HEALTH INSURANCE (78%);  EQUITIES (78%);  GROSS DOMESTIC PRODUCT (77%);  ECONOMIC NEWS (77%);  AFRICAN AMERICANS (75%);  INCOME DISTRIBUTION (74%);  PRIVATE EQUITY (73%);  COVID CORONAVIRUS (73%);  INFLATION (73%);  PHARMACEUTICALS ASSOCIATIONS (72%);  PHARMACIES (72%);  UPPER INCOME PERSONS (69%);  HEDGE FUNDS (64%);  PHARMACIES & DRUG STORES (60%);  MEDICAID (58%);  RETAIL PHARMACEUTICALS (50%); SECURITIES & OTHER INVESTMENTS (89%); EQUITIES (78%); PHYSICIANS & SURGEONS (78%); MEDICAID (58%); SECURITIES TRADING (78%); LONG COVID (60%); INFLATION (73%); MEDICARE (89%); WRITERS (89%); NONPROFIT ORGANIZATIONS (90%); COVID CORONAVIRUS (78%); HEALTH EQUITY (92%); HEALTH CARE REGULATION & POLICY (89%); INCOME DISTRIBUTION (74%); HEALTH CARE COSTS (91%); HEDGE FUNDS (64%); HEALTH DEPARTMENTS (78%); ALTERNATIVE INVESTMENTS (78%); REGULATORY ACTIONS (78%); GROSS DOMESTIC PRODUCT (77%); RACE & ETHNICITY (89%); ECONOMIC NEWS (70%); PUBLIC POLICY (78%); AFRICAN AMERICANS (75%); HEALTH CARE POLICY (90%); PRIVATE EQUITY (73%); PHARMACEUTICALS ASSOCIATIONS (72%); UPPER INCOME PERSONS (69%); TRENDS (90%)
+
+Organization: NATIONAL PHARMACEUTICAL COUNCIL (58%); CENTERS FOR MEDICARE & MEDICAID SERVICES (57%)
+
+Industry: SECURITIES & OTHER INVESTMENTS (89%); EQUITIES (78%); PHYSICIANS & SURGEONS (78%); RETAIL PHARMACEUTICALS (50%); MEDICAID (58%); SECURITIES TRADING (78%); HEALTH INSURANCE (78%); MEDICARE (89%); WRITERS (89%); PHARMACIES & DRUG STORES (60%); HEALTH EQUITY (92%); HEALTH CARE REGULATION & POLICY (89%); PHARMACIES (72%); PHARMACEUTICALS & BIOTECHNOLOGY (89%); HEALTH CARE COSTS (91%); HEDGE FUNDS (64%); HEALTH DEPARTMENTS (78%); ALTERNATIVE INVESTMENTS (78%); HEALTH CARE POLICY (90%); PRIVATE EQUITY (73%); PHARMACEUTICALS ASSOCIATIONS (72%); HOSPITALS (91%)
+
+Geographic:  UNITED STATES (94%); UNITED STATES (94%)
+
+Load-Date: July 29, 2026
+
+
+End of Document

@@ -1,0 +1,48 @@
+
+
+
+Tribune-Review (Greensburg, PA)
+February 25, 2023 Saturday
+
+
+Copyright 2023 Tribune Review Publishing Company All Rights Reserved
+Length: 748 words
+Byline: Bloomberg News
+Body
+
+
+Millions of workers are still missing from the U.S. labor force three years after covid-19 surfaced, and economists are scratching their heads as to how big the gap actually is and where all these people went. 
+One estimate found at least 2.1 million who retired earlier than expected. Another calculated a shortfall of 2 million immigrants at the height of the pandemic. Other research pointed to 1 million or more out of work because of long covid. 
+There's not even an agreement on the overall size of the hole -- how many more Americans would be working in 2023 had it not been for the pandemic. That's a problem because officials at the Federal Reserve need to know if Americans are temporarily or permanently out of the labor force so they can set monetary policy, said Anna Wong, chief U.S. economist at Bloomberg Economics. 
+"It's a very confusing picture," Wong said. "We don't even have good facts to work with." 
+With the jobless rate at a 53-year low and more employees on payrolls now than there were before the pandemic, how can workers truly be missing? 
+The labor force is the sum of employed and unemployed people, and some researchers point to an estimate made by Fed economists of how big it should be based on population trends. Assuming people kept working at pre-pandemic rates, they projected a labor force of 168 million by the end of 2022. In reality, the figure was around 165 million, arriving at a shortfall of about 3 million. 
+Things got even muddier this month when the Labor Department revised its December count of nonfarm payrolls by more than 800,000 additional workers. So that 3 million-person hole in the labor force actually might be a third smaller, Wong said. 
+What gives? Economists acknowledge that data about what motivates workers to drop out is hard to come by, and that trends underpinning their research, like a drop in immigration, have changed over the pandemic's course. Finally, some workers might be counted more than once, like baby boomers who retired because of long covid. 
+The labor-force participation rate -- the share of the population that is working or looking for work -- stands at 62.4%, stubbornly below its pre-covid level of 63.3%. Had the average rate preceding the pandemic held, the labor force would have had 1.1 million more people in 2022, according to an outlook published by the Congressional Budget Office this month. 
+Several economists, though, have competing theories about how many missing workers there are and where they went. 
+Didem Tuzemen, a senior economist at the Kansas City Fed, calculated in a report in October there would be 2.4 million more people in the labor force had participation rates not slipped during the pandemic. Most of the missing workers are older Americans, she noted. 
+While many older workers initially left the pandemic workforce out of health concerns, others chose to hang up their hats for good. Fed Chair Jerome Powell has cited research by the central bank's economists that shows "excess retirements" account for more than 2 million of the missing workers, but that hasn't been updated per the Labor Department's revision. 
+Harvard University economist Raj Chetty and his colleagues tracked another category of missing workers in a recent paper: low-wage service workers who were displaced from their jobs early in the pandemic and never came back. That's illustrated best by payrolls in sectors like leisure and hospitality and restaurants that still lag their pre-covid levels. 
+The researchers zeroed in on affluent areas in big cities such as New York where office staff stopped getting haircuts and eating out because they were working from home. Those neighborhoods are the most likely to still be missing low-income workers today. 
+Elsewhere, University of California, Davis economists found that immigration slowed to a trickle during lockdowns. This led to 2 million fewer working-age immigrants in the U.S. by 2021 than if the historic trend had continued. While that could have made up a big chunk of missing workers at the height of the pandemic, immigration has since picked up and likely plays a smaller role in America's worker shortage today, Davis professor Giovanni Peri said. 
+"I don't have my boxing gloves on, and I won't say that anyone is wrong," said Michael Stepner, an assistant economics professor at the University of Toronto who co-wrote the paper with Chetty. "We all want a simple one-line explanation. But I think this is a puzzle that has many pieces." 
+Classification
+
+
+Language: ENGLISH
+
+Publication-Type: Newspaper
+
+Subject: LABOR FORCE (92%); ECONOMICS (91%); COVID CORONAVIRUS (90%); COVID-19 CORONAVIRUS (90%); ECONOMIC NEWS (90%); ECONOMY & ECONOMIC INDICATORS (90%); NEGATIVE EMPLOYMENT NEWS (90%); UNEMPLOYMENT RATES (90%); TRENDS (89%); US FEDERAL GOVERNMENT (89%); AGREEMENTS (78%); INFECTIOUS DISEASE (78%); LABOR SECTOR PERFORMANCE (78%); NON FARM PAYROLLS (78%); UNEMPLOYED PERSONS (78%); POPULATION ESTIMATES & PROJECTIONS (77%); PUBLIC POLICY (74%); LABOR DEPARTMENTS (73%); IMMIGRATION (71%); MONETARY POLICY (69%); ECONOMIC POLICY (68%); BABY BOOMERS (65%)
+
+Company:  FEDERAL RESERVE BANK OF KANSAS CITY (50%)
+
+Industry: NAICS521110 MONETARY AUTHORITIES - CENTRAL BANK (50%); SIC6011 FEDERAL RESERVE BANKS (50%); BUDGETS (79%); PUBLISHING (78%); BANKING & FINANCE (69%); MONETARY POLICY (69%)
+
+Geographic: UNITED STATES (93%)
+
+Load-Date: February 27, 2023
+
+
+End of Document

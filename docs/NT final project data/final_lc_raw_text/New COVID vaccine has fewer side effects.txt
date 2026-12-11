@@ -1,0 +1,63 @@
+
+
+
+The San Francisco Chronicle (California)
+December 10, 2023 Sunday
+MN Edition
+
+
+Copyright 2023 San Francisco Chronicle All Rights Reserved
+
+
+Section: A; Pg. A009
+Length: 1114 words
+Byline: Amy Waxmen
+Highlight: 1) PHOTO: The Novavax shot, which is based on proteins rather than mRNA, is as effective as the COVID vaccines from Moderna and Pfizer but with fewer side effects. (Serum Institute of India for Novavax/Associated Press)
+Body
+
+
+Erin Kissane, a co-founder of the COVID Tracking Project, rolled up her sleeve for the Novavax COVID-19 vaccine in mid-October soon after it was finally recommended in the United States. Like many people with autoimmune diseases, she wants to protect herself from a potentially devastating COVID infection. 
+Kissane's autoimmune arthritis seems to make her susceptible to unusual vaccine side effects. After getting an mRNA booster last year, her joints ached so painfully that her doctor prescribed steroids to dampen the inflammation. She still considers the mRNA vaccines "miraculous," knowing COVID could be far worse than temporary aches. 
+Nonetheless, when the pain subsided, she pored through studies on Novavax's shot, a vaccine that is based on proteins rather than mRNA and has been used since early 2022 in other countries. Data from the United Kingdom found that people more frequently reported temporary reactions -- like low fevers, fatigue, and pain -- as their immune system ramped up in the days following booster vaccination with Moderna's mRNA vaccine versus the one by Pfizer. And those boosted with Novavax's had fewer complaints than either of those. That finding was corroborated in an analysis of international data published last year. 
+Such studies have driven people with long COVID and chronic fatigue syndrome (also known as myalgic encephalomyelitis, or ME/CFS) to seek out Novavax, too, since the FDA and the Centers for Disease Control and Prevention green-lighted Novavax's vaccine -- updated to protect against recent omicron coronavirus variants -- about three weeks after recommending updated mRNA vaccines in September. 
+Waiting paid off for Kissane, whose arm was briefly sore. "It was a dramatically different experience for me," she said. "I hope that plays out for others." 
+Another group who waited on Novavax are biologists who geek out over its technology. When asked why he opted for Novavax, Florian Krammer, a virologist at the Icahn School of Medicine at Mount Sinai, replied on X, formerly known as Twitter: "Because I am (a) vaccine nerd, I like insect cell produced vaccines." 
+Whereas mRNA vaccines direct the body to produce spike proteins from the coronavirus SARS-CoV-2, which then train a person's immune system to recognize and fight the virus, Novavax simply injects the proteins. These proteins are grown within moth cells in a laboratory, while other protein-based shots use cells from mammals. And Novavax has said that a special ingredient derived from the bark of Chilean soapbark trees enhances the vaccine's power. 
+Research suggests that the Novavax vaccine is about as safe and effective as the mRNA shots. Its main disadvantage is arriving late to the scene. Vaccine uptake has plummeted since the first shots became widely available in 2021. Nearly 70% of people got the primary vaccines, compared with fewer than 20% opting for the mRNA COVID boosters released last year. Numbers have dwindled further: As of Oct. 17, only 5% of people in the United States had gotten the latest COVID vaccines, according to the Department of Health and Human Services. 
+Daniel Park, an epidemiologist at George Washington University, said low rates might improve if people who felt lousy after their last mRNA shots gave Novavax a try. It protects against severe illness, but researchers struggle to specify just how effective this and other vaccines are because studies have gotten tricky to conduct: New coronavirus variants continuously emerge, and people have fluctuating levels of immunity from previous vaccines and infections. 
+Still, a recent study in Italy suggests that Novavax is comparable to mRNA vaccines. It remained more than 50% effective at preventing symptomatic COVID four months after vaccination. Some data suggests that mixing and matching different types of vaccines confers stronger protection -- although other studies have found no benefit. 
+Given all this, Park held out for the Novavax vaccine on account of its potentially milder side effects. "Between a demanding full-time job and two young kids at home, I wanted to stay operational," he said. His arm was sore, but he didn't have the 24-hour malaise accompanying his last mRNA shot. 
+Most people don't strike a fever after mRNA shots. Even when they do, it is brief and therefore far less detrimental than many cases of COVID. In fact, most reactions are so minor that they're hard to interpret. During clinical trials on mRNA vaccines, for example, up to a third of people in the placebo group reported fatigue and headaches after injection. 
+People with ME/CFS and long COVID -- a potentially debilitating condition that persists months after a COVID infection -- have responded to COVID vaccinations in a wide variety of ways. Most participants with long COVID in an 83-person Canadian study said their levels of fatigue, concentration, and shortness of breath improved following vaccination. Inflammatory proteins that have been linked to long COVID dropped as well. 
+However, larger studies have yet to corroborate the hopeful finding. Jennifer Curtin, a doctor who co-founded a telehealth clinic focused on long COVID and ME/CFS, called RTHM, said vaccines seem to temporarily aggravate some patients' conditions. To learn how Novavax compares, she posted polls on X in late October asking if people with long COVID or ME/CFS felt that their symptoms worsened, improved, or stayed the same after Novavax. Most replied: unchanged. 
+"It's not scientific, but we need to figure it out since these folks don't want to get COVID," Curtin said. "My patients are all wondering about what vaccine to get right now." 
+Adding to the uncertainty, the rollout of Novavax and mRNA vaccines has been bumpy as pharmacies struggle to predict demand and insurance companies figure out how to reimburse providers for the shots. 
+Unlike previous vaccine offerings, these options are no longer fully covered by the federal government. 
+A testament to this season's struggle to get vaccinated is that at least one do-gooder has created an online tool to find open appointments for Novavax. 
+Buoyed by anecdotes of relief from others with long COVID, Hayley Brown, a researcher at the Center for Economic and Policy Research who has the condition, opted for Novavax recently. Unfortunately, her symptoms have flared. She said a temporary discomfort will still be preferable to risking another infection. "As someone with long COVID," she said, "the idea of getting COVID again is terrifying." 
+Any Waxmen writes for California Healthline, a part of KFF News (formerly known as Kaiser Health News), an independent national newsroom that produces in-depth journalism about health issues.
+Classification
+
+
+Language: ENGLISH US
+
+Publication-Type: Newspaper
+
+Journal Code: ART,SFC,ART_US,ART_ZZ,ART_Z,ART_WOW0808,ART_COVER0912,ART_PRICEPOINT0919_1695-_1_1_S848B1GC.SGM,ART_HOMEGUIDE0919_244-15_1_1_S848B27U.SGM,ART_PRICEPOINT,ART_PRICEPOINT333,ART_PRICEPOINT1031_195-7_1_1_KI4B4UR8.SGM,San Francisco,San Francisco Chronicle
+
+Subject: COVID CORONAVIRUS (96%); VACCINES (96%); CHRONIC FATIGUE SYNDROME (90%); COVID-19 CORONAVIRUS (90%); DISEASES & DISORDERS (90%); IMMUNE SYSTEM DISORDERS (90%); INFECTIOUS DISEASE (90%); MUSCULOSKELETAL DISORDERS & INJURIES (90%); CORONAVIRUSES (89%); DISEASE IMMUNITY (89%); VIRUSES (89%); DRUG SAFETY (78%); MICROBIOLOGY (78%); PREVENTION & WELLNESS (78%); PUBLIC HEALTH (78%); PUBLIC HEALTH ADMINISTRATION (78%); VACCINATION & IMMUNIZATION (78%); VIROLOGY (78%); ZOONOTIC DISEASES (78%); ARTHRITIS (77%); AUTOIMMUNE DISORDERS (77%); CHRONIC DISEASES (77%); INFLAMMATORY DISEASES (77%); SARS (77%); BIOLOGY (74%); HEALTH DEPARTMENTS (73%); MAMMALS (72%); NEUROLOGICAL DISORDERS & INJURIES (72%); INSECTS & ARACHNIDS (66%)
+
+Company:  PFIZER INC (90%)
+
+Organization: FOOD & DRUG ADMINISTRATION (54%); CENTERS FOR DISEASE CONTROL & PREVENTION (54%)
+
+Ticker: PFZ (LSE) (90%); PFE (NYSE) (90%)
+
+Industry: NAICS325414 BIOLOGICAL PRODUCT (EXCEPT DIAGNOSTIC) MANUFACTURING (90%); NAICS325412 PHARMACEUTICAL PREPARATION MANUFACTURING (90%); NAICS325411 MEDICINAL & BOTANICAL MANUFACTURING (90%); SIC2836 BIOLOGICAL PRODUCTS, EXCEPT DIAGNOSTIC SUBSTANCES (90%); SIC2834 PHARMACEUTICAL PREPARATIONS (90%); SIC2833 MEDICINAL CHEMICALS & BOTANICAL PRODUCTS (90%); VACCINES (96%); MRNA DRUGS (90%); PHARMACEUTICALS INDUSTRY (90%); PROTEIN BASED DRUGS (90%); DRUG SAFETY (78%); PRESCRIPTION DRUGS (78%); VACCINATION & IMMUNIZATION (78%); VIROLOGY (78%); PRESS AGENCY RELEASES (77%); STEROIDS (75%); HEALTH DEPARTMENTS (73%)
+
+Geographic: CALIFORNIA, USA (88%); UNITED KINGDOM (73%); UNITED STATES (73%)
+
+Load-Date: December 11, 2023
+
+
+End of Document

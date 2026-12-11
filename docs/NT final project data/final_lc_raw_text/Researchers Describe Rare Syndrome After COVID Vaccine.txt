@@ -1,0 +1,54 @@
+
+
+
+MedPage Today
+February 20, 2025 Thursday 5:11 PM UTC
+
+
+Copyright 2025 MedPage Today, LLC., a Ziff Davis company.  All Rights Reserved
+
+
+Length: 807 words
+Body
+
+
+A small study identified potential immunologic patterns associated with post-vaccination syndrome, a very rare condition with neurologic symptoms that occurs in some people following a COVID-19 vaccine.
+Immune cell populations of people with post-vaccination syndrome had lower levels of effector CD4 T cells and higher levels of CD8 T cells that secrete tumor necrosis factor (TNF) compared with healthy controls, reported Akiko Iwasaki, PhD, of Yale University School of Medicine in New Haven, Connecticut, and co-authors in a preprint posted on . The paper has not been peer-reviewed.
+Post-vaccination syndrome patients had lower levels of antibodies against the SARS-CoV-2 spike protein versus healthy controls, likely because they stopped getting more vaccine doses, the researchers said. Evidence of recent Epstein-Barr virus (EBV) reactivation was seen more frequently in people with post-vaccination syndrome than in vaccinated people without the condition.
+A subset of post-vaccination syndrome patients also had higher levels of circulating spike protein in their blood. Detectable levels of the S1 subunit of the spike protein were seen in plasma up to 709 days after the most recent known exposure.
+Finding the spike protein in circulation at such a late time point was surprising, Iwasaki said.
+"There is very little known about the biology of post-vaccination syndrome," Iwasaki told MedPage Today. "We do not know how spike protein is present at such a long time from vaccination. We also do not know whether the spike protein is leading to illness in people."
+"Other studies have found that spike protein alone can induce fibrin clots and induce neuroinflammation," she added. "We need to study this in larger patient groups and use multiple approaches to validate our findings."
+Persistent  has been associated with long COVID, as has . Like long COVID patients, people with post-vaccination syndrome often experience exercise intolerance or have . A  reported that S1 spike expression on monocytes was elevated in people with post-vaccination syndrome who had long COVID-like symptoms.
+"Post-vaccination syndrome and long COVID have many overlapping symptoms, but there are some distinct ones," Iwasaki noted. "This possible overlap could be mediated by common pathological drivers such as spike protein or EBV reactivation."
+The immune findings came from an analysis of 42 people with post-vaccination syndrome (29 females and 13 males, all with no pre-existing comorbidities) and 22 controls who did not have post-vaccination syndrome after receiving a COVID vaccine (11 females and 11 males) from the  study. All blood samples were collected between December 2022 and November 2023.
+The median age of participants was 42.5 years. The most frequent symptoms reported by those with post-vaccination syndrome were excessive fatigue (85%), tingling and numbness (80%), exercise intolerance (80%), brain fog (77.5%), difficulty concentrating or focusing (72.5%), trouble falling or staying asleep (70%), neuropathy (70%), muscle aches (70%), anxiety (65%), tinnitus (60%), and burning sensations (57.5%).
+The study is limited by its small sample size and the fact that post-vaccination syndrome is "a very, very heterogeneous" disorder, noted Gregory Poland, MD, president of the Atria Health and Research Institute in New York City and emeritus editor-in-chief of the Vaccine journal.
+"Despite these limitations, the researchers found interesting data that need further study, particularly in the arena of hyper-innate immune system activation and its consequences, persistent S1 protein circulating, and immune cell subset perturbations," Poland told MedPage Today.
+"My clinical impression is that post-vaccination syndrome is real," he observed. "Collectively, my impression is that this adds to the growing body of literature and clinical experience suggesting that in rare cases, mRNA-based COVID vaccines can induce immune, autoimmune, viral reactivation, and other perturbations in susceptible individuals."
+Much larger studies of very carefully defined and phenotyped individuals are needed to be sure of that statement, Poland said. "But these investigators are approaching it correctly and pointing the way," he noted. "After confirming these results, the next steps are to reverse-engineer vaccines to prevent this and to develop therapeutic approaches to reverse what has happened to these patients."
+This study was funded in part by the Howard Hughes Medical Institute Collaborative COVID-19 Initiative.
+Iwasaki reported relationships with RIGImmune, Xanadu Bio, PanV, Roche Holding, and Genentech.
+Co-authors reported relationships with government agencies and industry.
+Poland reported that he has provided advice to every major vaccine manufacturer.
+Classification
+
+
+Language: ENGLISH
+
+Publication-Type: Web Publication
+
+Journal Code: 674728979
+
+Subject:  VACCINES (93%);  COVID CORONAVIRUS (92%);  COVID-19 CORONAVIRUS VACCINE (91%);  VACCINATION & IMMUNIZATION (90%);  ORPHAN & RARE DISEASES (90%);  IMMUNOLOGIC FACTORS (90%);  AMINO ACIDS  PEPTIDES & PROTEINS (90%);  INFECTIOUS DISEASE (90%);  IMMUNE SYSTEM DISORDERS (90%);  COVID-19 CORONAVIRUS (90%);  LONG COVID (89%);  NEUROLOGICAL DISORDERS & INJURIES (89%);  HERPES VIRUSES (89%);  TUMORS (78%);  RESEARCH REPORTS (78%);  DISEASES & DISORDERS (78%);  BIOLOGY (77%);  GRADUATE & PROFESSIONAL SCHOOLS (76%);  CORONAVIRUSES (76%);  BIOLOGICAL FACTORS (76%);  VIRUSES (73%); RESEARCH REPORTS (78%); NEUROLOGICAL DISORDERS & INJURIES (78%); BIOLOGY (77%); COVID-19 CORONAVIRUS (91%); COVID-19 CORONAVIRUS VACCINE (91%); TUMORS (78%); HERPES VIRUSES (89%); GRADUATE & PROFESSIONAL SCHOOLS (76%); VIRUSES (73%); VACCINATION & IMMUNIZATION (90%); LONG COVID (89%); CORONAVIRUSES (76%); ORPHAN & RARE DISEASES (90%); INFECTIOUS DISEASE (90%); AMINO ACIDS, PEPTIDES & PROTEINS (90%); VACCINES (95%); DISEASES & DISORDERS (78%); COVID CORONAVIRUS (99%); IMMUNE SYSTEM DISORDERS (90%)
+
+Organization: YALE UNIVERSITY (57%)
+
+Industry: COVID-19 CORONAVIRUS VACCINE (91%); GRADUATE & PROFESSIONAL SCHOOLS (76%); VACCINATION & IMMUNIZATION (90%); BIOLOGICAL FACTORS (76%); VACCINES (95%); IMMUNOLOGIC FACTORS (91%)
+
+Geographic:  NEW HAVEN, CT, USA (57%); NEW HAVEN, CT, USA (57%);  CONNECTICUT, USA (57%); CONNECTICUT, USA (57%);  UNITED STATES (57%)
+
+Load-Date: October 5, 2026
+
+
+End of Document

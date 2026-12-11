@@ -1,0 +1,60 @@
+
+
+
+Benzinga.com
+December 17, 2025 Wednesday 2:26 PM EST
+
+
+Copyright 2025 Benzinga  All Rights Reserved
+Section: PHARMA INDUSTRY NEWS
+Length: 523 words
+Byline: Vandana Singh
+Body
+
+
+Traws Pharma Inc. (NASDAQ:TRAW) on Wednesday shared interim data from an ongoing randomized, open-label Phase 2 with ratutrelvir, an investigational oral, ritonavir-free Mpro/3CL protease inhibitor.
+The data demonstrated a differentiated clinical profile in a pre-specified interim analysis in patients with mild-to-moderate COVID-19.
+The study was designed as an active-controlled comparator trial versus Pfizer Inc.'s (NYSE:PFE) Paxlovid (nirmatrelvir/ritonavir) and evaluated patient-reported symptom outcomes, safety, and real-world usability.
+Also Read: FDA Weighs Black Box Warning For COVID Vaccines, Experts Push Back
+A separate treatment arm included patients ineligible for ritonavir-boosted regimens due to contraindications or clinically significant drug-drug interactions.
+To date, 37 patients have been included in the interim analysis, with 25 patients treated with ratutrelvir and 12 patients treated with Paxlovid.
+Patients in the ratutrelvir arm received ratutrelvir 600 mg orally once daily for 10 days, while patients in the comparator arm received Paxlovid administered as nirmatrelvir 300 mg plus ritonavir 100 mg twice daily for 5 days, consistent with approved prescribing information.
+Efficacy in Broad COVID-19-Infected Population
+Across the interim analysis, ratutrelvir-treated patients demonstrated time-to-sustained symptom alleviation and resolution that was numerically comparable to Paxlovid-treated patients.
+Sustained alleviation was defined as self-reported alleviation of all COVID-19 symptoms for four consecutive days.
+At the time of analysis, not all patients had completed the full 28-day observation period, and no formal statistical comparisons were performed; findings are descriptive and non-inferential.
+No COVID-19 symptom or virologic rebound events have been observed to date in ratutrelvir-treated patients.
+One rebound event was observed in the Paxlovid comparator arm (1 of 12 patients; 8.3%), occurring shortly after completion of the standard 5-day dosing regimen.
+Six patients (16.2% of the interim population; 24% of the ratutrelvir cohort) treated with ratutrelvir were ineligible for Paxlovid due to contraindications or drug-drug interaction risk.
+These patients demonstrated patient-reported symptom improvement dynamics consistent with those observed in the broader ratutrelvir-treated cohort.
+Ratutrelvir was well tolerated in the interim analysis, with fewer reported adverse events compared with the Paxlovid-treated cohort.
+"The combination of early and sustained symptom improvement, extended dosing duration, absence of viral rebound observed to date, and favorable tolerability supports the strategic hypothesis that ratutrelvir may have utility in reducing post-acute sequelae of SARS-CoV-2 infection (Long COVID)", commented Robert Redfield, Chief Medical Officer, Traws Pharma.
+Price Action: TRAW stock is down 2.27% at $2.15 during the premarket session at the last check on Wednesday.
+Read Next:
+Japan's Rapidus Moves To Break Taiwan Semiconductor's Grip With Cheaper AI Chips
+Photo via Shutterstock © 2025 Benzinga.com. Benzinga does not provide investment advice. All rights reserved.
+Classification
+
+
+Language: ENGLISH
+
+Publication-Type: Web Publication
+
+Journal Code: 671423362
+
+Subject:  COVID CORONAVIRUS (92%);  COVID DRUGS (91%);  PHARMACEUTICALS INDUSTRY (91%);  MEDICAL RESEARCH (90%);  DRUG INTERACTIONS & SIDE EFFECTS (90%);  INFECTIOUS DISEASE (90%);  ANTIVIRALS (90%);  FINANCIAL MARKET UPDATES (90%);  PHARMACEUTICALS & BIOTECHNOLOGY (90%);  COVID-19 CORONAVIRUS (90%);  STOCK EXCHANGES (89%);  PROTEIN BASED DRUGS (77%);  ENZYME INHIBITORS (77%);  LONG COVID (76%);  SAFETY (76%);  COVID-19 CORONAVIRUS VACCINE (76%);  MICROBIOLOGY (74%);  FORTUNE 500 COMPANIES (73%);  VACCINES (73%);  CORONAVIRUSES (71%);  USABILITY (70%);  HEALTH CARE PROFESSIONALS (69%);  EXECUTIVES (67%); COVID-19 CORONAVIRUS (91%); COVID-19 CORONAVIRUS VACCINE (76%); STOCK EXCHANGES (89%); MICROBIOLOGY (74%); SAFETY (76%); COVID DRUGS (96%); LONG COVID (76%); CORONAVIRUSES (71%); FINANCIAL MARKET UPDATES (90%); EXECUTIVES (67%); INFECTIOUS DISEASE (90%); ENZYME INHIBITORS (77%); DRUG INTERACTIONS & SIDE EFFECTS (90%); VACCINES (73%); USABILITY (70%); MEDICAL RESEARCH (90%); COVID CORONAVIRUS (94%); FORTUNE 500 COMPANIES (73%); HEALTH CARE PROFESSIONALS (69%)
+
+Company:  PFIZER INC (92%)
+
+Organization: FOOD & DRUG ADMINISTRATION (57%)
+
+Ticker: PFZ (LSE) (92%); PFE (NYSE) (92%)
+
+Industry: NAICS325414 BIOLOGICAL PRODUCT (EXCEPT DIAGNOSTIC) MANUFACTURING (92%); NAICS325412 PHARMACEUTICAL PREPARATION MANUFACTURING (92%); NAICS325411 MEDICINAL & BOTANICAL MANUFACTURING (92%); SIC2836 BIOLOGICAL PRODUCTS, EXCEPT DIAGNOSTIC SUBSTANCES (92%); SIC2834 PHARMACEUTICAL PREPARATIONS (92%); SIC2833 MEDICINAL CHEMICALS & BOTANICAL PRODUCTS (92%); ANTIVIRALS (90%); PHARMACEUTICALS & BIOTECHNOLOGY (90%); COVID-19 CORONAVIRUS VACCINE (76%); STOCK EXCHANGES (89%); COVID DRUGS (96%); FINANCIAL MARKET UPDATES (90%); ENZYME INHIBITORS (77%); DRUG INTERACTIONS & SIDE EFFECTS (90%); PHARMACEUTICALS INDUSTRY (96%); VACCINES (73%); USABILITY (70%); PROTEIN BASED DRUGS (77%); HEALTH CARE PROFESSIONALS (69%)
+
+Geographic:  ASIA (90%);  EASTERN ASIA (79%);  JAPAN (50%); ASIA (90%); JAPAN (50%); EASTERN ASIA (79%); Japan; Asia, Eastern Asia
+
+Load-Date: December 17, 2025
+
+
+End of Document

@@ -1,0 +1,56 @@
+
+
+
+The Philadelphia Inquirer
+February 19, 2022 Saturday
+
+
+Copyright 2022 Philadelphia Newspapers, LLC All Rights Reserved
+Section: NATION & WORLD; Pg. A3
+Length: 618 words
+Byline: Jason Laughlin STAFF WRITER
+Body
+
+
+ABSTRACT
+Studies suggest it reduces the risk of developing the syndrome and may also alleviate virus symptoms.
+Long-haul COVID-19, often shortened to long COVID, is less common among people who were vaccinated, a British review of multiple studies found, and vaccination may help reduce symptoms in previously unvaccinated people after they developed the syndrome.
+The United Kingdom Health Security Agency's recent review found two doses of the Pfizer, AstraZeneca, or Moderna vaccines, or a single dose of the Johnson & Johnson vaccine, halved people's risk of developing long COVID symptoms compared to the unvaccinated or partially vaccinated.
+The doses even benefited people who already had long COVID, the studies found, with some saying their symptoms improved after receiving vaccine doses.
+What did the new long COVID review find?
+The review released this week by the British health agency compiled the results of 15 British and international studies that looked at either the potential for vaccines to prevent long COVID or the doses' effect on people who had long COVID.
+People age 60 and older seemed to respond particularly well to vaccination, with vaccinated people in that age group with breakthrough cases being less likely to develop long COVID than younger vaccinated people. For vaccinated people who did develop long COVID, having received the vaccine seemed to reduce the length of time they experienced symptoms.
+How often are patients with COVID helped by vaccines?
+Vaccination could also lead to improvement for people who already had long COVID symptoms, though that wasn't universally the case. One study in the review found that about 23% of people with long COVID reported their symptoms improved after they received vaccine doses, compared to about 15% of unvaccinated participants.
+One study found that getting vaccinated quickly after a COVID-19 diagnosis made a difference, too. People vaccinated shortly after being diagnosed with the virus were "much less likely" to have long COVID symptoms than people who waited until after their infection to get doses.
+How many people have long COVID?
+A Penn State study last year reviewed data on unvaccinated adults and children infected with COVID-19 between December 2019 and March 2021, and found more than half experienced symptoms like weight loss, fatigue, fever, or pain for one to six months after their infections. One in four reported difficulties concentrating, and one in five found it harder to get around. The majority of people surveyed for the study experienced serious cases of COVID-19, with 79% needing hospitalization for their initial infection. Another 2021 study from PLOS Medicine found about a third of people who caught COVID-19 still experienced symptoms three to six months after infection.
+What is long COVID?
+People are considered to have long COVID if their symptoms from COVID-19 persist four weeks or more after their initial infection, according to the U.S. Centers for Disease Control and Prevention. The cause of long COVID isn't clearly understood, and the severity and length of symptoms vary widely from person to person. Some people feel normal in a matter of weeks or a few months, while others have gone a year or longer without relief.
+What are the symptoms of long COVID?
+Symptoms can include exhaustion, shortness of breath, rashes, headaches, and brain fog. For some, the condition is debilitating, forcing them to take extended medical leaves from jobs and leaving them uncertain if they'll ever feel like themselves again.
+People with the condition initially struggled to be taken seriously by health-care providers, and resources for them remain limited. 
+215-854-4587 jasmlaughlin
+Classification
+
+
+Language: ENGLISH
+
+Publication-Type: Newspaper
+
+Journal Code: PHQP
+
+Subject: COVID CORONAVIRUS (97%); VACCINES (95%); COVID-19 CORONAVIRUS (90%); INFECTIOUS DISEASE (90%); VACCINATION & IMMUNIZATION (90%); EPIDEMIOLOGY (89%); HEALTH DEPARTMENTS (89%); ADULTS (78%); DISEASES & DISORDERS (78%); PUBLIC HEALTH (78%); PUBLIC HEALTH ADMINISTRATION (78%); PREVENTION & WELLNESS (77%); US FEDERAL GOVERNMENT (77%); RESEARCH REPORTS (73%); DEMOGRAPHIC GROUPS (67%)
+
+Company:  PFIZER INC (90%);  JOHNSON & JOHNSON (84%);  ASTRAZENECA PLC (57%)
+
+Ticker: PFZ (LSE) (90%); PFE (NYSE) (90%); JNJ (NYSE) (84%); AZN (STO) (57%); AZN (NYSE) (57%); AZN (LSE) (57%)
+
+Industry: NAICS325412 PHARMACEUTICAL PREPARATION MANUFACTURING (90%); SIC2836 BIOLOGICAL PRODUCTS, EXCEPT DIAGNOSTIC SUBSTANCES (90%); SIC2834 PHARMACEUTICAL PREPARATIONS (90%); NAICS325414 BIOLOGICAL PRODUCT (EXCEPT DIAGNOSTIC) MANUFACTURING (90%); NAICS325411 MEDICINAL & BOTANICAL MANUFACTURING (90%); SIC2833 MEDICINAL CHEMICALS & BOTANICAL PRODUCTS (90%); NAICS339115 OPHTHALMIC GOODS MANUFACTURING (84%); NAICS339113 SURGICAL APPLIANCE & SUPPLIES MANUFACTURING (84%); NAICS339112 SURGICAL & MEDICAL INSTRUMENT MANUFACTURING (84%); NAICS334510 ELECTROMEDICAL & ELECTROTHERAPEUTIC APPARATUS MANUFACTURING (84%); NAICS325620 TOILET PREPARATION MANUFACTURING (84%); NAICS325611 SOAP & OTHER DETERGENT MANUFACTURING (84%); NAICS325413 IN-VITRO DIAGNOSTIC SUBSTANCE MANUFACTURING (84%); SIC3851 OPHTHALMIC GOODS (84%); SIC3842 ORTHOPEDIC, PROSTHETIC, & SURGICAL APPLIANCES & SUPPLIES (84%); SIC3841 SURGICAL & MEDICAL INSTRUMENTS & APPARATUS (84%); SIC3829 MEASURING & CONTROLLING DEVICES, NEC (84%); SIC3089 PLASTICS PRODUCTS, NEC (84%); SIC3069 FABRICATED RUBBER PRODUCTS, NEC (84%); SIC2844 PERFUMES, COSMETICS, & OTHER TOILET PREPARATIONS (84%); SIC2841 SOAPS & OTHER DETERGENTS, EXCEPT SPECIALTY CLEANERS (84%); SIC2835 IN VITRO & IN VIVO DIAGNOSTIC SUBSTANCES (84%); SIC2499 WOOD PRODUCTS, NEC (84%); VACCINES (95%); VACCINATION & IMMUNIZATION (90%); EPIDEMIOLOGY (89%); HEALTH DEPARTMENTS (89%); PHARMACEUTICALS INDUSTRY (77%)
+
+Geographic: PHILADELPHIA, PA, USA (58%); PENNSYLVANIA, USA (73%); UNITED STATES (79%); UNITED KINGDOM (73%)
+
+Load-Date: February 19, 2022
+
+
+End of Document

@@ -27,6 +27,8 @@ Based on my search terms and filters, I received 292 results from 2020, 1936 res
 
 I conducted stratified random sampling, and randomly selected 100 eligible articles per year, resulting in a target corpus of **700 articles**. I chose this sampling method because I didn't want to disproportionately weigh years with greater volumes of coverage, to be able to capture trends across all years of the pandemic, and do a year-by-year analysis of the data.
 
+**Data Source**: 
+
 ```{r message=FALSE, warning=FALSE, include=FALSE, paged.print=FALSE}
 library(stringi)
 library(lubridate)
@@ -65,6 +67,24 @@ library(reshape2)
 #import dataset
 articles_df <- import("final_articles_df.csv")
 ```
+
+```{r, include=FALSE}
+#clean dataset for dependency parsing
+articles_df <- articles_df |>
+  mutate(
+    clean_sentence = map_chr(sentence, function(x) {
+      if (is.na(x) || x == "") return("")
+
+      x <- str_remove_all(x, "(?is)<style[^>]*>.*?</style>")
+      x <- str_remove_all(x, "(?is)<script[^>]*>.*?</script>")
+
+      xml2::xml_text(
+        xml2::read_html(paste0("<html><body>", x, "</body></html>"))
+      )
+    })
+  )
+```
+
 
 ```{r, include=FALSE}
 ###creating bigrams
@@ -150,7 +170,8 @@ bigrams_clean %>%
   labs(
     title = "Top 20 Most Frequent Bigrams in Long COVID Corpus",
     x = "Bigram",
-    y = "Frequency"
+    y = "Frequency", 
+    caption = "Graphic created by Niveda Tennety | Data source: Nexus Uni"
   ) +
   theme_minimal()
 ```
@@ -237,7 +258,8 @@ bigram_sentiment_summary %>%
     title = "Sentiment Associated with the Top 20 Bigrams",
     subtitle = "Mean sentiment of sentences containing each bigram",
     x = "Bigram",
-    y = "Mean Sentiment"
+    y = "Mean Sentiment", 
+    caption = "Graphic created by Niveda Tennety | Data source: Nexus Uni"
   ) +
   theme_minimal()
 ```
@@ -247,7 +269,7 @@ bigram_sentiment_summary %>%
 
 Here, I examined the the sentiment scores of sentences containing the top 20 bigrams in my long covid news corpus. I found that of the top 20 bigrams, only **care professionals, health care, and post covid" had positive sentiment scores. The remaining bigrams on the list had negative sentiment scores. Sentences containing** care professionals\*\* and **health care** having the highest positive mean sentiment scores could reflect that the bigrams were used in discussions of treatment, support, or access to care, and therefore demonstrated positive scores. However, further examination of the corpus is necessary to establish this.
 
-Not entirely unexpectedly, sentences containing symptoms such as **brain fog** and **chronic fatigue**, and relatedly, **mental health** and **COVID symptoms** were associated with negative mean sentiment. However, negative sentiment was not exclusive to discussions of symptoms. Sentences containing terms associated with public health institutions such as **health departments**, **disease control** and **public health** also had negative sentiment scores.
+Not entirely unexpectedly, sentences containing symptoms such as **brain fog** and **chronic fatigue**, and relatedly, **mental health** and **COVID symptoms** were associated with negative mean sentiment. However, negative sentiment was not exclusive to discussions of symptoms. Sentences containing terms associated with public health institutions such as **health departments**, **disease control** and **public health** also had negative sentiment scores. This is interesting because it implies a potential negative framing of healthcare and public health institutions within news media reporting, and may signify a low level of trust in these institutions either within the general public or within reporting trends. 
 
 These findings provide preliminary insight into the affective contexts in whcih different aspects of long COVID were discussed in the news media. Further qualitative examination of these sentences is necessary to understand what drives these differences in sentiment.
 :::
@@ -291,7 +313,8 @@ yearly_bigram_sentiment %>%
   labs(
     title = "Changes in Sentiment Associated with Selected Bigrams",
     x = "Year",
-    y = "Mean Sentence Sentiment"
+    y = "Mean Sentence Sentiment", 
+    caption = "Graphic created by Niveda Tennety | Data source: Nexus Uni"
   ) +
   theme_minimal()
 ```
@@ -306,6 +329,137 @@ Notably, despite year-to-year fluctuations, the direction of sentiment associate
 Of the two symptoms represented in this set of bigrams, **chronic fatigue** interestingly has stronger negative valence overall compared to **brain fog** across all seven years.
 
 In summary, for these selected bigrams, the differences in the affective contexts in which these concepts are discussed -- namely positive or negative sentiment -- remained relatively consistent over the seven years of the pandemic, and did not jump between positive or negative mean sentiment scores.
+:::
+
+::: {style="text-align: center;"}
+**Interesting adjective-noun pairs in long COVID coverage via dependency parsing**
+:::
+
+```{r, include=FALSE}
+#install packages for dependency parsing
+#install.packages("udpipe")
+#install.packages("spacyr")
+library(udpipe)
+library(spacyr)
+```
+
+```{r, include=FALSE}
+#load english language model
+udmodel <- udpipe_download_model(language = "english")
+udmodel <- udpipe_load_model(udmodel$file_model)
+```
+
+```{r, include=FALSE}
+view(articles_df)
+```
+
+
+```{r, include=FALSE}
+# Then run your annotation
+annotated_text <- udpipe_annotate(udmodel, 
+                                 x = articles_df$sentence, 
+                                 doc_id = articles_df$index,
+                                   parser = "default",
+                                   tagger = "default")
+annotated_df <- as.data.frame(annotated_text)
+```
+
+```{r, include=FALSE}
+# Filter for adjectives (upos = "ADJ") and count frequencies
+adjective_counts <- annotated_df |>
+  filter(upos == "ADJ") |>
+  group_by(token) |>
+  summarise(
+    frequency = n(),
+    articles = n_distinct(doc_id)
+  ) |>
+  arrange(desc(frequency))
+
+datatable(adjective_counts,
+          caption = "Top adjectives in long COVID news coverage",
+          options = list(pageLength = 10)) 
+```
+
+```{r, include=FALSE}
+#extract adjective-noun pairs
+adj_noun_pairs <- annotated_df |>
+  inner_join(
+    annotated_df |> select(doc_id, sentence_id, token, token_id, upos),
+    by = c("doc_id", "sentence_id", "head_token_id" = "token_id")
+  ) |>
+  # Filter for adjectives modifying nouns
+  filter(
+    dep_rel == "amod" &    # amod = adjectival modifier
+    upos.x == "ADJ" &      # first token is adjective
+    upos.y == "NOUN"       # head word is noun
+  ) |>
+  # Select and rename relevant columns
+  select(
+    article_id = doc_id,
+    sentence_id,
+    adjective = token.x,
+    noun = token.y
+  )
+
+# Count frequencies of adjective-noun pairs
+adj_noun_counts <- adj_noun_pairs |>
+  group_by(adjective, noun) |>
+  summarise(
+    frequency = n(),
+    articles = n_distinct(article_id)
+  ) |>
+  arrange(desc(articles))
+```
+
+```{r, echo=FALSE}
+#datatable(adj_noun_counts,
+          #caption = "Top adjectives-noun pairs in long COVID coverage",
+          #options = list(pageLength = 10)) 
+```
+
+```{r, include=FALSE}
+# Count frequency and number of distinct articles
+adj_noun_counts <- adj_noun_pairs |>
+  group_by(adjective, noun) |>
+  summarise(
+    frequency = n(),
+    articles = n_distinct(article_id),
+    .groups = "drop"
+  ) |>
+  arrange(desc(articles), desc(frequency))
+
+# Select the top 50 pairs by article coverage
+top_50_pairs <- adj_noun_counts |>
+  slice_max(order_by = articles, n = 50, with_ties = FALSE)
+```
+
+```{r, echo=FALSE}
+DT::datatable(
+  top_50_pairs,
+  caption = "50 most widely distributed adjective-noun pairs",
+  options = list(pageLength = 10)
+)
+```
+
+
+::: {style="text-align: left; background-color:#fffde7"}
+**Summary of dependency parsing: 50 most widely distributed adjective-noun pairs in long COVID coverage**
+
+Here, I conducted dependency parsing to identify the top 50 most widely distributed adjective-noun pairs in my corpus. I operationalize "widely distributed" in my code by sorting my results of adjective-noun pairs by the number of articles. And then when two pairs appear in the same number of articles, by frequency.
+
+I did this to understand how particular qualities are linguistically associated with subjects in news coverage about long COVID such as people, conditions or symptoms. Examining these linguistic associations allowed me to better understand the attributes that news articles emphasize, as well as the language used to describe people with long COVID and their experiences.
+
+Here, I am extracting analytically interesting adjective-noun pairs that might give me some insight into my research questions:
+
+1. **long-haulers** (263 uses across 100 articles): This term is analytically interesting to me because it initially originated in communities of patient activism. I will use keyword-in-context analysis in next phases of this project to determine if it is being used in the context of patients self-identifying or if patients are being described as "long-haulers" otherwise.
+
+2. **chronic syndrome** (111 uses across 60 articles): This term is interesting because it seems that the characterization of long COVID as a chronic syndrome is relatively commonplace. This may possibly reflect trends of legitimization of the condition over time in the news. 
+
+3. **public health** (122 uses across 59 articles): Long COVID seems to be consistently framed as a public health issue, not just an individual issue. If reducing long COVID rates is consistently framed as beneficial for not just people who experience it but the general public, that would be a win for long COVID advocacy movements.
+
+4. **initial infection** (74 uses across 55 articles): This term is interesting because it differentiates initial COVID-19 infection from long-term impacts. This is important framing to educate the public that long COVID is a possibility even if initial infection is mild or asymptomatic. This also indicates that in my corpus, long COVID is being treated as a legitimate condition.
+
+5. **government bodies** (58 uses across 45 articles): This term is interesting because it potentially invokes the responsibility of government bodies in addressing or mitigating long COVID. This is also indicative of long COVID being treated as a legitimate condition in at least parts of the corpus.
 :::
 
 ::: {style="text-align: center; background-color:#D6EAF8;"}
@@ -501,7 +655,8 @@ ggplot(frame_frequencies,
   labs(
     title = "Media Frame Dictionary Matches",
     x = "Media Frame",
-    y = "Number of dictionary matches"
+    y = "Number of dictionary matches", 
+    caption = "Graphic created by Niveda Tennety | Data source: Nexus Uni"
   ) +
   theme_minimal()
 ```
@@ -539,7 +694,8 @@ ggplot(frame_frequencies_year,
     title = "Frequency of Media Frame Dictionary Matches by Year",
     x = "Year",
     y = "Frequency",
-    color = "Media Frame"
+    color = "Media Frame", 
+    caption = "Graphic created by Niveda Tennety | Data source: Nexus Uni"
   ) +
   theme_minimal()
 ```
@@ -616,6 +772,7 @@ long_covid_representation_df %>%
     )
   )
 ```
+
 
 **Table 3:** This table visualizes the selected keywords with preceding and following context in the text of the articles.
 
@@ -809,7 +966,8 @@ ggplot(expertise_frequencies,
   labs(
     title = "Frequency of Dictionary Matches by Expertise Type",
     x = "Expertise Type",
-    y = "Number of Dictionary Matches"
+    y = "Number of Dictionary Matches", 
+    caption = "Graphic created by Niveda Tennety | Data source: Nexus Uni"
   ) +
   theme_minimal()
 ```
@@ -843,7 +1001,8 @@ ggplot(expertise_frequencies_year,
     title = "Frequency of Dictionary Matches by Expertise Type and Year",
     x = "Year",
     y = "Frequency",
-    color = "Expertise Type"
+    color = "Expertise Type", 
+    caption = "Graphic created by Niveda Tennety | Data source: Nexus Uni"
   ) +
   theme_minimal()
 ```
@@ -875,7 +1034,9 @@ In this project, I explored how long COVID and people with long COVID were repre
 
 ::: {style="text-align: left; background-color:#F0E8FA"}
 
-- **Bigrams and sentiment:** Differences in the affective contexts in which individual health experiences, health care provision, and public health are discussed remain relatively consistent over time.
+- **Bigrams and sentiment:** Differences in the affective contexts in which individual health experiences, health care provision, and public health are discussed remain relatively consistent over time. Consistently low sentiment scores for terms referring to public health and healthcare institutions may indicate a low level of trust in governing bodies in their handling of the pandemic.
+
+- **Legitimization of long COVID:** The dependency parsing, and adjective-noun pairing analyses revealed that news media reporting may be contributing to the legitimization of long COVID by describing it as a "chronic condition," differentiating long-term impacts from the "initial infection," and framing long COVID as a "public health" issue that "government bodies" may be responsible for, indicating that its management benefits the general public, not just people with the condition.
 
 - **Media framing:** Dictionary terms associated with the responsibility frame were most frequently identified, followed by human interest and economic consequences
 
@@ -923,6 +1084,8 @@ Msemburi, W., Karlinsky, A., Knutson, V., Aleshin-Guendel, S., Chatterji, S., & 
 Ogbodo JN, Onwe EC, Chukwu J, Nwasum CJ, Nwakpu ES, Nwankwo SU, Nwamini S, Elem S, Iroabuchi Ogbaeja N. Communicating health crisis: a content analysis of global media framing of COVID-19. Health Promot Perspect. 2020 Jul 12;10(3):257-269. doi: 10.34172/hpp.2020.40. PMID: 32802763; PMCID: PMC7420175.
 
 Roth & Gadebusch-Bondio: https://www.sciencedirect.com/science/article/pii/S0277953621009515?via%3Dihub van Daalen KR, Cobain M, Franco OH, et al Stigma: the social virus spreading faster than COVID-19 J Epidemiol Community Health 2021;75:313-314.
+
+Semetko, H. A., & Valkenburg, P. M. (2000). Framing European politics: A content analysis of press and television news. Journal of Communication, 50(2), 93–109. https://doi.org/10.1111/j.1460-2466.2000.tb02843.x
 
 Szabo, L. (2026). Up to 56,000 people died from covid-19 or RSV last year. CIDRAP. https://www.cidrap.umn.edu/covid-19/56000-people-died-covid-19-or-rsv-last-year
 

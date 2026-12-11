@@ -1,0 +1,39 @@
+
+
+
+RT: For Decision Makers in Respiratory Care
+December 13, 2023 Wednesday 7:23 PM EST
+
+
+Delivered by Newstex LLC. All Rights Reserved.
+2023 RT: For Decision Makers in Respiratory Care
+Length: 849 words
+Byline: RT Staff
+Body
+
+
+Dec 13, 2023( RT: For Decision Makers in Respiratory Care:  Delivered by Newstex)   One to two weeks after contracting COVID, the SARS-CoV-2 virus generally becomes undetectable in the upper respiratory tract. But does that mean that it is no longer present in the body? 
+ To find out, a team from the Institut Pasteur specialized in HIV, in collaboration with a French public research institute, the Alternative Energies and Atomic Energy Commission (CEA), conducted a study on lung cells in an animal model. The results show not only that SARS-CoV-2 is found in the lungs of certain individuals for up to 18 months after infection but also that its persistence appears to be linked to a failure of innate immunity (the first line of defense against pathogens).  The research was published in Natu[1]re Immunolog[1]y[1].  Some viruses persist in the body in a discreet and undetectable manner after causing an infection. They remain in what are known as 'viral reservoirs.' This is the case for HIV, which remains latent in certain immune cells and can reactivate at any time. It could also be the case for the SARS-CoV-2 virus which causes COVID-19. At least, that is the hypothesis put forward by a team of scientists from the Institut Pasteur in 2021 and which has now been confirmed in a preclinical model of a non-human primate.  'We observed that inflammation persisted for long periods in primates that had been infected by SARS-CoV-2. We therefore suspected that it could be due to the presence of the virus in the body,' says Michaela Müller-Trutwin[2], PhD, head of the Institut Pasteur's HIV, Inflammation, and Persistence Unit, in a release.  To study the persistence of the SARS-CoV-2 virus, scientists at the Institut Pasteur, in collaboration with the CEA's Infectious Disease Models for Innovative Therapies center, analyzed biological samples from animal models that had been infected[3] by the virus. Initial results from the study indicate that viruses were found in the lungs of some individuals six to 18 months after infection, even though the virus was undetectable in the upper respiratory tract or blood.  Another finding was that the amount of persistent virus in the lungs was lower for the Omicron strain than for the original SARS-CoV-2 strain. 'We were really surprised to find viruses in certain immune cells[4]-alveolar macrophages-after such a long period and when regular PCR tests were negative,' says Nicolas Huot, first author of the study and researcher in the Institut Pasteur's HIV, Inflammation, and Persistence Unit, in a release. 'What's more, we cultured these viruses and were able to observe, using the tools we developed to study HIV, that they were still capable of replicating.'  To understand the role of innate immunity in controlling these viral reservoirs, the scientists then turned their attention to NK (natural killer) cells. 'The cellular response of innate immunity, which is the body's first line of defense, has been little studied in SARS-CoV-2 infections until now,' says Müller-Trutwin in a release. 'Yet it has long been known that NK cells play an important role in controlling viral infections.'  The study shows that in some animals, macrophages[5] infected with SARS-CoV-2 become resistant to destruction by NK cells, while in others, NK cells are able to adapt to infection (known as adaptive NK cells) and destroy resistant cells, in this case macrophages.  The study has therefore shed light on a mechanism that may explain the presence of 'viral reservoirs': While individuals with little or no long-term virus had adaptive NK cell production, individuals with higher levels of virus had not only an absence of adaptive NK cells but also a reduction in NK cell activity. Innate immunity therefore appears to play a role in the control of persistent SARS-CoV-2 viruses.  'We will be embarking on a study of a cohort infected with SARS-CoV-2 at the start of the pandemic to find out whether the viral reservoirs and mechanisms identified are related to cases of long COVID. But the results here already represent an important step in understanding the nature of viral reservoirs and the mechanisms that regulate viral persistence,' says Michaela Müller-Trutwin in the release.  Photo caption: The study showed that the SARS-CoV-2 virus is transmitted from one macrophage to another via bridge-like cellular projections, enabling it to spread. The cell nucleus is highlighted in pink and the viral protein NSP3 is highlighted in green.   Photo credit: Marie Lazzerini, Nicolas Huot, Institut Pasteur  [ 1]:  [ 2]:  [ 3]:  [ 4]:  [ 5]:  
+
+Notes
+
+The views expressed in any and all content distributed by Newstex and its re-distributors (collectively, the "Newstex Authoritative Content") are solely those of the respective author(s) and not necessarily the views of Newstex or its re-distributors. Stories from such authors are provided "AS IS," with no warranties, and confer no rights. The material and information provided in Newstex Authoritative Content are for general information only and should not, in any respect, be relied on as professional advice. Newstex Authoritative Content is not "read and approved" before it is posted. Accordingly, neither Newstex nor its re-distributors make any claims, promises or guarantees about the accuracy, completeness, or adequacy of the information contained therein or linked to from such content, nor do they take responsibility for any aspect of such content. The Newstex Authoritative Content shall be construed as author-based content and commentary. Accordingly, no warranties or other guarantees are offered as to the quality of the opinions, commentary or anything else appearing in such Newstex Authoritative Content. Newstex and its re-distributors expressly reserve the right to delete stories at its and their sole discretion.
+Classification
+
+
+Language: English
+
+Publication-Type: Web Blog
+
+Journal Code: ALID-136312
+
+Subject:  COVID CORONAVIRUS (91%);  RESPIRATORY DISORDERS & INJURIES (91%);  COVID-19 CORONAVIRUS (91%);  INFECTIOUS DISEASE (90%);  FINANCIAL MARKET UPDATES (90%);  CORONAVIRUSES (90%);  ZOONOTIC DISEASES (90%);  DISEASES & DISORDERS (89%);  ANIMAL EXPERIMENTS (89%);  SCIENCE NEWS (89%);  SARS (89%);  DISEASE AGENTS & VECTORS (77%);  DISEASE IMMUNITY (77%);  RESEARCH REPORTS (77%);  RESEARCH INSTITUTES (76%);  PRIMATES (76%);  PHARMACEUTICALS PRODUCT DEVELOPMENT (76%);  ENERGY RESEARCH (75%);  MEDICAL TECHNOLOGY (73%);  ENERGY DEPARTMENTS (70%);  WRITERS (68%);  ENERGY & UTILITY LAW (55%); PRIMATES (76%); RESEARCH REPORTS (77%); SARS (89%); ANIMAL EXPERIMENTS (90%); COVID-19 CORONAVIRUS (93%); ENERGY & UTILITY LAW (56%); RESEARCH INSTITUTES (76%); VIRUSES (90%); ENERGY DEPARTMENTS (71%); MEDICAL TECHNOLOGY (73%); INNOVATION (76%); CORONAVIRUSES (90%); INFECTIOUS DISEASE (90%); DISEASE AGENTS & VECTORS (78%); ENERGY RESEARCH (76%); DISEASES & DISORDERS (89%); WRITERS (68%); RESPIRATORY DISORDERS & INJURIES (92%); COVID CORONAVIRUS (93%); ZOONOTIC DISEASES (90%); DISEASE IMMUNITY (78%); Other Infections (%); COVID-19 and SARS-CoV-2 (%); infectious diseases (%)
+
+Industry: ENERGY & UTILITY LAW (56%); ENERGY DEPARTMENTS (71%); MEDICAL TECHNOLOGY (73%); PHARMACEUTICALS PRODUCT DEVELOPMENT (76%); ENERGY RESEARCH (76%); WRITERS (68%)
+
+Geographic:  FRANCE (88%); FRANCE (88%)
+
+Load-Date: December 13, 2023
+
+
+End of Document

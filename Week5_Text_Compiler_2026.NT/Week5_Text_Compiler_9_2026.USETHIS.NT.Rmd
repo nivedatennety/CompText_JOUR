@@ -27,8 +27,8 @@ library(rio)
 # Load required packages
 
 # Set the paths for your folders
-input_folder <- "./long_covid_rtf/"  # Replace with your input folder path
-output_folder <- "./long_covid_raw_text/" # Replace with your output folder path
+input_folder <- "./final_lc_rtf/"  # Replace with your input folder path
+output_folder <- "./final_lc_raw_text/" # Replace with your output folder path
 
 # Create output folder if it doesn't exist
 if (!dir.exists(output_folder)) {
@@ -72,7 +72,7 @@ cat("Conversion complete!\n")
 ###
 
 #Adjust thisline for your file name
-files <- list.files("./long_covid_raw_text", pattern="*.txt") %>% 
+files <- list.files("./final_lc_raw_text", pattern="*.txt") %>% 
   as.data.frame() |> 
   rename(filename = 1) |> 
   #create an matching file name
@@ -85,7 +85,7 @@ files <- list.files("./long_covid_raw_text", pattern="*.txt") %>%
 
 #Join the file list to the index
 
-final_data <- rio::import("long_covid_results_list.XLSX") |> 
+final_data <- rio::import("final_lc_results.XLSX") |> 
   clean_names() |> 
    #create an matching file name
   mutate(index = tolower(gsub("[[:punct:][:space:]|]", "", title))) |> 
@@ -105,7 +105,7 @@ final_data |>
 
 
 ```{r}
-dupe_data <- rio::import("long_covid_results_list.XLSX") |> 
+dupe_data <- rio::import("final_lc_results.XLSX") |> 
   clean_names() |> 
    #create an matching file name
   mutate(index = tolower(gsub("[[:punct:][:space:]|]", "", title))) |> 
@@ -136,7 +136,7 @@ dupe_data |>
 final_index <- final_data |> 
   inner_join(files, c("index")) |> 
 #you need the actual hard-coded path on this line below to the text
-  mutate(filepath = paste0("./long_covid_raw_text/", filename))
+  mutate(filepath = paste0("./final_lc_raw_text/", filename))
 
 head(final_index)
 ```
@@ -178,14 +178,14 @@ create_article_text <- function(row_value) {
   
   # Create a dataframe by reading in lines of a given textfile
   # Add a filename column 
-  articles_df_temp <- read_lines(temp$filepath) %>%
+  final_articles_df_temp <- read_lines(temp$filepath) %>%
     as_tibble() %>%
     mutate(filename = temp_filename)
   
   # Bind results to master articles_df
   # <<- returns to global environment
-  articles_df <<- articles_df %>%
-    bind_rows(articles_df_temp)
+  final_articles_df <<- final_articles_df %>%
+    bind_rows(final_articles_df_temp)
 }
 
 ###
@@ -193,7 +193,7 @@ create_article_text <- function(row_value) {
 ###
 
 # Create empty tibble to store results
-articles_df <- tibble()
+final_articles_df <- tibble()
 #running once to test
 #create_article_text(2) 
 # Create an array of numbers to loop through, from 1 to the number of rows in our index dataframe 
@@ -210,34 +210,56 @@ lapply(row_values, create_article_text)
 # Clean up articles_df and join to index dataframe
 ###
 
-articles_df <- articles_df %>%
+final_articles_df <- final_articles_df %>%
   select(filename, sentence=value) %>%
   inner_join(final_index)
 
 
-# write.csv(articles_df, "..articles_df.csv")
+write.csv(final_articles_df, "..final_articles_df.csv")
 
 ```
 ```{r}
-view(articles_df)
+view(final_articles_df)
 ```
+
+```{r}
+install.packages("writexl")
+```
+```{r}
+library(tidyverse)
+
+write_csv(
+  final_articles_df,
+  "~/Downloads/final_articles_df.csv"
+)
+```
+
+```{r}
+list.files(
+  path = "/Users/nivedatennety/Documents/GitHub/CompText_JOUR",
+  pattern = "final_articles_df",
+  recursive = TRUE,
+  full.names = TRUE
+)
+```
+
 
 #Creating bigrams
 
 #checking names in long covid articles data frame
 ```{r}
-names(articles_df)
+names(final_articles_df)
 ```
 
 #tokenize the sentence column
 ```{r}
-long_covid_words <- articles_df %>%
+final_long_covid_words <- final_articles_df %>%
   unnest_tokens(word, sentence)
 ```
 
 #Remove stopwords and count the words
 ```{r}
-word_counts <- long_covid_words |> 
+word_counts <- final_long_covid_words |> 
   anti_join(stop_words) |> 
   count(word, sort = TRUE)
 

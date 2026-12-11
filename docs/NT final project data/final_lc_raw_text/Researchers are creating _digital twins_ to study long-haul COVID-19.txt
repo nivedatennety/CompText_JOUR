@@ -1,0 +1,36 @@
+
+
+
+Axios
+May 6, 2021 Thursday 12:25 AM EST
+
+
+Copyright 2021 Newstex LLC All Rights Reserved
+Length: 327 words
+Byline: Bryan Walsh
+Body
+
+
+May 06, 2021( Axios:  Delivered by Newstex)  Researchers are creating "digital twins" of coronavirus patients to study long-haul COVID-19.Why it matters: An estimated 1 in 20 COVID-19 patients are likely to suffer from some long-term effects, but doctors still don't know why or how best to care for them. Digital twins promise to speed efforts to investigate a major medical mystery.How it works: A digital twin is a virtual representation[1] of an object, a system or, in this case, a long-haul COVID-19 patient. 
+"Digital twins allow you to perform all kinds of testing, but in a virtual simulation," says Jeremy Ford, vice president of strategic giving and social innovation at Dell Technologies. What's happening: Dell on Wednesday announced[2] a collaboration with i2b2 transSMART Foundation to create and study digital twins of tens of thousands of long-haul COVID-19 patients. Using Dell's computing power and data storage infrastructure, i2b2 transSMART will pull in de-indentified patient data, ranging from hospital records to ongoing information from health wearables.The resulting digital twins will be shared with scientists from more than 200 hospitals and research centers from around the world, who will be able to perform millions of individualized treatment simulations to determine the best possible therapies for patients based on their own medical history, all in a fraction of the time that would be required for real-life trials.The initial round will involve 70,000 digital twins, with the potential to expand to up to 2 million over the next four years. What's next: "The same kind of approach can be applied in the future to autoimmune disorders, degenerative disorders, cancers and other areas," says Ford. [ 1]:  [ 2]:  
+Classification
+
+
+Language: English
+
+Publication-Type: Web Blog
+
+Journal Code: AXIO-10009544
+
+Subject:  DIGITAL TWIN (95%);  COVID CORONAVIRUS (93%);  COVID-19 CORONAVIRUS (93%);  INFECTIOUS DISEASE (90%);  DISEASES & DISORDERS (89%);  RESEARCH INSTITUTES (78%);  INVESTIGATIONS (78%);  CANCER (78%);  MODELING & SIMULATION (78%);  VIRUSES (77%);  HOSPITALS (77%);  CORONAVIRUSES (77%);  VIRTUAL REALITY (75%);  CALENDARS (74%);  DATA STORAGE TECHNOLOGY (74%);  INTERNET OF THINGS (73%);  COMPUTER SIMULATION (73%);  AUTOIMMUNE DISORDERS (72%);  IMMUNE SYSTEM DISORDERS (67%);  BLOGS & MESSAGE BOARDS (66%); COVID-19 CORONAVIRUS (99%); CALENDARS (74%); HEALTH CARE INFORMATION (90%); CANCER (78%); RESEARCH INSTITUTES (78%); TECHNOLOGY (78%); VIRUSES (78%); MODELING & SIMULATION (78%); DIGITAL TWIN (99%); LONG COVID (91%); INNOVATION (78%); CORONAVIRUSES (78%); INFECTIOUS DISEASE (90%); VIRTUAL REALITY (75%); AUTOIMMUNE DISORDERS (73%); DISEASES & DISORDERS (89%); COVID CORONAVIRUS (99%); FORTUNE 500 COMPANIES (69%); INVESTIGATIONS (78%); IMMUNE SYSTEM DISORDERS (67%)
+
+Company:  INTERNATIONAL BUSINESS MACHINES CORP (62%)
+
+Ticker: IBM (NYSE) (62%); IBM (LSE) (62%)
+
+Industry: NAICS334118 COMPUTER TERMINAL & OTHER COMPUTER PERIPHERAL EQUIPMENT MANUFACTURING (62%); NAICS334112 COMPUTER STORAGE DEVICE MANUFACTURING (62%); NAICS334111 ELECTRONIC COMPUTER MANUFACTURING (62%); HEALTH CARE INFORMATION (90%); MODELING & SIMULATION (78%); DIGITAL TWIN (99%); DATA STORAGE TECHNOLOGY (75%); VIRTUAL REALITY (75%); COMPUTER SIMULATION (74%); HOSPITALS (78%)
+
+Load-Date: May 6, 2021
+
+
+End of Document
